@@ -17,6 +17,7 @@ const catalogueTopics = [
 const catalogueWeeks = [
   {
     start: '2026-11-30', end: '2026-12-06', edited: '2026-11-30',
+    coverPicks: ['pine-mini-puzzle','print-spinner'],
     description: '这一期挑了适合交换的圣诞礼物、带回家的年礼和桌面上的 3D 打印小物',
     picks: [
       {id: 'wondermood-christmas-calendar', topic: 'christmas', note: '日期像彩球一样挂在树枝上。值得看的是，同一张纸怎样兼顾读日期和节日装饰。'},

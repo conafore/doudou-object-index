@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f8f8fa"><meta name="description" content="抖音商城文创选品研究室，查看平台信号、记录打样方向，收藏候选单品。">
+<meta name="theme-color" content="#ff005c"><meta name="description" content="抖音商城文创选品研究室，查看平台信号、记录打样方向，收藏候选单品。">
 <title>文创选品研究室 · 抖音商城文创</title>
 <link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="style.css">
 </head>
@@ -47,7 +47,7 @@
 </header>
 <main id="selection-view">
   <div class="cover-scroll" id="gallery" hidden><section class="cover" aria-labelledby="cover-title">
-    <h1 id="cover-title" tabindex="-1"><span>文创选品</span><span>研究室</span></h1>
+    <h1 id="cover-title" tabindex="-1"><span class="faxian-word faxian-selection"><span class="heading-text">文创选品</span></span><span class="faxian-word faxian-lab"><span class="heading-text">研究室</span></span></h1>
     <div class="cover-english" lang="en" aria-hidden="true"><span>Object</span><span>Index</span></div>
     <div class="plates" role="group" aria-label="商品画廊，可左右拖动或用方向键切换"></div>
     <div class="cover-foot">
@@ -64,7 +64,20 @@
   <div id="gallery-editions" class="shell" hidden></div>
   <section id="catalog" class="shell" aria-labelledby="catalog-title">
     <header class="catalog-head">
-      <h1 id="catalog-title" tabindex="-1">文创选品 <span id="catalog-total"></span></h1>
+      <section class="poster-stage" aria-label="周选商品轮播" aria-roledescription="轮播">
+        <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
+        <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
+        <div class="poster-controls">
+          <span class="poster-position" aria-hidden="true"></span>
+          <button type="button" class="poster-play" aria-label="暂停周选轮播" title="暂停轮播"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path class="pause-line" d="M6 4v10m6-10v10"/><path class="play-line" d="m5 3 9 6-9 6z"/></svg></button>
+          <button type="button" class="poster-next" aria-label="浏览下一组商品" title="下一组"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="m6 3 6 6-6 6"/></svg></button>
+        </div>
+        <span class="sr-only poster-announcement" aria-live="polite"></span>
+      </section>
+      <div class="poster-heading">
+        <h1 id="catalog-title" tabindex="-1"><span class="faxian-word faxian-selection"><span class="heading-text">文创选品</span></span><span class="faxian-word faxian-lab"><span class="heading-text">研究室</span></span></h1>
+        <span class="poster-total"><strong id="catalog-total"></strong><span>款选品</span></span>
+      </div>
     <div class="view-switch" role="group" aria-label="选品浏览方式">
       <button type="button" data-view="grid" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="9" rx="1"/><rect x="4" y="16" width="6" height="4" rx="1"/><rect x="14" y="4" width="6" height="5" rx="1"/><rect x="14" y="12" width="6" height="8" rx="1"/></svg>瀑布流</button>
       <button type="button" data-view="ring" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="5.4" transform="rotate(-22 12 12)"/><path d="m9 16 2 3 4-2-1.5-3z" fill="currentColor" stroke="none"/></svg>环览</button>
@@ -121,7 +134,7 @@
 </main>
 <main id="studio" class="studio-shell" aria-labelledby="studio-title" hidden>
   <header class="studio-header">
-    <div><h1 id="studio-title" tabindex="-1">AI 工坊</h1><p>把兜兜 IP 或自己的图案放上选品，预览打样效果</p></div>
+    <div><h1 id="studio-title" tabindex="-1"><span class="faxian-word faxian-studio"><span class="heading-text">AI 工坊</span></span></h1><p>把兜兜 IP 或自己的图案放上选品，预览打样效果</p></div>
     <button class="dark-btn" id="studio-export" type="button" disabled><svg class="ic" aria-hidden="true"><use href="#i-download"></use></svg>导出 PNG</button>
   </header>
   <div class="studio-layout">
@@ -163,5 +176,5 @@
 <footer class="shell"><span>本期选编 <time id="edition-updated"></time></span><button class="source-open" type="button">采集与图片说明</button></footer>
 <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
 <div id="toast" role="status"></div>
-<script src="products.js"></script><script src="photo-sizes.js"></script><script src="editions.js"></script><script src="masonry.js"></script><script src="cover.js"></script><script src="gallery.js"></script><script src="app.js"></script><script src="studio-data.js"></script><script src="studio.js"></script>
+<script src="products.js"></script><script src="photo-sizes.js"></script><script src="editions.js"></script><script src="masonry.js"></script><script src="cover.js"></script><script src="gallery.js"></script><script src="poster.js"></script><script src="app.js"></script><script src="studio-data.js"></script><script src="studio.js"></script>
 </body></html>

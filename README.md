@@ -18,7 +18,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 | dist/products.js、dist/photo-sizes.js | 选品资料、来源与图片尺寸 |
 | dist/editions.js | 按周归档、专题成员与入选理由 |
 | dist/app.js | 检索、筛选、详情和选品夹 |
-| dist/cover.js、dist/gallery.js | 首页画廊与选品浏览交互 |
+| dist/poster.js、dist/cover.js、dist/gallery.js | 首页周选轮播、动态画廊与选品浏览交互 |
 | dist/studio.js、dist/studio-data.js | AI 工坊、本地图案合成、PNG 导出和载体模板 |
 | dist/assets/ | 本地图片、品牌素材及第三方许可 |
 

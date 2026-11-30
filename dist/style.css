@@ -595,3 +595,214 @@ button.plate:active { scale: 1 }
   .topic-link small { font-size: 12px; margin-top: 2px }
   .collection-context { margin-top: 11px; gap: 10px }
 }
+
+/* The weekly poster pairs the archive's white product plates with its red identity. */
+:root {
+  --red: #ff005c;
+  --red-text: #ae003f;
+  --ink: #171417;
+  --canvas: #f7f5ef;
+  --surface: #f0eee8;
+  --secondary: #595652;
+  --line: #d7d3cb;
+  --accent: var(--red);
+  --edge: clamp(16px,3vw,60px);
+  background: var(--canvas);
+  accent-color: var(--red-text)
+}
+::selection { color: var(--ink); background: #ff8bb2 }
+:focus-visible { outline-color: var(--red-text) }
+input,textarea { caret-color: var(--red-text) }
+.masthead {
+  top: 0; width: 100%; margin: 0; border: 0; border-bottom: 1px solid var(--line);
+  border-radius: 0; background: var(--canvas); backdrop-filter: none
+}
+.head-inner {
+  max-width: 1800px; width: 100%; margin: auto; height: 54px;
+  padding: 0 var(--edge); gap: 0; grid-template-columns: 1fr auto auto
+}
+.head-inner nav { gap: 0; height: 100% }
+.head-inner nav a,.head-inner .source-open,.folder-button {
+  height: 100%; min-height: 0; padding-inline: clamp(11px,2vw,34px);
+  border-radius: 0; border-left: 1px solid var(--line)
+}
+.head-inner nav a[aria-current="page"],.head-inner nav .studio-link[aria-current="page"] {
+  color: var(--ink); background: var(--red); text-decoration: none
+}
+.folder-button { color: var(--canvas); background: var(--ink) }
+#folder-count { color: inherit }
+#catalog { padding-top: clamp(14px,1.8vw,27px); scroll-margin-top: 61px }
+.catalog-head {
+  display: grid; position: relative; isolation: isolate; grid-template-columns: 48% 52%;
+  grid-template-rows: auto 1fr; align-items: stretch; gap: 0; margin: 0;
+  min-height: clamp(177px,14.4vw,245px); color: var(--ink); background: var(--red);
+  animation: none
+}
+.poster-stage {
+  grid-area: 1/1/3/2; display: grid; grid-template-columns: .84fr 1.16fr 1.12fr .49fr;
+  grid-template-rows: minmax(0,31fr) minmax(0,37fr) minmax(0,32fr);
+  min-width: 0; min-height: 0; position: relative; isolation: isolate; overflow: hidden;
+  background: #24151c
+}
+.poster-stage::before,.poster-stage::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  background-color: var(--red);
+  background-image: linear-gradient(0deg,transparent 7px,#371021 7px),linear-gradient(90deg,transparent 7px,#371021 7px);
+  background-size: 8px 8px
+}
+.poster-stage::before {
+  inset: 0 0 30% 0;
+  mask-image: linear-gradient(15deg,transparent 8%,#000 62%)
+}
+.poster-stage::after {
+  inset: 68% 0 0 24%;
+  mask-image: linear-gradient(165deg,#000 12%,transparent 87%)
+}
+.poster-object {
+  position: relative; min-width: 0; min-height: 0; isolation: isolate;
+  overflow: hidden; border-radius: 0; background: #fff; color: #fff; text-align: left
+}
+.poster-object:first-child { grid-area: 1/2/3/3 }
+.poster-object:nth-child(2) { grid-area: 2/3/4/4 }
+.poster-object:focus-visible { z-index: 3; outline: 3px solid var(--ink); outline-offset: -3px }
+.poster-face { position: absolute; inset: 0; display: grid; grid-template-rows: minmax(0,1fr) auto; background: #fff; overflow: hidden }
+.poster-face img {
+  display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain;
+  padding: 4px 7px; transition: scale 230ms cubic-bezier(.18,.74,.2,1)
+}
+.poster-caption {
+  background: var(--ink); color: white; display: block; min-width: 0; font-size: 12px;
+  font-weight: 500; line-height: 1.4; padding: 4px 8px; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis
+}
+.poster-controls {
+  grid-area: 3/1/4/2; align-self: end; justify-self: start; display: flex;
+  flex-wrap: wrap; align-items: center; max-width: 100%; padding: 3px 5px 5px; color: white
+}
+.poster-position { padding: 0 4px; font: 500 11px/1.3 "Helvetica Neue",Arial,sans-serif; white-space: nowrap }
+.poster-controls button {
+  display: grid; width: 30px; height: 34px; place-items: center; color: white;
+  transition: background-color 140ms, color 140ms, scale 140ms
+}
+.poster-controls button:focus-visible { outline-color: #fff; outline-offset: -2px }
+.poster-controls .ic { width: 15px; height: 15px }
+.poster-play .play-line,.poster-play[data-paused="true"] .pause-line { display: none }
+.poster-play[data-paused="true"] .play-line { display: block }
+.poster-heading {
+  grid-area: 2/2/3/3; display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 8px; min-width: 0; padding: 3px clamp(14px,2vw,35px) clamp(14px,1.5vw,25px)
+}
+.catalog-head h1 {
+  display: block; min-width: 0; font-size: clamp(44px,4.8vw,79px);
+  font-weight: 650; line-height: .98; letter-spacing: -.06em
+}
+.catalog-head h1 span { display: block; white-space: nowrap }
+.poster-total { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; white-space: nowrap; font-size: 13px }
+#catalog-total {
+  font: 590 clamp(30px,3.3vw,59px)/.88 "Helvetica Neue",Arial,sans-serif;
+  color: var(--ink); letter-spacing: -.065em
+}
+.catalog-head .view-switch {
+  grid-area: 1/2/2/3; justify-self: end; align-self: start; margin: 10px 13px 0;
+  background: transparent; border: 0; padding: 0; gap: 0
+}
+.catalog-head .view-switch button {
+  color: var(--ink); border: 1px solid transparent; border-radius: 18px;
+  padding-inline: 10px; min-height: 29px; background: transparent
+}
+.catalog-head .view-switch button[aria-pressed="true"] { color: white; background: var(--ink); border-color: var(--ink) }
+.edition-strip { margin: 0 0 7px; padding: 9px 0; border-top: 0; border-bottom-color: var(--ink) }
+.edition-strip a[aria-current] { text-decoration: none }
+.topic-link,.edition-link { transition: background-color 190ms ease-out,color 130ms,scale 130ms }
+.topic-link::after { position: absolute; inset: auto 12px -9px; height: 3px; content: ""; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform 200ms cubic-bezier(.2,.72,.2,1) }
+.topic-link[aria-current]::after { transform: scaleX(1) }
+.edition-link[aria-current],.collection-back,.detail-copy .source-link { color: var(--red-text) }
+.chip[aria-pressed="true"]::after { background: var(--red); height: 3px }
+.chip[aria-pressed="true"] { color: var(--red-text) }
+.search-box:focus-within { outline-color: var(--red-text) }
+.dark-btn,.empty button,.studio-finishes button[aria-pressed="true"] { color: var(--ink); background: var(--red); border-color: var(--red) }
+.dark-btn[aria-pressed="true"],.options button[aria-pressed="true"],.studio-stamps button[aria-pressed="true"],.studio-ip[aria-pressed="true"] {
+  color: var(--red-text); border-color: var(--red-text); background: #ffe6ef
+}
+#cards .save-icon[aria-pressed="true"],.exhibit-save[aria-pressed="true"] { background: var(--red); color: var(--ink); border-color: var(--red) }
+#cards .card-name { font-weight: 560 }
+.showcase { background: #f1e7e7 }
+.index-item[aria-pressed="true"] { border-color: var(--red); background: #ffedf3; color: var(--ink) }
+#gallery { background: #fff0f4 }
+#cover-title { color: var(--red-text) }
+.studio-header { border-bottom-color: var(--red) }
+.studio-group input[type="range"] { accent-color: var(--red-text) }
+.dialog-head { border-top: 3px solid var(--red) }
+@media(hover:hover) and (pointer:fine) {
+  .head-inner nav a:hover,.head-inner .source-open:hover { color: var(--ink); background: #ffe0eb }
+  .head-inner nav a[aria-current]:hover { background: var(--red) }
+  .topic-link:hover::after { transform: scaleX(.45) }
+  .topic-link[aria-current]:hover::after { transform: scaleX(1) }
+  .poster-object:hover img { scale: 1.045 }
+  .poster-controls button:hover { color: var(--ink); background: var(--red) }
+  .card-main:hover .card-name { color: var(--red-text) }
+  .folder-button:hover,.dark-btn:hover { color: var(--ink); background: #ff699e }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .poster-heading h1 { animation: poster-title-in 440ms cubic-bezier(.2,.75,.2,1) both }
+  @keyframes poster-title-in { from { clip-path: inset(0 0 92% 0); transform: translateY(5px) } to { clip-path: inset(0); transform: translateY(0) } }
+}
+@media(max-width:850px) {
+  .poster-controls { padding-inline: 3px }
+  .poster-position { flex-basis: 100% }
+  .poster-controls button { height: 28px; width: 25px }
+}
+@media(max-width:650px) {
+  .head-inner { height: 46px; column-gap: 0; padding-inline: var(--edge) 0 }
+  .head-inner nav { gap: 0 }
+  .head-inner nav a,.head-inner .source-open,.folder-button { padding-inline: 9px; font-size: 12px }
+  #catalog { padding-top: 12px }
+  .catalog-head { grid-template-columns: 46% 54%; min-height: 140px }
+  .poster-stage { grid-template-columns: 21% 70% 9%; grid-template-rows: 1fr 32px }
+  .poster-object:first-child { grid-area: 1/2/2/3 }
+  .poster-controls { grid-area: 2/1/3/4; justify-self: stretch; align-self: stretch; justify-content: flex-start; flex-wrap: nowrap; padding: 0 3px }
+  .poster-position { flex-basis: auto; font-size: 10px; margin-right: auto }
+  .poster-controls button { width: 32px; height: 32px }
+  .poster-caption { padding: 3px 5px; font-size: 11px }
+  .poster-heading { padding: 3px 9px 13px; gap: 4px }
+  .catalog-head h1 { font-size: clamp(27px,7.2vw,45px); line-height: 1.05 }
+  .poster-total { font-size: 11px; gap: 2px }
+  #catalog-total { font-size: clamp(21px,5.2vw,33px) }
+  .catalog-head .view-switch { margin: 5px 4px 0 }
+  .catalog-head .view-switch .ic { display: none }
+  .catalog-head .view-switch button { min-height: 30px; padding-inline: 6px }
+  .edition-strip { padding: 0 0 7px }
+  .topic-link::after { bottom: -7px }
+}
+@media(max-width:365px) {
+  .head-inner nav a,.folder-button { padding-inline: 7px }
+  .catalog-head { min-height: 132px }
+  .poster-heading { padding-inline: 7px }
+  .catalog-head h1 { font-size: 25px }
+  .catalog-head .view-switch button { font-size: 12px; padding-inline: 4px }
+}
+@media(prefers-reduced-motion:reduce) {
+  .poster-object:hover img { scale: 1 }
+}
+
+/* Fixed title lettering rendered from the brand's DouYinFaXianSans Heavy.
+   Live text provides selection, search and an accessible heading on every device. */
+.faxian-word { display: block; font-family: "DouYinFaXianSans Heavy","抖音发现体 Heavy","PingFang SC",sans-serif }
+@supports (mask-image: url("")) or (-webkit-mask-image: url("")) {
+  .faxian-word { position: relative; display: block; width: var(--word-width); height: .92em }
+  .faxian-word + .faxian-word { margin-top: .07em }
+  .faxian-selection { --word-width: 3.74em; --lettering: url("assets/faxian-selection.png") }
+  .faxian-lab { --word-width: 2.83em; --lettering: url("assets/faxian-lab.png") }
+  .faxian-studio { --word-width: 3.23em; --lettering: url("assets/faxian-studio.png") }
+  .faxian-word::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; background: currentColor;
+    -webkit-mask: var(--lettering) left center / contain no-repeat;
+    mask: var(--lettering) left center / contain no-repeat
+  }
+  .faxian-word > .heading-text { color: transparent; position: absolute; inset: 0; white-space: nowrap; line-height: 1 }
+}
+@media (forced-colors:active) {
+  .faxian-word::before { display: none }
+  .faxian-word > .heading-text { position: static; color: CanvasText }
+  .faxian-word { width: auto; height: auto }
+}

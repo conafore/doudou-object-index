@@ -11,6 +11,9 @@ const catalogOrder = [...Array.from(openingIds, id => byId.get(id)).filter(Boole
 const categories = ['全部品类',...new Set(products.map(p => p.category))];
 const editionMap = new Map(catalogueWeeks.map(week => [week.start, week]));
 const latestEdition = catalogueWeeks[0];
+const coverIds = new Set([...(latestEdition.coverPicks || []), ...latestEdition.picks.map(pick => pick.id)]);
+const posterPicks = Array.from(coverIds, id => byId.get(id)).filter(Boolean);
+const setPosterItems = createCataloguePoster();
 const topicMap = new Map(catalogueTopics.map(topic => [topic.id, {...topic, picks: new Map()}]));
 for (const week of catalogueWeeks) {
  for (const pick of week.picks) {
@@ -74,6 +77,7 @@ function applyCollectionRoute(animate = false) {
  const serial = ++navigationSerial;
  collectionTransition?.cancel();
  collection=next;
+ setPosterItems(target ? next.items : posterPicks);
  fullReset();
  syncEditionIndex();
  const draw = () => {
@@ -274,6 +278,7 @@ const gallery = createSampleGallery({
 });
 window.addEventListener('storage',e=>{if(e.key!==dbKey)return;saved=readSaved();updateSavedControls();if(state.modal==='folder')fillFolder();else if(byId.has(state.modal)&&document.activeElement.id!=='sample-note')fillProduct(state.modal)});
 mountCover(products);
+setPosterItems(posterPicks);
 editionIndex();
 syncEditionIndex();
 if (/^#(?:topic|week)\//.test(location.hash)) applyCollectionRoute();
