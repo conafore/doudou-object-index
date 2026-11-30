@@ -601,10 +601,10 @@ button.plate:active { scale: 1 }
   --red: #ff005c;
   --red-text: #ae003f;
   --ink: #171417;
-  --canvas: #f7f5ef;
-  --surface: #f0eee8;
-  --secondary: #595652;
-  --line: #d7d3cb;
+  --canvas: #fff;
+  --surface: #fff;
+  --secondary: #58585b;
+  --line: #dedee0;
   --accent: var(--red);
   --edge: clamp(16px,3vw,60px);
   background: var(--canvas);
@@ -726,9 +726,9 @@ input,textarea { caret-color: var(--red-text) }
 }
 #cards .save-icon[aria-pressed="true"],.exhibit-save[aria-pressed="true"] { background: var(--red); color: var(--ink); border-color: var(--red) }
 #cards .card-name { font-weight: 560 }
-.showcase { background: #f1e7e7 }
+.showcase { background: var(--canvas); border: 1px solid var(--line) }
 .index-item[aria-pressed="true"] { border-color: var(--red); background: #ffedf3; color: var(--ink) }
-#gallery { background: #fff0f4 }
+#gallery { background: var(--canvas) }
 #cover-title { color: var(--red-text) }
 .studio-header { border-bottom-color: var(--red) }
 .studio-group input[type="range"] { accent-color: var(--red-text) }
