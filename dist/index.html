@@ -65,6 +65,11 @@
   <section id="catalog" class="shell" aria-labelledby="catalog-title">
     <header class="catalog-head">
       <canvas class="relief-field" aria-hidden="true"></canvas>
+      <div class="poster-heading">
+        <h1 id="catalog-title" data-ink-title tabindex="-1"><span class="faxian-word faxian-selection"><span class="heading-text">文创选品</span></span><span class="faxian-word faxian-lab"><span class="heading-text">研究室</span></span></h1>
+        <p class="poster-total"><strong id="catalog-total"></strong> 款选品，来自小红书与抖店</p>
+        <a class="poster-browse" href="#catalog-tools">浏览全库</a>
+      </div>
       <section class="poster-stage" aria-label="选品轮播" aria-roledescription="轮播">
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
@@ -75,10 +80,6 @@
         </div>
         <span class="sr-only poster-announcement" aria-live="polite"></span>
       </section>
-      <div class="poster-heading">
-        <h1 id="catalog-title" data-ink-title tabindex="-1"><span class="faxian-word faxian-selection"><span class="heading-text">文创选品</span></span><span class="faxian-word faxian-lab"><span class="heading-text">研究室</span></span></h1>
-        <span class="poster-total"><strong id="catalog-total"></strong><span>款选品</span></span>
-      </div>
     </header>
     <section class="edition-strip" aria-label="全库与专题">
       <div class="edition-week">
@@ -94,7 +95,7 @@
       <div><h2 id="collection-title"></h2><p id="collection-description"></p></div>
       <a class="collection-back" href="#catalog">查看全库</a>
     </div>
-        <div class="toolbar">
+        <div class="toolbar" id="catalog-tools">
           <div class="catalog-context">
             <button type="button" id="category-toggle" aria-controls="category-sidebar" aria-expanded="false">
               <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="1.5"/><path d="M8 4v12"/></svg>类别

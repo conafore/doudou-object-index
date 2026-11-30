@@ -326,7 +326,7 @@ function fullReset(){state.category='全部品类';state.channel=state.kind=stat
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,a');if(!e.target.closest('.filter-wrap')&&!$('#filter-panel').hidden)closeFilter();
  if(!b){if(e.target===$('#dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss(true)}return}
- if(b.matches('a[href="#catalog"],a[href="#top"]') && b.hash===location.hash && !e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+ if(b.matches('a[href="#catalog"],a[href="#top"],.poster-browse') && b.hash===location.hash && !e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
   applyCollectionRoute(true);
  }
  if(b.dataset.save){const id=b.dataset.save;toggleSave(id);if(state.modal===id)$('#dialog [data-save]')?.focus({preventScroll:true});return}

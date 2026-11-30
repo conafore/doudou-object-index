@@ -22,7 +22,7 @@ const catalogueTopics = [
 const catalogueWeeks = [
   {
     start: '2026-11-30', end: '2026-12-06', edited: '2026-11-30',
-    coverPicks: ['notes-map-morandi-round-vase','rshop-690d9f90aed1a40015560983', ...newXhsPicks.slice(0,2).map(product=>product.id), 'pine-mini-puzzle','print-spinner'],
+    coverPicks: ['notes-map-art-stack-cups','xhs-shangbo-glazed-vase','rshop-690d9f90aed1a40015560983','notes-map-morandi-round-vase', ...newXhsPicks.slice(0,2).map(product=>product.id), 'pine-mini-puzzle','print-spinner'],
     description: '这一期挑了小红书设计好物、圣诞交换礼物、春节年礼和 3D 打印物件',
     picks: [
       ...newXhsPicks.map(product => ({id:product.id, topic:'xhs-finds', note:product.idea})),
