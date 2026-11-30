@@ -65,12 +65,12 @@
   <section id="catalog" class="shell" aria-labelledby="catalog-title">
     <header class="catalog-head">
       <canvas class="relief-field" aria-hidden="true"></canvas>
-      <section class="poster-stage" aria-label="周选商品轮播" aria-roledescription="轮播">
+      <section class="poster-stage" aria-label="选品轮播" aria-roledescription="轮播">
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
         <div class="poster-controls">
           <span class="poster-position" aria-hidden="true"></span>
-          <button type="button" class="poster-play" aria-label="暂停周选轮播" title="暂停轮播"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path class="pause-line" d="M6 4v10m6-10v10"/><path class="play-line" d="m5 3 9 6-9 6z"/></svg></button>
+          <button type="button" class="poster-play" aria-label="暂停选品轮播" title="暂停轮播"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path class="pause-line" d="M6 4v10m6-10v10"/><path class="play-line" d="m5 3 9 6-9 6z"/></svg></button>
           <button type="button" class="poster-next" aria-label="浏览下一组商品" title="下一组"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="m6 3 6 6-6 6"/></svg></button>
         </div>
         <span class="sr-only poster-announcement" aria-live="polite"></span>
@@ -80,10 +80,13 @@
         <span class="poster-total"><strong id="catalog-total"></strong><span>款选品</span></span>
       </div>
     </header>
-    <section class="edition-strip" aria-label="每周选品与专题">
+    <section class="edition-strip" aria-label="全库与专题">
       <div class="edition-week">
-        <a id="week-link" class="edition-link" href="#week/2026-11-30"></a>
-        <span id="edition-label" class="edition-date"></span>
+        <a id="all-link" class="edition-link" href="#catalog">全库</a>
+        <div class="edition-archive">
+          <a id="week-link" href="#week/2026-11-30"></a>
+          <span id="edition-label" class="edition-date"></span>
+        </div>
       </div>
       <nav id="topic-links" class="topic-links" aria-label="选品专题"></nav>
     </section>

@@ -1036,3 +1036,13 @@ input,textarea { caret-color: var(--red-text) }
   .catalog-head h1 { font-size: 25px }
   .catalog-tools { gap: 5px }
 }
+
+.edition-archive { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 7px; margin-top: 3px }
+.edition-archive a { color: var(--secondary); font-size: 13px }
+.edition-archive a[aria-current="true"],.edition-archive a:hover { color: var(--red-text) }
+.edition-archive .edition-date { display: inline; font-size: 11px; margin-top: 0; white-space: nowrap }
+#cards .picture { aspect-ratio: var(--photo-frame); display: grid; place-items: center }
+#cards .packshot { width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: contain }
+@media(max-width:650px) {
+  .edition-archive { justify-content: flex-end }
+}

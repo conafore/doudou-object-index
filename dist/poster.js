@@ -69,7 +69,7 @@ function createCataloguePoster() {
     play.hidden = next.hidden || reduced.matches;
     play.dataset.paused = String(paused);
     play.title = paused ? '播放轮播' : '暂停轮播';
-    play.setAttribute('aria-label', paused ? '播放周选轮播' : '暂停周选轮播');
+    play.setAttribute('aria-label', paused ? '播放选品轮播' : '暂停选品轮播');
     schedule();
   }
 

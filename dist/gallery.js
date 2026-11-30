@@ -439,5 +439,5 @@ function createSampleGallery({open, sync}) {
     syncPlayButton();
     scheduleAutoplay();
   });
-  return {setItems};
+  return {setItems,setMode};
 }

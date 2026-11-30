@@ -5236,7 +5236,7 @@ const products = [
     "keywords": "蚂乙·高端写实设计宠物照片DIY棒球帽猫咪狗狗头像刺绣鸭舌帽来图定制 蚂乙MaxDemon的店",
     "observedAt": "2026-11-30",
     "cataloguedAt": "2026-11-30",
-    "photoLabel": "小红书店铺图 · 白底整理",
+    "photoLabel": "AI 清晰度优化",
     "originalImage": "assets/original-rshop-68e9ec6c4daabe0001a11a8f.webp",
     "listedAt": "2025-10-11"
   },

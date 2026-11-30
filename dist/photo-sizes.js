@@ -476,7 +476,7 @@ const photoSizes = {
     1250
   ],
   "notes-hnm-sunbird-bookmark": [
-    768,
+    775,
     1250
   ],
   "notes-panda-friends-fox-plush": [
@@ -520,8 +520,8 @@ const photoSizes = {
     890
   ],
   "notes-nmc-qinglian-bookmark": [
-    604,
-    900
+    776,
+    1000
   ],
   "notes-nmc-haiyan-bookmark": [
     712,
@@ -624,8 +624,8 @@ const photoSizes = {
     378
   ],
   "notes-map-art-stack-cups": [
-    900,
-    417
+    1150,
+    694
   ],
   "notes-map-louvre-jewelry-pouch": [
     900,
@@ -700,8 +700,8 @@ const photoSizes = {
     796
   ],
   "rshop-68f8d2ddc8f8b800017946c8": [
-    344,
-    913
+    496,
+    1350
   ],
   "rshop-68f8d60d04ab1900018a38d1": [
     615,
@@ -732,8 +732,8 @@ const photoSizes = {
     1350
   ],
   "rshop-68e9ec6c4daabe0001a11a8f": [
-    820,
-    813
+    1200,
+    1190
   ],
   "rshop-69e06a1302be32000172e565": [
     1099,
@@ -744,8 +744,8 @@ const photoSizes = {
     679
   ],
   "rshop-6a72b0584f10100015618c00": [
-    998,
-    930
+    1122,
+    1430
   ],
   "rshop-6684f738f583bf0001d128c1": [
     787,
@@ -772,8 +772,8 @@ const photoSizes = {
     1350
   ],
   "rshop-695206d7bfa5910001dfd7bf": [
-    848,
-    875
+    1145,
+    1180
   ],
   "rshop-6565a4353edc980001be8b5f": [
     952,
@@ -781,7 +781,7 @@ const photoSizes = {
   ],
   "rshop-69296d07ce3eb50001440942": [
     1250,
-    1144
+    1154
   ],
   "rshop-6a2b9302599c8700014fbb52": [
     509,
