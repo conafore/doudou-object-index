@@ -8,8 +8,8 @@ function mountCover(products) {
   const play = cover.querySelector('.cover-play');
   const dialog = document.querySelector('#dialog');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  const order = ['tinyfox-tomie','snowlove-journal','aet-minibag','bronze-relic','lir-calendar'];
-  const tail = ['kayou-wuji','voice-card','magnet'];
+  const order = ['notes-map-art-stack-cups','festive-ink-persimmon-calendar','xhs-curated-ocean-window','print-crackle-vase','lir-calendar'];
+  const tail = ['rshop-68f8d4b84a000000018df188','voice-card','magnet'];
   const arranged = [...order,...products.map(p=>p.id).filter(id=>!order.includes(id)&&!tail.includes(id)),...tail];
   const sequence = arranged.map(id=>products.find(p=>p.id===id)).filter(Boolean);
   const count = sequence.length;

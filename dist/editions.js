@@ -1,54 +1,100 @@
 'use strict';
 
-// The first catalogue was collected on one date. Later records carry their own date.
 function observationDate(product) {
   return product.observedAt || '2026-11-25';
 }
 
 const newXhsPicks = products.filter(product => product.premium);
+const holidayGroups = [
+  {id: 'christmas', name: '圣诞', description: '桌面装饰、贺卡与交换礼物'},
+  {id: 'new-year', name: '元旦', description: '新年日历、周历和跨年小礼'},
+  {id: 'lunar-new-year', name: '新春', description: '生肖年礼、福字、窗花与节庆摆件'}
+];
+
+const holidayFromCatalogue = {
+  'wondermood-christmas-calendar': 'christmas',
+  'pine-mini-puzzle': 'christmas',
+  'voice-card': 'christmas',
+  'magnet': 'christmas',
+  'rshop-6ac761e22c3f8b00010baf04': 'christmas',
+  'notes-map-morandi-fragrance-box': 'christmas',
+  'aircrop-sock-calendar': 'new-year',
+  'dtr-highlight-calendar': 'new-year',
+  'shaanxi-tang-calendar': 'new-year',
+  'vellum-colour-calendar': 'new-year',
+  'earth-sleepwalk-calendar': 'new-year',
+  'watercolour-wall-calendar': 'new-year',
+  'notes-oolinn-monthly-cards': 'new-year',
+  'xhs-norhor-fine-art': 'new-year',
+  'rshop-65317567e7ebf70001802b30': 'new-year',
+  'jintan-dragon-calendar': 'lunar-new-year',
+  'rshop-6b0863019e968a0001d1e1a9': 'lunar-new-year',
+  'rshop-69df300f85199a000119be72': 'lunar-new-year',
+  'red-shop-68afd15c0991b40001c3d5a1': 'lunar-new-year',
+  'papercut-earring': 'lunar-new-year',
+  'heytea-cloisonne-bowl': 'lunar-new-year',
+  'shm-lock-bells': 'lunar-new-year',
+  'xhs-palace-gourd-magnet': 'lunar-new-year',
+  'notes-nmc-qinglian-bookmark': 'lunar-new-year',
+  'notes-nmc-hall-light-magnet': 'lunar-new-year'
+};
+const printFromCatalogue = new Set(['print-planter','print-switch','print-catprint','print-spinner']);
+const editorialXhs = new Set([
+  'notes-map-art-stack-cups','notes-map-morandi-round-vase',
+  'rshop-690d9f90aed1a40015560983','rshop-6a0ebb57bf25fa00019c3dcc','rshop-6af4851ca5f6d5000124078e',
+  'rshop-69ef79206eeaf7000138c570','rshop-695206d7bfa5910001dfd7bf','rshop-69f33ba7273c7d0001225455',
+  'notes-hnm-sunbird-bookmark','notes-map-louvre-jewelry-pouch',
+  'notes-memex-tuck-card-tn','notes-mocasu-foil-architecture-tote'
+]);
 
 const catalogueTopics = [
-  {id: 'christmas', name: '圣诞特辑', cover: 'wondermood-christmas-calendar',
-    description: '从交换礼物出发，看看哪些小物值得一起拆、一起玩'},
-  {id: 'spring-festival', name: '春节特辑', cover: 'rossin-fu-sticker',
-    description: '把年味带进日常，从剪纸、生肖和团圆茶席挑年礼'},
+  {id: 'festive', name: '节庆特辑', cover: 'festive-ink-persimmon-calendar',
+    description: '圣诞装饰、跨年小礼和新春年礼'},
   {id: '3d-print', name: '3D 打印好物', cover: 'print-planter',
-    description: '看看创作者怎样用打印成型，把一个想法变成手边的小物'},
-  {id: 'xhs-finds', name: '小红书精选',
-    cover: newXhsPicks[0]?.id || 'aircrop-sock-calendar',
-    description: '关注设计品牌、颜值和居家用途，收录可查来源的上新与高互动好物'}
+    description: '从桌面灯具到花器和收纳，浏览有实物参考的打印设计'},
+  {id: 'xhs-finds', name: '小红书精选', cover: 'xhs-curated-ocean-window',
+    description: '独立设计、居家好物和博物馆文创，点开选品可查看小红书来源'}
 ];
+
+const editorialNotes = {
+  'aircrop-sock-calendar': '袜子形状的日历可以挂上衣架，换个月份就像换一件衣服。',
+  'wondermood-christmas-calendar': '日期像彩球一样挂在树枝上。值得看的是，同一张纸怎样兼顾读日期和节日装饰。',
+  'print-planter': '内盆、底座和橙色横框分开成型。打样时换一组框架颜色，就能比较两套桌面配色。',
+  'dtr-highlight-calendar': '木托与月份卡分开，年后还能把喜欢的插画立在桌上。可参考台历翻完后的第二种用法。',
+  'print-switch': '两枚开关像驾驶舱的按键。可以先用尺寸样检查装饰外框怎样给按压留出空间。',
+  'print-catprint': '同一张宠物照可以用不同色阶打印。适合用毛色和胡须的细节，比较浮雕纪念物的辨识度。',
+  'pine-mini-puzzle': '松树轮廓就是包装线索，拆开后还能一起拼完，适合作为交换礼物的参考。',
+  'voice-card': '把一句祝福录进胶片贺卡，拆礼物时就能听到送礼人的声音。',
+  'jintan-dragon-calendar': '丁未羊年的物候随龙鳞装书页逐层展开，适合研究生肖年礼的开合手感。',
+  'red-shop-68afd15c0991b40001c3d5a1': '三晋礼物将这款书签列作过年伴手礼。11 月 30 日复核时，店铺商品卡显示已售 27 件，统计周期未标注。',
+  'papercut-earring': '剪纸花鸟缩小成耳饰，拜年时也能戴。打样时可重点比较远看轮廓与近看细节。',
+  'print-spinner': '按下顶部，足球纹样随球体转动。适合比较不同图案在静止和旋转时的识别度。',
+  'heytea-cloisonne-bowl': '带盖茶碗可以直接放进团圆茶席，适合看传统纹样怎样落到一件常用器物上。',
+  'shm-lock-bells': '小锁和铃铛从书脊垂下，适合参考如何把年礼的祝福藏进一件日用品。',
+};
+
+const festivePicks = products.flatMap(product => {
+  const holiday = product.holiday || holidayFromCatalogue[product.id];
+  return holiday ? [{id: product.id, topic: 'festive', holiday, note: editorialNotes[product.id]}] : [];
+});
+const printPicks = products
+  .filter(product => product.topic==='3d-print' || printFromCatalogue.has(product.id))
+  .map(product => ({id: product.id, topic: '3d-print', note: editorialNotes[product.id]}));
+const xhsPicks = products
+  .filter(product => product.channel==='小红书' && (product.premium || editorialXhs.has(product.id)))
+  .map(product => ({id: product.id, topic: 'xhs-finds', note: editorialNotes[product.id]}));
 
 const catalogueWeeks = [
   {
     start: '2026-11-30', end: '2026-12-06', edited: '2026-11-30',
-    coverPicks: ['notes-map-art-stack-cups','xhs-shangbo-glazed-vase','rshop-690d9f90aed1a40015560983','notes-map-morandi-round-vase', ...newXhsPicks.slice(0,2).map(product=>product.id), 'pine-mini-puzzle','print-spinner'],
-    description: '这一期挑了小红书设计好物、圣诞交换礼物、春节年礼和 3D 打印物件',
-    picks: [
-      ...newXhsPicks.map(product => ({id:product.id, topic:'xhs-finds', note:product.idea})),
-      ...products.filter(product=>product.topic==='3d-print').map(product=>({id:product.id,topic:'3d-print',note:product.idea})),
-      {id:'aircrop-sock-calendar', topic:'xhs-finds', note:'袜子形状的日历可以挂上衣架，换个月份就像换一件衣服。'},
-      {id:'felt-cornucopia-calendar', topic:'xhs-finds', note:'毛毡的触感让台历更像一件桌面摆件，适合看软材料怎样支撑翻页。'},
-      {id:'red-note-6adc79ea000000002c0240ae', topic:'xhs-finds', note:'把断桥雪景缩进迷你画框，能放在书桌上，也适合做城市伴手礼。'},
-      {id: 'wondermood-christmas-calendar', topic: 'christmas', note: '日期像彩球一样挂在树枝上。值得看的是，同一张纸怎样兼顾读日期和节日装饰。'},
-      {id: 'rossin-fu-sticker', topic: 'spring-festival', note: '把四个字放在门贴四角，进门时能一眼读出祝福。适合作为异形年画的版式参考。'},
-      {id: 'print-planter', topic: '3d-print', note: '内盆、底座和橙色横框分开成型。打样时换一组框架颜色，就能比较两套桌面配色。'},
-      {id: 'dtr-highlight-calendar', topic: 'spring-festival', note: '木托与月份卡分开，年后还能把喜欢的插画立在桌上。可参考台历翻完后的第二种用法。'},
-      {id: 'print-switch', topic: '3d-print', note: '两枚开关像驾驶舱的按键。可以先用尺寸样检查装饰外框怎样给按压留出空间。'},
-      {id: 'print-catprint', topic: '3d-print', note: '同一张宠物照可以用不同色阶打印。适合用毛色和胡须的细节，比较浮雕纪念物的辨识度。'},
-      {id: 'pine-mini-puzzle', topic: 'christmas', note: '松树轮廓就是包装线索，拆开后还能一起拼完，适合作为交换礼物的参考。'},
-      {id: 'voice-card', topic: 'christmas', note: '把一句祝福录进胶片贺卡，拆礼物时就能听到送礼人的声音。'},
-      {id: 'snoopy-fairisle-magnet', topic: 'christmas', note: '费尔岛针织纹样有冬日质感，磁吸和挂扣也给小礼物多留了一种用法。'},
-      {id: 'tapi-snow-magnet', topic: 'christmas', note: '雪未来的透明小画框适合作为冬季交换礼物。11 月 30 日复核，小红书整篇新品合集获 1,084 赞、158 收藏，互动由合集中的多款商品共享。'},
-      {id: 'magnet', topic: 'christmas', note: '摇一摇，雪片就会从天坛前落下，值得参考它怎样让人参与冬景。'},
-      {id: 'jintan-dragon-calendar', topic: 'spring-festival', note: '丁未羊年的物候随龙鳞装书页逐层展开，适合研究生肖年礼的开合手感。'},
-      {id: 'red-shop-68afd15c0991b40001c3d5a1', topic: 'spring-festival', note: '三晋礼物将这款书签列作过年伴手礼。11 月 30 日复核时，店铺商品卡显示已售 27 件，统计周期未标注。'},
-      {id: 'papercut-earring', topic: 'spring-festival', note: '剪纸花鸟缩小成耳饰，拜年时也能戴。打样时可重点比较远看轮廓与近看细节。'},
-      {id: 'print-spinner', topic: '3d-print', note: '按下顶部，足球纹样随球体转动。适合比较不同图案在静止和旋转时的识别度。'},
-      {id: 'print-groot', topic: '3d-print', note: '花材从树人头顶长出，种植口也成了造型的一部分。可用不同高度的枝叶试搭桌面比例。'},
-      {id: 'heytea-cloisonne-bowl', topic: 'spring-festival', note: '带盖茶碗可以直接放进团圆茶席，适合看传统纹样怎样落到一件常用器物上。'},
-      {id: 'shm-lock-bells', topic: 'spring-festival', note: '小锁和铃铛从书脊垂下，适合参考如何把年礼的祝福藏进一件日用品。'}
-    ]
+    coverPicks: [
+      'notes-map-art-stack-cups','print-crackle-vase','festive-ink-persimmon-calendar',
+      'xhs-curated-ocean-window','print-planter','wondermood-christmas-calendar',
+      'rshop-68f8d4b84a000000018df188','dtr-highlight-calendar','print-bird-dispenser-top',
+      ...newXhsPicks.map(product => product.id),'pine-mini-puzzle','print-spinner'
+    ],
+    description: '这一期挑了节庆礼物、3D 打印好物和小红书设计作品',
+    picks: [...festivePicks, ...printPicks, ...xhsPicks]
   },
   {
     start: '2026-11-23', end: '2026-11-29', edited: '2026-11-25',
