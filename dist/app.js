@@ -1,0 +1,281 @@
+'use strict';
+const $ = (selector) => document.querySelector(selector);
+const icon = (name) => '<svg class="ic" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
+const escapeText = (v) => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dbKey = 'doudou.object-lab.selections.v1';
+const state = {category:'全部品类',channel:'全部',kind:'全部',query:'',modal:null};
+const byId = new Map(products.map(p => [p.id,p]));
+const openingIds = new Set(['voice-card','aet-head-ring','print-planter','dtr-highlight-calendar','shm-totem-bookmark','shm-jewel-tote','dy-729edc7e20']);
+const catalogOrder = [...Array.from(openingIds, id => byId.get(id)).filter(Boolean), ...products.filter(p => !openingIds.has(p.id))];
+const categories = ['全部品类',...new Set(products.map(p => p.category))];
+const editionMap = new Map(catalogueWeeks.map(week => [week.start, week]));
+const latestEdition = catalogueWeeks[0];
+const topicMap = new Map(catalogueTopics.map(topic => [topic.id, {...topic, picks: new Map()}]));
+for (const week of catalogueWeeks) {
+ for (const pick of week.picks) {
+  const topic = topicMap.get(pick.topic);
+  if (topic && !topic.picks.has(pick.id)) topic.picks.set(pick.id, pick);
+ }
+}
+let collection = {key: 'catalog', items: catalogOrder};
+let selectedWeek = latestEdition;
+const shortDate = date => date.slice(5).replace('-', '.');
+const weekRange = week => shortDate(week.start)+' – '+shortDate(week.end);
+function editionIndex() {
+ const date = $('#edition-date');
+ date.innerHTML = catalogueWeeks.map(week => '<option value="'+week.start+'">'+weekRange(week)+'</option>').join('');
+ date.addEventListener('change', () => { location.hash = 'week/'+date.value });
+ $('#topic-links').innerHTML = [...topicMap.values()].map(topic => {
+  const cover = byId.get(topic.cover);
+  return '<a class="topic-link" href="#topic/'+topic.id+'">'+(cover?'<img src="'+cover.image+'" width="56" height="56" alt="">':'')+
+   '<span>'+topic.name+'<small>'+topic.picks.size+' 款</small></span></a>';
+ }).join('');
+ const time = $('#edition-updated');
+ time.dateTime = latestEdition.edited;
+ time.textContent = latestEdition.edited.replaceAll('-', '.');
+}
+function syncEditionIndex() {
+ const today = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Shanghai'}).format(new Date());
+ const label = selectedWeek.start<=today && today<=selectedWeek.end ? '本周精选' : selectedWeek===latestEdition ? '最新一期' : '往期选品';
+ const link = $('#week-link');
+ link.href = '#week/'+selectedWeek.start;
+ link.innerHTML = label+'<small>'+selectedWeek.picks.length+' 款</small>';
+ $('#edition-date').value = selectedWeek.start;
+ for (const anchor of document.querySelectorAll('.edition-strip a')) {
+  if (anchor.hash.slice(1)===collection.key) anchor.setAttribute('aria-current','true');
+  else anchor.removeAttribute('aria-current');
+ }
+ const context = $('#collection-context');
+ context.hidden = collection.key==='catalog';
+ if (!context.hidden) {
+  $('#collection-title').textContent = collection.title+' · '+collection.items.length+' 款';
+  $('#collection-description').textContent = collection.description;
+ }
+}
+let collectionTransition;
+let navigationSerial = 0;
+function applyCollectionRoute(animate = false) {
+ const key = location.hash.slice(1) || 'catalog';
+ if (key.startsWith('studio') || key==='gallery') return;
+ const [kind, identifier] = key.split('/');
+ const week = kind==='week' && editionMap.get(identifier);
+ const topic = kind==='topic' && topicMap.get(identifier);
+ const targetKey = week || topic ? key : 'catalog';
+ if (targetKey===collection.key) return;
+ const target = week || topic;
+ const picks = week?.picks || (topic && Array.from(topic.picks.values()));
+ const next = target ? {
+  key:targetKey, items:picks.map(pick => byId.get(pick.id)),
+  title:week ? weekRange(week)+' 周选' : topic.name, description:target.description
+ } : {key:'catalog', items:catalogOrder};
+ if (week) selectedWeek=week;
+ const list = $('#cards').hidden ? $('#showcase') : $('#cards');
+ const serial = ++navigationSerial;
+ collectionTransition?.cancel();
+ collection=next;
+ fullReset();
+ syncEditionIndex();
+ const draw = () => {
+  if (serial!==navigationSerial) return;
+  render();
+  if (animate && motion && !list.hidden) {
+   collectionTransition = list.animate([{opacity:.1},{opacity:1}], {duration:160,easing:'ease-out'});
+  }
+ };
+ if (animate && motion && !list.hidden) {
+  collectionTransition = list.animate([{opacity:1},{opacity:.1}], {duration:85,easing:'ease-in',fill:'forwards'});
+  collectionTransition.onfinish = () => { collectionTransition.cancel(); draw() };
+ } else draw();
+}
+let saved = {}, focusBack = null, toastTimer, dismissTimer, filterTimer, searchTimer, lastModal = null;
+function readSaved(){
+ try {const o=JSON.parse(localStorage.getItem(dbKey)||'{}');if(!o||typeof o!=='object'||Array.isArray(o))return {};
+  return Object.fromEntries(Object.entries(o).filter(([id,note])=>byId.has(id)&&typeof note==='string'));
+ }catch{return {}}
+}
+saved=readSaved();
+function notify(text){const toast=$('#toast');toast.textContent=text;toast.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('visible'),1550)}
+function persist(){
+ try {
+  const prior=JSON.parse(localStorage.getItem(dbKey)||'{}');
+  // Hiding a retired item from this edition must not erase someone's earlier notes on it.
+  const retired=Object.entries(prior||{}).filter(([id,note])=>!byId.has(id)&&typeof note==='string');
+  localStorage.setItem(dbKey,JSON.stringify({...Object.fromEntries(retired),...saved}));
+  return true;
+ }catch{notify('浏览器暂时无法保存，选品仅在本次打开期间保留');return false}
+}
+
+const isSaved = id => Object.hasOwn(saved,id);
+function toggleSave(id){
+ const exists=isSaved(id);if(exists)delete saved[id];else saved[id]='';
+ const stored=persist();updateSavedControls();
+ if(state.modal==='folder')fillFolder();else if(state.modal===id)fillProduct(id);
+ if(stored)notify(exists?'已移出选品夹':'已加入选品夹');
+}
+function updateSavedControls(){
+ $('#folder-count').textContent=Object.keys(saved).length;
+ document.querySelectorAll('[data-save]').forEach(b=>{const id=b.dataset.save, on=isSaved(id);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',(on?'移出选品夹 · ':'加入选品夹 · ')+byId.get(id).name);b.title=b.getAttribute('aria-label')});
+}
+function chosen(){const q=state.query.toLowerCase().replace(/\s+/g,'');return collection.items.filter(p=>
+ (state.category==='全部品类'||p.category===state.category)&&(state.channel==='全部'||p.channel===state.channel)&&
+ (state.kind==='全部'||p.kind===state.kind)&&(!q||[p.name,p.keywords||'',p.category,p.channel,p.kind,...p.tags,...[...topicMap.values()].filter(t=>t.picks.has(p.id)).map(t=>t.name)].join(' ').toLowerCase().replace(/\s+/g,'').includes(q)))}
+const photoLabels = {
+ 'wondermood-christmas-calendar':'笔记封面原图',
+ 'dy-4a4d45e13e':'AI 修整白底图',
+ 'muji-m5-organizer':'AI 修整白底图',
+ 'shuhui-pattern-pad':'AI 修整白底图',
+ 'jintan-dragon-calendar':'AI 装帧示意',
+ 'jd-museum-tote':'商品局部',
+ 'shaanxi-tang-calendar':'封面局部'
+};
+function photoLabel(p) { return p.photoLabel || photoLabels[p.id] || (p.caption.includes('AI') ? 'AI 研发概念图' : '商品白底图'); }
+function card(product) {
+ const {id,name,image,channel,category,metric,value} = product;
+ const [width,height] = photoSizes[id];
+ const wide = width / height >= 1.55 && width >= 450;
+ return `<article class="card${wide?' card-wide':''}" data-id="${id}">
+   <button class="card-main" data-product="${id}" aria-label="查看${name}的选品详情">
+     <span class="picture" style="view-transition-name:sample-${id}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}，${photoLabel(product)}" loading="lazy" decoding="async"></span>
+     <span class="card-text">
+       <span class="card-name">${name}</span>
+       <span class="card-type">${category}<span aria-hidden="true">·</span>${channel}${photoLabel(product).startsWith('AI')?'<span aria-hidden="true">·</span>'+photoLabel(product):''}</span>
+       <span class="metric">${metric} <strong>${value}</strong></span>
+     </span>
+   </button>
+   <button class="save-icon" data-save="${id}" type="button">${icon('bookmark')}</button>
+ </article>`;
+}
+function render(){
+ const list=chosen();
+ $('#categories').innerHTML=categories.filter(name => name==='全部品类'||collection.items.some(p=>p.category===name)).map(name => {
+   const label=name==='全部品类' ? '全部 <span class="category-count">'+collection.items.length+'</span>' : name;
+   return '<button class="chip" data-category="'+name+'" aria-pressed="'+(name===state.category)+'">'+label+'</button>';
+ }).join('');
+ $('#result-count').textContent=(collection.title ? collection.title+'，' : '')+'共 '+list.length+' 款选品';
+ $('#cards').innerHTML=list.length?list.map(card).join(''):'<div class="empty"><div><strong>没有匹配的选品</strong><p>换个关键词，或清空筛选再试试</p><button data-action="reset">清空筛选</button></div></div>';
+ gallery.setItems(list);
+ $('.filter-on').hidden=state.channel==='全部'&&state.kind==='全部';
+ updateSavedControls();
+}
+function changeList(update,focusSelector){
+ update();
+ render();
+ if(focusSelector)document.querySelector(focusSelector)?.focus({preventScroll:true});
+}
+function filterContent(){
+ const group=(key,label,opts)=>'<fieldset><legend>'+label+'</legend><div class="options">'+opts.map(v=>'<button type="button" data-filter="'+key+'" data-value="'+v+'" aria-pressed="'+(state[key]===v)+'">'+v+'</button>').join('')+'</div></fieldset>';
+ $('#filter-panel').innerHTML=group('channel','平台来源',['全部','抖店','小红书'])+group('kind','信号类型',['全部',...new Set(products.map(p=>p.kind))])+'<button class="clear" data-action="filter-reset">重置筛选</button>';
+}
+function openFilter(){
+ clearTimeout(filterTimer);const el=$('#filter-panel');el.classList.remove('out');el.hidden=false;filterContent();$('#filter-button').setAttribute('aria-expanded','true');el.querySelector('button')?.focus({preventScroll:true});
+}
+function closeFilter(focus=false){
+ const el=$('#filter-panel');if(el.hidden)return;clearTimeout(filterTimer);$('#filter-button').setAttribute('aria-expanded','false');el.classList.add('out');filterTimer=setTimeout(()=>{el.hidden=true;el.classList.remove('out')},motion?100:0);if(focus)$('#filter-button').focus();
+}
+function head(title,productHeader=false){
+ const label=productHeader ? '<span>'+title+'</span>' : '<h2 id="dialog-title">'+title+'</h2>';
+ return '<div class="dialog-head">'+label+'<button class="close-icon" data-action="close" type="button" aria-label="关闭">'+icon('x')+'</button></div>';
+}
+function fillProduct(id){
+ const p=byId.get(id),on=isSaved(id);const ref=p.originalImage || referenceImages[id];
+ const issue = catalogueWeeks.find(week => week.picks.some(pick => pick.id===id && pick.note));
+ const pick = issue?.picks.find(pick => pick.id===id);
+ const editorialNote = pick ? '<dt>'+shortDate(issue.edited)+' 选编 · '+topicMap.get(pick.topic).name+'</dt><dd>'+escapeText(pick.note)+'</dd>' : '';
+ const photos='<span class="photo-caption">'+photoLabel(p)+'</span>'+(ref?'<a class="original-download" href="'+ref+'" download="'+p.name+'－来源原图.webp">下载来源原图</a>':'');
+ $('#dialog-content').innerHTML=head([p.channel,p.kind,p.status].filter(Boolean).join(' · '),true)+'<div class="detail-grid"><div class="detail-media"><img src="'+p.image+'" alt="'+p.name+'，'+photoLabel(p)+'">'+photos+'</div><div class="detail-copy"><h2 id="dialog-title">'+p.name+'</h2><div class="p-tags">'+p.tags.map(tag=>'<span>'+tag+'</span>').join('')+'</div><div class="evidence"><span class="e-label">'+p.metric+'</span><strong>'+p.value+'</strong><p>'+p.evidence+'</p><small>来源采样 · '+observationDate(p)+'</small></div><dl>'+editorialNote+'<dt>选品理由</dt><dd>'+p.idea+'</dd><dt>打样建议</dt><dd>'+p.sample+'</dd></dl>'+
+ (p.sourceLocator?'<details class="source-guide"><summary>平台复核路径</summary><p>'+escapeText(p.sourceLocator)+'</p>'+(p.corroborationUrl?'<a class="source-link" href="'+escapeText(p.corroborationUrl)+'" target="_blank" rel="noopener noreferrer">查看作者作品页</a>':'')+'</details>':'')+
+ (on?'<label class="note-label">我的打样笔记<textarea id="sample-note" placeholder="记录材质、尺寸或下次要试的做法" maxlength="2000">'+escapeText(saved[id])+'</textarea></label>':'')+
+ '<div class="detail-actions"><button class="dark-btn" data-save="'+id+'" aria-pressed="'+on+'">'+icon(on?'check':'bookmark')+(on?'已加入选品夹':'加入选品夹')+'</button><a class="studio-detail-link" href="#studio/'+id+'">去工坊试样</a><a class="source-link" href="'+p.url+'" target="_blank" rel="noopener noreferrer" title="'+p.source+'">查看原始来源</a></div></div></div>';
+ updateSavedControls();
+}
+function fillFolder(){
+ const ids=Object.keys(saved);$('#dialog-content').innerHTML=head('我的选品夹')+'<div class="panel-pad">'+(ids.length?'<p class="folder-intro">已选 '+ids.length+' 款 · 选品和打样笔记保存在当前浏览器</p>'+ids.map(id=>{const p=byId.get(id);return '<div class="saved-row"><button class="saved-open" data-product="'+id+'"><img src="'+p.image+'" alt=""><span><span class="saved-name">'+p.name+'</span><span class="saved-meta">'+p.category+' · '+(saved[id]?'已有打样笔记':p.tags[0])+'</span></span></button><a class="studio-folder-link" href="#studio/'+id+'" aria-label="用'+p.name+'试样">试样</a><button class="close-icon" data-save="'+id+'" aria-label="移出选品夹 · '+p.name+'">'+icon('x')+'</button></div>'}).join('')+'<div class="folder-footer"><button class="dark-btn" data-action="export">'+icon('download')+'导出选品清单</button></div>':'<div class="empty folder-empty"><div>'+icon('bookmark')+'<p><strong>选品夹还是空的</strong></p><p>点商品图右上角的书签，把想打样的品留在这里</p><button data-action="browse">去选品</button></div></div>')+'</div>';
+}
+function fillSources(){
+ $('#dialog-content').innerHTML=head('来源与采集说明')+'<div class="panel-pad"><section class="source-block"><h3>按周选编</h3><p>每期按周一至周日归档。周刊日期记录编辑选入的时间，选品详情保留来源采样日和原始指标。圣诞、春节专题也收录适合节日送礼的常规款。</p></section><section class="source-block"><h3>抖店</h3><p>商机中心提供关键词近 30 天搜索与成交区间。潜力商品卡使用平台显示的商品销量，具体周期见详情。商家后台链接需要相应店铺权限。</p><a href="'+marketUrl+'" target="_blank" rel="noopener noreferrer">进入抖店商机中心</a></section><section class="source-block"><h3>小红书</h3><p>笔记互动统计截至采集时。套装或新品合集共用一篇笔记时，点赞、收藏与分享归属于整篇内容。小红书店铺的已售数据按商品卡展示。3D 打印创作案例保留作者分享的笔记链接，实物和制作方式经同一作者的作品页交叉核对。</p></section><section class="source-block"><h3>产品图与研发建议</h3><p>图鉴包含平台商品图、原帖单品裁切和 AI 白底研发概念图。商品图按原照取出主体。AI 修整图用于补全被手指等遮挡的部分。龙鳞装日历的原帖是新品预告，页面使用 AI 装帧示意图。备有来源原图的选品可在详情中下载。材质和工艺建议供打样讨论，正式规格以样品为准。</p></section></div>';
+}
+function showModal(target,origin){
+ const el=$('#dialog');const wasOpen=el.open;
+ clearTimeout(dismissTimer);el.classList.remove('leaving');if(!wasOpen){focusBack=origin||document.activeElement;lastModal=null}else if(state.modal==='folder'&&byId.has(target)){lastModal='folder'}
+ state.modal=target;el.classList.toggle('compact',!byId.has(target));
+ if(target==='folder')fillFolder();else if(target==='sources')fillSources();else fillProduct(target);
+ if(!wasOpen){el.showModal();document.body.classList.add('lock')}el.scrollTop=0;
+ const close=el.querySelector('[data-action=close]');close?.focus({preventScroll:true});
+
+}
+let photoTransition = null;
+function movePhoto(from, change, findDestination) {
+ if (!from || !document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches || photoTransition) {
+  change();
+  return;
+ }
+ const root = document.documentElement;
+ root.classList.add('photo-morph');
+ from.style.viewTransitionName = 'detail-photo';
+ let destination;
+ const transition = document.startViewTransition(() => {
+  from.style.removeProperty('view-transition-name');
+  change();
+  destination = findDestination();
+  if (destination) destination.style.viewTransitionName = 'detail-photo';
+ });
+ photoTransition = transition;
+ transition.finished.finally(() => {
+  destination?.style.removeProperty('view-transition-name');
+  from.style.removeProperty('view-transition-name');
+  root.classList.remove('photo-morph');
+  photoTransition = null;
+ });
+}
+function dismiss(force=false){
+ const el=$('#dialog');if(!el.open||el.classList.contains('leaving'))return;
+ if(lastModal==='folder'&&!force){lastModal=null;showModal('folder');return}
+ function finish(){
+  el.close();state.modal=null;lastModal=null;el.classList.remove('leaving');document.body.classList.remove('lock');
+  if(focusBack?.isConnected)focusBack.focus({preventScroll:true});else $('#folder-open').focus({preventScroll:true});
+ }
+ if(focusBack?.dataset.coverId && $('.detail-media img')?.src === focusBack.querySelector('img')?.src){
+  movePhoto($('.detail-media img'), finish, () => focusBack.querySelector('img'));
+ }else{
+  el.classList.add('leaving');dismissTimer=setTimeout(finish,motion?110:0);
+ }
+}
+function exportList(){
+ const rows=[['品名','品类','来源','观察日期','指标','数值','统计口径','打样建议','我的笔记','来源链接'],...Object.keys(saved).map(id=>{const p=byId.get(id);return [p.name,p.category,p.source,observationDate(p),p.metric,p.value,p.evidence,p.sample,saved[id],p.url]})];
+ const safeCell=v=>'"'+(/^[=+@\-\t\r]/.test(String(v))?"'":'')+String(v).replace(/"/g,'""')+'"';
+ const blob=new Blob(['\ufeff'+rows.map(r=>r.map(safeCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='兜兜选品清单.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)
+}
+function fullReset(){state.category='全部品类';state.channel=state.kind='全部';state.query='';$('#search').value=''}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,a');if(!e.target.closest('.filter-wrap')&&!$('#filter-panel').hidden)closeFilter();
+ if(!b){if(e.target===$('#dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss(true)}return}
+ if(b.dataset.save){const id=b.dataset.save;toggleSave(id);if(state.modal===id)$('#dialog [data-save]')?.focus({preventScroll:true});return}
+ if(b.dataset.coverId){movePhoto(b.querySelector('img'),()=>showModal(b.dataset.coverId,b),()=>$('.detail-media img'));return}
+ if(b.dataset.product){showModal(b.dataset.product,b);return}
+ if(b.dataset.category){const c=b.dataset.category;if(state.category!==c)changeList(()=>{state.category=c},e.detail===0?'[data-category="'+c+'"]':null);return}
+ if(b.dataset.filter){const k=b.dataset.filter,v=b.dataset.value;state[k]=v;filterContent();changeList(()=>{});$('#filter-panel [data-filter="'+k+'"][data-value="'+v+'"]')?.focus();return}
+ if(b.classList.contains('source-open')){showModal('sources',b);return}
+ if(b.id==='folder-open'){showModal('folder',b);return}
+ if(b.id==='filter-button'){if(b.getAttribute('aria-expanded')==='true')closeFilter(true);else openFilter();return}
+ switch(b.dataset.action){case 'filter-reset':state.channel=state.kind='全部';closeFilter(true);changeList(()=>{});break;case 'reset':changeList(fullReset);break;case 'close':dismiss();break;case 'browse':dismiss(true);if($('#selection-view').hidden||$('#catalog').hidden)location.hash='catalog';else $('#catalog').scrollIntoView();break;case 'export':exportList();break;}
+});
+$('#search').addEventListener('input',e=>{state.query=e.target.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>changeList(()=>{}),85)});
+$('#dialog').addEventListener('input',e=>{if(e.target.id==='sample-note'&&isSaved(state.modal)){saved[state.modal]=e.target.value;persist()}});
+$('#dialog').addEventListener('cancel',e=>{e.preventDefault();dismiss()});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!$('#filter-panel').hidden&&!$('#dialog').open){closeFilter(true);return}
+ if(e.key==='/'&&!$('#catalog').hidden&&!$('#selection-view').hidden&&!$('#dialog').open&&!e.ctrlKey&&!e.metaKey&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus()}
+});
+const gallery = createSampleGallery({
+ open: (id,trigger) => showModal(id,trigger),
+ sync: updateSavedControls,
+});
+window.addEventListener('storage',e=>{if(e.key!==dbKey)return;saved=readSaved();updateSavedControls();if(state.modal==='folder')fillFolder();else if(byId.has(state.modal)&&document.activeElement.id!=='sample-note')fillProduct(state.modal)});
+mountCover(products);
+editionIndex();
+syncEditionIndex();
+if (/^#(?:topic|week)\//.test(location.hash)) applyCollectionRoute();
+if (!$('#cards').children.length) render();
+window.addEventListener('hashchange',()=>applyCollectionRoute(true));
