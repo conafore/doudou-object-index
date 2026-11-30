@@ -806,3 +806,36 @@ input,textarea { caret-color: var(--red-text) }
   .faxian-word > .heading-text { position: static; color: CanvasText }
   .faxian-word { width: auto; height: auto }
 }
+
+.catalog-head {
+  --field-height: 60px;
+  background: #fff
+}
+.relief-field {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  z-index: -1; pointer-events: none
+}
+.relief-field.painted + .poster-stage { background: transparent }
+.relief-field.painted + .poster-stage::before,.relief-field.painted + .poster-stage::after { display: none }
+.poster-heading { grid-row: 1 / 3; align-self: end; padding-bottom: calc(var(--field-height) + 10px) }
+.catalog-head .view-switch { position: relative; z-index: 1; background: white }
+.poster-controls { background: var(--ink); z-index: 1 }
+#cover-title { color: var(--ink) }
+@media(prefers-reduced-motion:no-preference) {
+  .poster-heading h1 { animation: none }
+  .faxian-word.ink-passing::before,.cover-english .ink-passing {
+    background-color: #d5d4d7;
+    background-image: url("assets/faxian-ink-ramp.png"); background-repeat: repeat-y;
+    background-position: var(--ink-x,-1076px) 0; background-size: 2000px 8px
+  }
+  .cover-english .ink-passing { -webkit-background-clip: text; background-clip: text; color: transparent }
+}
+@media(max-width:850px) { .catalog-head { --field-height: 37px } }
+@media(max-width:650px) {
+  .catalog-head { --field-height: 26px }
+  .poster-heading { padding-bottom: calc(var(--field-height) + 7px) }
+}
+@media(forced-colors:active) {
+  .relief-field { display: none }
+  .cover-english .ink-passing { background: none; color: CanvasText }
+}
