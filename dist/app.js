@@ -19,9 +19,11 @@ function shuffle(items) {
  }
  return order;
 }
+const xhsProducts = products.filter(product=>product.channel==='小红书');
 const catalogOrder = [
- ...shuffle(products.filter(product=>featuredIds.has(product.id))),
- ...shuffle(products.filter(product=>!featuredIds.has(product.id)))
+ ...shuffle(xhsProducts.filter(product=>featuredIds.has(product.id))),
+ ...shuffle(xhsProducts.filter(product=>!featuredIds.has(product.id))),
+ ...shuffle(products.filter(product=>product.channel!=='小红书'))
 ];
 const categories = ['全部品类',...new Set(products.map(p => p.category))];
 const editionMap = new Map(catalogueWeeks.map(week => [week.start, week]));
@@ -186,7 +188,7 @@ function changeList(update,focusSelector){
 }
 function filterContent(){
  const group=(key,label,opts)=>'<fieldset><legend>'+label+'</legend><div class="options">'+opts.map(v=>'<button type="button" data-filter="'+key+'" data-value="'+v+'" aria-pressed="'+(state[key]===v)+'">'+v+'</button>').join('')+'</div></fieldset>';
- $('#filter-panel').innerHTML=group('channel','平台来源',['全部','抖店','小红书'])+group('kind','信号类型',['全部',...new Set(products.map(p=>p.kind))])+'<button class="clear" data-action="filter-reset">重置筛选</button>';
+ $('#filter-panel').innerHTML=group('channel','平台来源',['全部','小红书','抖店'])+group('kind','信号类型',['全部',...new Set(products.map(p=>p.kind))])+'<button class="clear" data-action="filter-reset">重置筛选</button>';
 }
 function openFilter(){
  clearTimeout(filterTimer);const el=$('#filter-panel');el.classList.remove('out');el.hidden=false;filterContent();$('#filter-button').setAttribute('aria-expanded','true');el.querySelector('button')?.focus({preventScroll:true});
