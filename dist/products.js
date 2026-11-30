@@ -2960,7 +2960,7 @@ const products = [
     "value": "358 赞",
     "image": "assets/xhs-shangbo-glazed-vase.webp",
     "caption": "小红书商品图 · 白底整理",
-    "evidence": "用户探店笔记展示了上海博物馆「上博藏瓷」陶瓷主题盒中的彩釉小瓶。 截至 11 月 30 日，此篇笔记 358 赞、164 收藏。",
+    "evidence": "用户探店笔记展示了上海博物馆「上博藏瓷」陶瓷主题盒中的彩釉小瓶。数据属于同一系列的探店笔记。 截至 11 月 30 日，此篇笔记 358 赞、164 收藏。",
     "idea": "微缩比例保留器物原有的肩线与花纹，可以作为一组桌面陈列。",
     "sample": "以两档器身高度试烧，重点检查缩小后纹样的清晰度与釉面色差。",
     "url": "https://www.xiaohongshu.com/discovery/item/6a27a14c000000001c02787c",
@@ -3102,10 +3102,10 @@ const products = [
   },
   {
     "id": "xhs-pumpkin-tape-organizer",
-    "name": "Pumpkin Studio A5 胶带收纳册",
+    "name": "Pumpkin Studio A5 贴纸卷收纳册",
     "category": "纸品文具",
     "tags": [
-      "胶带收纳",
+      "贴纸收纳",
       "插画封面",
       "本月上新"
     ],
@@ -3123,12 +3123,43 @@ const products = [
     "merchant": "Pumpkin Studio 小南瓜",
     "sourceLocator": "查看小红书笔记「Pumpkin studio11月新品合集」。",
     "originalTitle": "Pumpkin studio11月新品合集",
-    "keywords": "Pumpkin Studio A5 胶带收纳册 Pumpkin Studio 小南瓜 胶带收纳 插画封面 本月上新",
+    "keywords": "Pumpkin Studio A5 贴纸卷收纳册 Pumpkin Studio 小南瓜 贴纸收纳 插画封面 本月上新",
     "observedAt": "2026-11-30",
     "publishedAt": "2026-11-24",
     "cataloguedAt": "2026-11-30",
     "photoLabel": "小红书商品图 · 白底整理",
     "originalImage": "assets/original-xhs-pumpkin-tape-organizer.webp",
+    "premium": true
+  },
+  {
+    "id": "xhs-tastien-feng-cat-magnet",
+    "name": "塔斯汀 × 丰子恺「小猫亲人」磁贴",
+    "category": "桌面生活",
+    "tags": [
+      "联名磁贴",
+      "浮雕插画",
+      "活动设计"
+    ],
+    "channel": "小红书",
+    "kind": "品牌活动",
+    "metric": "笔记点赞",
+    "value": "2,416 赞",
+    "image": "assets/xhs-tastien-feng-cat-magnet.webp",
+    "caption": "小红书品牌视频截图 · 白底整理",
+    "evidence": "品牌于 11 月 20 日发布联名短片，展示「小猫亲人」等三款冰箱贴。现有互动数据来自活动短片。 截至 11 月 30 日，此篇笔记 2,416 赞、1,563 收藏。",
+    "idea": "用边缘分层和轻微浮雕保留丰子恺的静态线稿，再以可拆小部件制造连贯的阅读动作。",
+    "sample": "用两档片厚测试边缘轮廓清晰度，观察猫爪与椅腿处最窄的细节。",
+    "url": "https://www.xiaohongshu.com/discovery/item/6afec6370000000023012ee6",
+    "source": "小红书 · 塔斯汀",
+    "merchant": "塔斯汀 × 丰子恺",
+    "sourceLocator": "查看小红书笔记「抽周边大礼包🎁 冰箱贴还能这么玩？！」。",
+    "originalTitle": "抽周边大礼包🎁 冰箱贴还能这么玩？！",
+    "keywords": "塔斯汀 × 丰子恺「小猫亲人」磁贴 塔斯汀 × 丰子恺 联名磁贴 浮雕插画 活动设计",
+    "observedAt": "2026-11-30",
+    "publishedAt": "2026-11-20",
+    "cataloguedAt": "2026-11-30",
+    "photoLabel": "小红书品牌视频截图 · 白底整理",
+    "originalImage": "assets/original-xhs-tastien-feng-cat-magnet.webp",
     "premium": true
   }
 ];

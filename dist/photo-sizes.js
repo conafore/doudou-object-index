@@ -458,5 +458,9 @@ const photoSizes = {
   "xhs-pumpkin-tape-organizer": [
     887,
     1000
+  ],
+  "xhs-tastien-feng-cat-magnet": [
+    895,
+    1000
   ]
 };
