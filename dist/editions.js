@@ -22,10 +22,11 @@ const catalogueTopics = [
 const catalogueWeeks = [
   {
     start: '2026-11-30', end: '2026-12-06', edited: '2026-11-30',
-    coverPicks: [...newXhsPicks.slice(0,2).map(product=>product.id), 'pine-mini-puzzle','print-spinner'],
+    coverPicks: ['notes-map-morandi-round-vase','rshop-690d9f90aed1a40015560983', ...newXhsPicks.slice(0,2).map(product=>product.id), 'pine-mini-puzzle','print-spinner'],
     description: '这一期挑了小红书设计好物、圣诞交换礼物、春节年礼和 3D 打印物件',
     picks: [
       ...newXhsPicks.map(product => ({id:product.id, topic:'xhs-finds', note:product.idea})),
+      ...products.filter(product=>product.topic==='3d-print').map(product=>({id:product.id,topic:'3d-print',note:product.idea})),
       {id:'aircrop-sock-calendar', topic:'xhs-finds', note:'袜子形状的日历可以挂上衣架，换个月份就像换一件衣服。'},
       {id:'felt-cornucopia-calendar', topic:'xhs-finds', note:'毛毡的触感让台历更像一件桌面摆件，适合看软材料怎样支撑翻页。'},
       {id:'red-note-6adc79ea000000002c0240ae', topic:'xhs-finds', note:'把断桥雪景缩进迷你画框，能放在书桌上，也适合做城市伴手礼。'},

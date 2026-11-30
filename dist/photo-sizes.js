@@ -462,5 +462,341 @@ const photoSizes = {
   "xhs-tastien-feng-cat-magnet": [
     895,
     1000
+  ],
+  "notes-ggm-biscuit-bookmarks": [
+    1057,
+    1097
+  ],
+  "notes-shm-scarlet-macaw": [
+    602,
+    900
+  ],
+  "notes-shm-maya-magnets": [
+    1009,
+    1250
+  ],
+  "notes-hnm-sunbird-bookmark": [
+    768,
+    1250
+  ],
+  "notes-panda-friends-fox-plush": [
+    669,
+    1005
+  ],
+  "notes-huaian-building-magnet": [
+    788,
+    900
+  ],
+  "notes-memex-tuck-card-tn": [
+    1097,
+    718
+  ],
+  "notes-bieguan-bigpen-sticky": [
+    858,
+    900
+  ],
+  "notes-enen-art-notebook": [
+    898,
+    1143
+  ],
+  "notes-enen-illustrated-stamp": [
+    1119,
+    1242
+  ],
+  "notes-oolinn-monthly-cards": [
+    992,
+    1250
+  ],
+  "notes-backsoon-onspring-magnet": [
+    796,
+    900
+  ],
+  "notes-pamir-baishahu-bookmark": [
+    923,
+    667
+  ],
+  "notes-shtranslation-swan-bag": [
+    900,
+    890
+  ],
+  "notes-nmc-qinglian-bookmark": [
+    604,
+    900
+  ],
+  "notes-nmc-haiyan-bookmark": [
+    712,
+    900
+  ],
+  "notes-shm-moche-plush": [
+    974,
+    1250
+  ],
+  "notes-fireice-coffee-notebook": [
+    992,
+    1250
+  ],
+  "notes-ng-monet-van-gogh-bookmarks": [
+    814,
+    1250
+  ],
+  "notes-nmc-hall-light-magnet": [
+    987,
+    957
+  ],
+  "notes-misaki-31-memo": [
+    900,
+    856
+  ],
+  "notes-ynm-dianroyal-light-magnet": [
+    508,
+    962
+  ],
+  "notes-kokuyo-campus-stripe-charm": [
+    900,
+    594
+  ],
+  "notes-kokuyo-campus-storage-kit": [
+    900,
+    725
+  ],
+  "notes-kokuyo-campus-sixth-notebook": [
+    900,
+    623
+  ],
+  "notes-mocasu-foil-architecture-tote": [
+    674,
+    1250
+  ],
+  "notes-yanzhi-moonrise-bunny": [
+    900,
+    745
+  ],
+  "notes-shanxi-flying-yu-owl": [
+    839,
+    900
+  ],
+  "notes-shanxi-owl-mudra-plush": [
+    813,
+    1045
+  ],
+  "notes-huaye-panda-calendar": [
+    975,
+    1250
+  ],
+  "notes-miniso-yoyo-christmas-tree": [
+    658,
+    962
+  ],
+  "notes-map-morandi-tote": [
+    674,
+    900
+  ],
+  "notes-map-louvre-computer-bag": [
+    900,
+    832
+  ],
+  "notes-memex-colorfield-graphic-paper": [
+    709,
+    900
+  ],
+  "notes-bieguan-outline-stamp": [
+    1187,
+    712
+  ],
+  "notes-misaki-six-block-stamps": [
+    659,
+    900
+  ],
+  "notes-misaki-stationery-tape": [
+    805,
+    900
+  ],
+  "notes-shm-maize-god-magnet": [
+    900,
+    650
+  ],
+  "notes-map-morandi-round-vase": [
+    553,
+    900
+  ],
+  "notes-map-morandi-fragrance-box": [
+    900,
+    378
+  ],
+  "notes-map-art-stack-cups": [
+    900,
+    417
+  ],
+  "notes-map-louvre-jewelry-pouch": [
+    900,
+    543
+  ],
+  "rshop-699c230606f9da00018bff8a": [
+    922,
+    1201
+  ],
+  "rshop-69f33ba7273c7d0001225455": [
+    784,
+    1239
+  ],
+  "rshop-69533163d0c58a00013ed3d0": [
+    1111,
+    1350
+  ],
+  "rshop-6a71b0c69fb4c800017841de": [
+    803,
+    820
+  ],
+  "rshop-69df64e698fb9300010497c6": [
+    735,
+    1175
+  ],
+  "rshop-6b0863019e968a0001d1e1a9": [
+    599,
+    841
+  ],
+  "rshop-6ac75a550f3f3e0001590506": [
+    832,
+    765
+  ],
+  "rshop-6ac75ac6bb8a9a0001395d1f": [
+    946,
+    1001
+  ],
+  "rshop-69df300f85199a000119be72": [
+    687,
+    820
+  ],
+  "rshop-6ac761e22c3f8b00010baf04": [
+    820,
+    593
+  ],
+  "rshop-652781f64f0a290001754277": [
+    984,
+    993
+  ],
+  "rshop-63763680054b6e0001e21710": [
+    1000,
+    1276
+  ],
+  "rshop-65317567e7ebf70001802b30": [
+    1069,
+    969
+  ],
+  "rshop-650492f80f418e00010736ef": [
+    1002,
+    1269
+  ],
+  "rshop-670cebe475e23c0001604f33": [
+    676,
+    1050
+  ],
+  "rshop-68b53c1a62c1ee00017d0eed": [
+    735,
+    820
+  ],
+  "rshop-673322db4c39cc0001416f16": [
+    1079,
+    796
+  ],
+  "rshop-68f8d2ddc8f8b800017946c8": [
+    344,
+    913
+  ],
+  "rshop-68f8d60d04ab1900018a38d1": [
+    615,
+    820
+  ],
+  "rshop-6ab77090fe9480000138f860": [
+    705,
+    820
+  ],
+  "rshop-69ef79206eeaf7000138c570": [
+    1322,
+    1350
+  ],
+  "rshop-6a0ebb57bf25fa00019c3dcc": [
+    854,
+    881
+  ],
+  "rshop-69ec15f039916f00012f2cf1": [
+    1160,
+    1350
+  ],
+  "rshop-68da2ad07c1a0300011c9410": [
+    934,
+    1350
+  ],
+  "rshop-6adae662238c6b0001993b50": [
+    913,
+    1350
+  ],
+  "rshop-68e9ec6c4daabe0001a11a8f": [
+    820,
+    813
+  ],
+  "rshop-69e06a1302be32000172e565": [
+    1099,
+    1126
+  ],
+  "rshop-69faedb90511b50001d57bff": [
+    952,
+    679
+  ],
+  "rshop-6a72b0584f10100015618c00": [
+    998,
+    930
+  ],
+  "rshop-6684f738f583bf0001d128c1": [
+    787,
+    820
+  ],
+  "rshop-689960f1bc668f0015f22259": [
+    695,
+    1080
+  ],
+  "rshop-690d9f90aed1a40015560983": [
+    847,
+    796
+  ],
+  "rshop-6a4b73a011535800154d1ae5": [
+    645,
+    1044
+  ],
+  "rshop-664c8306fa6f290001591ba8": [
+    1123,
+    1142
+  ],
+  "rshop-69297692ccb9e000010eee8b": [
+    990,
+    1350
+  ],
+  "rshop-695206d7bfa5910001dfd7bf": [
+    848,
+    875
+  ],
+  "rshop-6565a4353edc980001be8b5f": [
+    952,
+    896
+  ],
+  "rshop-69296d07ce3eb50001440942": [
+    1250,
+    1144
+  ],
+  "rshop-6a2b9302599c8700014fbb52": [
+    509,
+    820
+  ],
+  "rshop-6af4851ca5f6d5000124078e": [
+    705,
+    820
+  ],
+  "print-bird-dispenser-top": [
+    1150,
+    1084
+  ],
+  "print-luminous-rose": [
+    864,
+    1150
   ]
 };

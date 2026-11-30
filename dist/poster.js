@@ -23,7 +23,7 @@ function createCataloguePoster() {
     clearTimeout(timer);
     if (pageCount() < 2 || paused || reduced.matches || !inView || hovering ||
         document.hidden || dialog.open || stage.contains(document.activeElement)) return;
-    timer = setTimeout(() => advance(false), 9000);
+    timer = setTimeout(() => advance(false), 5700);
   }
 
   function setPhoto(slot, product, index, animate) {
@@ -51,11 +51,13 @@ function createCataloguePoster() {
     slot.append(face);
     if (!old) return;
     if (!animate || reduced.matches) { old.remove(); return; }
-    const wipe = face.animate([
-      {opacity:0, transform:'translateY(5px)', clipPath:'inset(0 0 12% 0)'},
-      {opacity:1, transform:'translateY(0)', clipPath:'inset(0)'}
-    ], {duration:380, delay:index*65, easing:'cubic-bezier(.2,.75,.22,1)', fill:'backwards'});
-    wipe.finished.then(() => old.remove(), () => old.remove());
+    const timing = {duration:490, delay:index*65, easing:'cubic-bezier(.22,.72,.22,1)', fill:'both'};
+    old.animate([{transform:'translateX(0)',opacity:1},{transform:'translateX(-16%)',opacity:0}],timing);
+    const slide = face.animate([
+      {opacity:0, transform:'translateX(22%)'},
+      {opacity:1, transform:'translateX(0)'}
+    ],timing);
+    slide.finished.then(() => {old.remove();slide.cancel()}, () => old.remove());
   }
 
   function paint(animate) {

@@ -4,7 +4,7 @@ const icon = (name) => '<svg class="ic" aria-hidden="true"><use href="#i-'+name+
 const escapeText = (v) => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dbKey = 'doudou.object-lab.selections.v1';
-const state = {category:'全部品类',channel:'全部',kind:'全部',query:'',modal:null};
+const state = {category:'全部品类',channel:'全部',kind:'全部',period:'全部',query:'',modal:null};
 const byId = new Map(products.map(p => [p.id,p]));
 const featuredIds = new Set([
  'aet-head-ring','print-planter','dtr-highlight-calendar','shm-totem-bookmark',
@@ -39,13 +39,9 @@ for (const week of catalogueWeeks) {
  }
 }
 let collection = {key: 'catalog', items: catalogOrder};
-let selectedWeek = latestEdition;
 const shortDate = date => date.slice(5).replace('-', '.');
 const weekRange = week => shortDate(week.start)+' – '+shortDate(week.end);
 function editionIndex() {
- const date = $('#edition-date');
- date.innerHTML = catalogueWeeks.map(week => '<option value="'+week.start+'">'+weekRange(week)+'</option>').join('');
- date.addEventListener('change', () => { location.hash = 'week/'+date.value });
  $('#topic-links').style.setProperty('--topics', topicMap.size);
  $('#topic-links').innerHTML = [...topicMap.values()].map(topic => {
   const cover = byId.get(topic.cover);
@@ -58,11 +54,11 @@ function editionIndex() {
 }
 function syncEditionIndex() {
  const today = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Shanghai'}).format(new Date());
- const label = selectedWeek.start<=today && today<=selectedWeek.end ? '本周精选' : selectedWeek===latestEdition ? '最新一期' : '往期选品';
+ const label = latestEdition.start<=today && today<=latestEdition.end ? '本周精选' : '最新一期';
  const link = $('#week-link');
- link.href = '#week/'+selectedWeek.start;
- link.innerHTML = label+'<small>'+selectedWeek.picks.length+' 款</small>';
- $('#edition-date').value = selectedWeek.start;
+ link.href = '#week/'+latestEdition.start;
+ link.innerHTML = label+'<small>'+latestEdition.picks.length+' 款</small>';
+ $('#edition-label').textContent = weekRange(latestEdition);
  for (const anchor of document.querySelectorAll('.edition-strip a')) {
   if (anchor.hash.slice(1)===collection.key) anchor.setAttribute('aria-current','true');
   else anchor.removeAttribute('aria-current');
@@ -90,7 +86,6 @@ function applyCollectionRoute(animate = false) {
   key:targetKey, items:catalogOrder.filter(product=>picks.some(pick=>pick.id===product.id)),
   title:week ? weekRange(week)+' 周选' : topic.name, description:target.description
  } : {key:'catalog', items:catalogOrder};
- if (week) selectedWeek=week;
  const list = $('#cards').hidden ? $('#showcase') : $('#cards');
  const serial = ++navigationSerial;
  collectionTransition?.cancel();
@@ -139,9 +134,46 @@ function updateSavedControls(){
  $('#folder-count').textContent=Object.keys(saved).length;
  document.querySelectorAll('[data-save]').forEach(b=>{const id=b.dataset.save, on=isSaved(id);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',(on?'移出选品夹 · ':'加入选品夹 · ')+byId.get(id).name);b.title=b.getAttribute('aria-label')});
 }
-function chosen(){const q=state.query.toLowerCase().replace(/\s+/g,'');return collection.items.filter(p=>
- (state.category==='全部品类'||p.category===state.category)&&(state.channel==='全部'||p.channel===state.channel)&&
- (state.kind==='全部'||p.kind===state.kind)&&(!q||[p.name,p.keywords||'',p.category,p.channel,p.kind,...p.tags,...[...topicMap.values()].filter(t=>t.picks.has(p.id)).map(t=>t.name)].join(' ').toLowerCase().replace(/\s+/g,'').includes(q)))}
+const normalize = value => value.toLowerCase().replace(/\s+/g,'');
+const searchTerms = new Map(products.map(product=>[
+ product.id, normalize([product.name,product.keywords||'',product.category,product.channel,product.kind,...product.tags,
+  ...[...topicMap.values()].filter(topic=>topic.picks.has(product.id)).map(topic=>topic.name)].join(' '))
+]));
+function filteredProducts() {
+ const query=normalize(state.query);
+ const period=editionMap.get(state.period);
+ return collection.items.filter(product=>{
+  const added=product.cataloguedAt||observationDate(product);
+  return (!period || (added>=period.start && added<=period.end)) &&
+   (state.channel==='全部' || product.channel===state.channel) &&
+   (state.kind==='全部' || product.kind===state.kind) &&
+   (!query || searchTerms.get(product.id).includes(query));
+ });
+}
+
+const sidebar = $('#category-sidebar');
+const categoryToggle = $('#category-toggle');
+const compactSidebar = matchMedia('(max-width: 800px)');
+const sidebarStorage = 'doudou.object-lab.sidebar';
+let sidebarPreference;
+try { sidebarPreference=localStorage.getItem(sidebarStorage) } catch {}
+function updateSidebar(open) {
+ sidebar.hidden=!open;
+ $('#catalog-layout').classList.toggle('with-sidebar',open);
+ categoryToggle.setAttribute('aria-expanded',String(open));
+ categoryToggle.title=open?'收起产品类别':'展开产品类别';
+}
+function toggleSidebar(open) {
+ sidebarPreference=open?'open':'closed';
+ try { localStorage.setItem(sidebarStorage,sidebarPreference) } catch {}
+ updateSidebar(open);
+}
+const restoreSidebar = () => updateSidebar(sidebarPreference ? sidebarPreference==='open' : !compactSidebar.matches);
+compactSidebar.addEventListener('change',restoreSidebar);
+categoryToggle.addEventListener('click',()=>toggleSidebar(sidebar.hidden));
+$('#category-hide').addEventListener('click',()=>{toggleSidebar(false);categoryToggle.focus()});
+restoreSidebar();
+
 const photoLabels = {
  'wondermood-christmas-calendar':'笔记封面原图',
  'dy-4a4d45e13e':'AI 修整白底图',
@@ -170,15 +202,23 @@ function card(product) {
  </article>`;
 }
 function render(){
- const list=chosen();
- $('#categories').innerHTML=categories.filter(name => name==='全部品类'||collection.items.some(p=>p.category===name)).map(name => {
-   const label=name==='全部品类' ? '全部 <span class="category-count">'+collection.items.length+'</span>' : name;
-   return '<button class="chip" data-category="'+name+'" aria-pressed="'+(name===state.category)+'">'+label+'</button>';
+ const matches=filteredProducts();
+ const allCategories=state.category==='全部品类';
+ const list=allCategories ? matches : matches.filter(product=>product.category===state.category);
+ const counts=new Map();
+ for(const product of matches) counts.set(product.category,(counts.get(product.category)||0)+1);
+ $('#categories').innerHTML=categories.map(name => {
+   const all=name==='全部品类';
+   const count=all?matches.length:(counts.get(name)||0);
+   return '<button class="chip" type="button" data-category="'+escapeText(name)+'" aria-pressed="'+(name===state.category)+'">'+
+    '<span>'+escapeText(all?'全部类别':name)+'</span><span class="category-count">'+count+'</span></button>';
  }).join('');
- $('#result-count').textContent=(collection.title ? collection.title+'，' : '')+'共 '+list.length+' 款选品';
+ const period=editionMap.get(state.period);
+ $('#result-count').textContent=list.length+' 款'+(period?' · '+weekRange(period):'')+
+  (!allCategories ? ' · '+state.category : '');
  $('#cards').innerHTML=list.length?list.map(card).join(''):'<div class="empty"><div><strong>没有匹配的选品</strong><p>换个关键词，或清空筛选再试试</p><button data-action="reset">清空筛选</button></div></div>';
  gallery.setItems(list);
- $('.filter-on').hidden=state.channel==='全部'&&state.kind==='全部';
+ $('.filter-on').hidden=state.channel==='全部'&&state.kind==='全部'&&state.period==='全部';
  updateSavedControls();
 }
 function changeList(update,focusSelector){
@@ -187,8 +227,15 @@ function changeList(update,focusSelector){
  if(focusSelector)document.querySelector(focusSelector)?.focus({preventScroll:true});
 }
 function filterContent(){
- const group=(key,label,opts)=>'<fieldset><legend>'+label+'</legend><div class="options">'+opts.map(v=>'<button type="button" data-filter="'+key+'" data-value="'+v+'" aria-pressed="'+(state[key]===v)+'">'+v+'</button>').join('')+'</div></fieldset>';
- $('#filter-panel').innerHTML=group('channel','平台来源',['全部','小红书','抖店'])+group('kind','信号类型',['全部',...new Set(products.map(p=>p.kind))])+'<button class="clear" data-action="filter-reset">重置筛选</button>';
+ const group=(key,label,opts)=>'<fieldset><legend>'+label+'</legend><div class="options">'+opts.map(option=>{
+   const value=typeof option==='string'?option:option.value;
+   const caption=typeof option==='string'?option:option.label;
+   return '<button type="button" data-filter="'+key+'" data-value="'+escapeText(value)+'" aria-pressed="'+(state[key]===value)+'">'+escapeText(caption)+'</button>';
+ }).join('')+'</div></fieldset>';
+ const periods=[{value:'全部',label:'全部时间'},...catalogueWeeks.map(week=>({value:week.start,label:weekRange(week)}))];
+ $('#filter-panel').innerHTML=group('period','收录时间',periods)+group('channel','平台来源',['全部','小红书','抖店'])+
+  group('kind','信号类型',['全部',...new Set(products.map(p=>p.kind))])+
+  '<button type="button" class="clear" data-action="filter-reset">重置筛选</button>';
 }
 function openFilter(){
  clearTimeout(filterTimer);const el=$('#filter-panel');el.classList.remove('out');el.hidden=false;filterContent();$('#filter-button').setAttribute('aria-expanded','true');el.querySelector('button')?.focus({preventScroll:true});
@@ -270,7 +317,7 @@ function exportList(){
  const blob=new Blob(['\ufeff'+rows.map(r=>r.map(safeCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'});
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='兜兜选品清单.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)
 }
-function fullReset(){state.category='全部品类';state.channel=state.kind='全部';state.query='';$('#search').value=''}
+function fullReset(){state.category='全部品类';state.channel=state.kind=state.period='全部';state.query='';$('#search').value=''}
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,a');if(!e.target.closest('.filter-wrap')&&!$('#filter-panel').hidden)closeFilter();
  if(!b){if(e.target===$('#dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss(true)}return}
@@ -287,7 +334,7 @@ document.addEventListener('click',e=>{
  if(b.classList.contains('source-open')){showModal('sources',b);return}
  if(b.id==='folder-open'){showModal('folder',b);return}
  if(b.id==='filter-button'){if(b.getAttribute('aria-expanded')==='true')closeFilter(true);else openFilter();return}
- switch(b.dataset.action){case 'filter-reset':state.channel=state.kind='全部';closeFilter(true);changeList(()=>{});break;case 'reset':changeList(fullReset);break;case 'close':dismiss();break;case 'browse':dismiss(true);if($('#selection-view').hidden||$('#catalog').hidden)location.hash='catalog';else $('#catalog').scrollIntoView();break;case 'export':exportList();break;}
+ switch(b.dataset.action){case 'filter-reset':state.channel=state.kind=state.period='全部';closeFilter(true);changeList(()=>{});break;case 'reset':changeList(fullReset);break;case 'close':dismiss();break;case 'browse':dismiss(true);if($('#selection-view').hidden||$('#catalog').hidden)location.hash='catalog';else $('#catalog').scrollIntoView();break;case 'export':exportList();break;}
 });
 $('#search').addEventListener('input',e=>{state.query=e.target.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>changeList(()=>{}),85)});
 $('#dialog').addEventListener('input',e=>{if(e.target.id==='sample-note'&&isSaved(state.modal)){saved[state.modal]=e.target.value;persist()}});
