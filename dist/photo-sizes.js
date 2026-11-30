@@ -1,434 +1,462 @@
 const photoSizes = {
   "voice-card": [
-    695,
-    779
+    1276,
+    1430
   ],
   "dy-c58e227e7d": [
-    482,
-    379
+    1430,
+    1124
   ],
   "shm-totem-bookmark": [
-    448,
-    721
+    889,
+    1430
   ],
   "dy-ca2e98c44e": [
-    551,
-    830
+    949,
+    1430
   ],
   "tinyfox-tomie": [
-    502,
-    799
+    898,
+    1430
   ],
   "shm-jewel-tote": [
-    560,
-    851
+    941,
+    1430
   ],
   "dy-729edc7e20": [
-    622,
-    758
+    1173,
+    1430
   ],
   "ink-orchid-magnet": [
-    406,
-    414
+    1402,
+    1430
   ],
   "magnet": [
-    829,
-    1082
+    1096,
+    1430
   ],
   "dy-34f592efee": [
-    577,
-    827
+    998,
+    1430
   ],
   "snoopy-fairisle-magnet": [
-    364,
-    347
+    1430,
+    1363
   ],
   "dy-cd2e2029b8": [
-    577,
-    448
+    1430,
+    1110
   ],
   "lir-calendar": [
-    644,
-    774
+    1190,
+    1430
   ],
   "pine-mini-puzzle": [
-    499,
-    441
+    1430,
+    1264
   ],
   "dy-c7896c9dc3": [
-    837,
-    592
+    1430,
+    1011
   ],
   "shm-lock-bells": [
-    617,
-    994
+    888,
+    1430
   ],
   "badge": [
-    1097,
-    970
+    1430,
+    1264
   ],
   "dy-8aabd0f419": [
-    429,
-    291
+    1430,
+    970
   ],
   "papercut-earring": [
-    457,
-    622
+    1051,
+    1430
   ],
   "dy-4914f43e85": [
-    864,
-    771
+    1430,
+    1276
   ],
   "perler-mini": [
-    610,
-    660
+    1322,
+    1430
   ],
   "specimen-display-card": [
-    371,
-    413
+    1285,
+    1430
   ],
   "dy-68030ed53d": [
-    403,
-    472
+    1221,
+    1430
   ],
   "wuhua-nicefun-plush": [
-    137,
-    194
+    1010,
+    1430
   ],
   "catcard": [
-    761,
-    1087
+    1001,
+    1430
   ],
   "dy-c80af9e1d2": [
-    451,
-    360
+    1430,
+    1141
   ],
   "shm-jewel-notebook": [
-    533,
-    525
+    1430,
+    1409
   ],
   "dy-bda05f3b45": [
-    781,
-    464
+    1650,
+    980
   ],
   "rabbit": [
-    1162,
-    993
+    1430,
+    1222
   ],
   "papercut-pendant": [
-    224,
-    280
+    1144,
+    1430
   ],
   "dy-f581435e81": [
-    688,
-    854
+    1152,
+    1430
   ],
   "heytea-cloisonne-bowl": [
-    376,
-    331
+    1430,
+    1259
   ],
   "pressed-flower": [
-    399,
-    642
+    889,
+    1430
   ],
   "dy-4a4d45e13e": [
-    1198,
-    1126
+    1430,
+    1344
   ],
   "bebidog-nose-charm": [
-    623,
-    790
+    1128,
+    1430
   ],
   "dy-4ded975582": [
-    455,
-    218
+    1650,
+    791
   ],
   "miniature": [
-    1182,
-    1168
+    1430,
+    1413
   ],
   "ink-orchid-embroidery": [
-    313,
-    313
+    1430,
+    1430
   ],
   "dy-0882458865": [
-    868,
-    778
+    1430,
+    1282
   ],
   "apec-brocade-scarf": [
-    795,
-    700
+    1430,
+    1259
   ],
   "cloud-dollwear": [
-    608,
-    816
+    1065,
+    1430
   ],
   "dy-80637c2227": [
-    498,
-    802
+    888,
+    1430
   ],
   "heytea-cloisonne-magnet": [
-    125,
-    200
+    894,
+    1430
   ],
   "dy-0b8826b32b": [
-    253,
-    407
+    889,
+    1430
   ],
   "block-album": [
-    635,
-    662
+    1372,
+    1430
   ],
   "aet-seated-figure": [
-    604,
-    704
+    1227,
+    1430
   ],
   "dy-251e51ffbf": [
-    345,
-    270
+    1430,
+    1119
   ],
   "muji-m5-organizer": [
-    865,
-    635
+    1430,
+    1050
   ],
   "kayou-wuji": [
-    879,
-    672
+    1430,
+    1093
   ],
   "jd-museum-tote": [
-    712,
-    902
+    1129,
+    1430
   ],
   "aircrop-sock-calendar": [
-    628,
-    713
+    1260,
+    1430
   ],
   "aet-pop-bean": [
-    656,
-    799
+    1174,
+    1430
   ],
   "bronze-relic": [
-    783,
-    634
+    1430,
+    1158
   ],
   "shuhui-pattern-pad": [
-    845,
-    1084
+    1115,
+    1430
   ],
   "aet-vinyl-plush-charm": [
-    564,
-    909
+    887,
+    1430
   ],
   "felt-cornucopia-calendar": [
-    508,
-    516
+    1408,
+    1430
   ],
   "aet-minibag": [
-    482,
-    776
+    888,
+    1430
   ],
   "aet-shoulder-plush": [
-    736,
-    532
+    1430,
+    1034
   ],
   "jintan-dragon-calendar": [
-    1053,
-    484
+    1650,
+    758
   ],
   "aet-flat-plush": [
-    650,
-    868
+    1071,
+    1430
   ],
   "soft-cat": [
-    612,
-    676
+    1295,
+    1430
   ],
   "tapi-snow-magnet": [
-    313,
-    457
+    979,
+    1430
   ],
   "tapi-zoo": [
-    473,
-    502
+    1347,
+    1430
   ],
   "heytea-cloisonne-clip": [
-    106,
-    165
+    919,
+    1430
   ],
   "tea": [
-    1112,
-    953
+    1430,
+    1226
   ],
   "aet-icecream-duo": [
-    523,
-    842
+    888,
+    1430
   ],
   "h3-foil-art": [
-    434,
-    321
+    1430,
+    1058
   ],
   "tapi-cupcake": [
-    572,
-    397
+    1430,
+    992
   ],
   "aet-plushnotebook": [
-    568,
-    807
+    1006,
+    1430
   ],
   "shaanxi-tang-calendar": [
-    225,
-    311
+    1035,
+    1430
   ],
   "aet-head-ring": [
-    542,
-    249
+    1650,
+    758
   ],
   "h3-deskmat": [
-    502,
-    318
+    1650,
+    1045
   ],
   "x11-gintama": [
-    584,
-    807
+    1035,
+    1430
   ],
   "h3-rocking-figure": [
-    309,
-    334
+    1323,
+    1430
   ],
   "vellum-colour-calendar": [
-    317,
-    510
+    889,
+    1430
   ],
   "h3-plush-brooch": [
-    156,
-    123
+    1430,
+    1128
   ],
   "snowlove-journal": [
-    887,
-    981
+    1293,
+    1430
   ],
   "red-shop-695f2728bd92f500013f1983": [
-    333,
-    525
+    907,
+    1430
   ],
   "red-genshin-aurora": [
-    410,
-    594
+    987,
+    1430
   ],
   "earth-sleepwalk-calendar": [
-    534,
-    664
+    1150,
+    1430
   ],
   "sleepy-pig": [
-    754,
-    886
+    1217,
+    1430
   ],
   "red-shop-6a3295c48bca0400018662bf": [
-    517,
-    493
+    1430,
+    1364
   ],
   "red-shop-692e8fe546e53000017113f9": [
-    660,
-    623
+    1430,
+    1350
   ],
   "red-daylight-bjd": [
-    570,
-    918
+    888,
+    1430
   ],
   "bookmark": [
-    1120,
-    708
+    1650,
+    1043
   ],
   "peach-postage-washi": [
-    358,
-    181
+    1650,
+    834
   ],
   "red-shop-69536b9696a9fa0001cfb9a2": [
-    557,
-    457
+    1430,
+    1173
   ],
   "red-note-6adc79ea000000002c0240ae": [
-    298,
-    137
+    1650,
+    759
   ],
   "plush-ragdoll": [
-    535,
-    381
+    1430,
+    1018
   ],
   "red-note-6af87058000000002a019b94": [
-    446,
-    235
+    1650,
+    869
   ],
   "peach-letter-stamps": [
-    162,
-    159
+    1430,
+    1404
   ],
   "red-luo-athlete": [
-    383,
-    434
+    1262,
+    1430
   ],
   "itabag-ribbon": [
-    439,
-    707
+    888,
+    1430
   ],
   "red-note-6afd0e15000000002c00fbd1": [
-    653,
-    760
+    1229,
+    1430
   ],
   "peach-photo-memo": [
-    317,
-    224
+    1430,
+    1010
   ],
   "watercolour-wall-calendar": [
-    560,
-    457
+    1430,
+    1167
   ],
   "h3-layer-ticket": [
-    503,
-    315
+    1650,
+    1033
   ],
   "red-shop-68afd15c0991b40001c3d5a1": [
-    415,
-    439
+    1352,
+    1430
   ],
   "red-shop-69880d12880da20001980821": [
-    545,
-    330
+    1650,
+    999
   ],
   "red-note-6ae9af08000000001100f697": [
-    312,
-    436
+    1023,
+    1430
   ],
   "wondermood-christmas-calendar": [
-    640,
-    904
+    1012,
+    1430
   ],
   "print-planter": [
-    750,
-    893
+    1201,
+    1430
   ],
   "print-switch": [
-    750,
-    556
+    1430,
+    1060
   ],
   "print-spinner": [
-    750,
-    815
+    1316,
+    1430
   ],
   "rossin-fu-sticker": [
-    882,
-    878
+    1430,
+    1424
   ],
   "dtr-highlight-calendar": [
-    555,
-    919
+    864,
+    1430
   ],
   "print-catprint": [
-    750,
-    1042
+    1029,
+    1430
   ],
   "print-groot": [
-    750,
-    949
+    1130,
+    1430
+  ],
+  "xhs-norhor-fine-art": [
+    977,
+    851
+  ],
+  "xhs-shangbo-glazed-vase": [
+    465,
+    1000
+  ],
+  "xhs-palace-gourd-magnet": [
+    983,
+    1321
+  ],
+  "xhs-fendi-mortise-horse": [
+    633,
+    1000
+  ],
+  "xhs-bada-artist-plush": [
+    604,
+    1000
+  ],
+  "xhs-tearsthief-tn": [
+    1000,
+    914
+  ],
+  "xhs-pumpkin-tape-organizer": [
+    887,
+    1000
   ]
 };

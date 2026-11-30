@@ -11,7 +11,7 @@
   const mix = (a, b, k) => a + (b - a) * k;
   const frameSize = 56;
   const shades = 48;
-  const colours = [[255,229,238],[255,143,180],[255,57,125],[255,0,92],[192,0,68],[85,3,34]];
+  const colours = [[252,251,252],[240,236,239],[230,219,225],[247,153,185],[255,0,92],[201,0,73]];
   let atlas;
 
   function material() {
@@ -58,20 +58,20 @@
     function draw() {
       ctx.setTransform(dpr,0,0,dpr,0,0);
       ctx.clearRect(0,0,width,height);
-      const radius=pitch*4.9;
+      const radius=pitch*4.15;
       for(const tile of tiles){
         const dx=tile.x-px,dy=tile.y-py,dist=Math.hypot(dx,dy);
-        const force=amount*(1-clamp(dist/radius))**1.55;
+        const force=amount*(1-clamp(dist/radius))**1.7;
         const dirX=dist>.01?dx/dist:1,dirY=dist>.01?dy/dist:0;
-        const slide=radius*.67*force, lift=pitch*.44*force;
+        const slide=radius*.42*force, lift=pitch*.30*force;
         const x=tile.x+dirX*slide,y=tile.y+dirY*slide-lift*.44;
-        const rx=-dirY*force*.78,ry=dirX*force*.9;
+        const rx=-dirY*force*.54,ry=dirX*force*.68;
         const scale=1+force*.14,size=pitch*.998,half=size/2;
         ctx.setTransform(dpr*scale*Math.cos(ry),0,dpr*scale*Math.sin(rx)*Math.sin(ry),dpr*scale*Math.cos(rx),dpr*x,dpr*y);
         if(force>.025){
-          ctx.fillStyle='rgba(53,9,28,'+(.06+force*.23)+')';
+          ctx.fillStyle='rgba(53,9,28,'+(.06+force*.15)+')';
           ctx.beginPath();ctx.roundRect(-half+lift*.22,-half+lift*.60,size,size,Math.max(1,pitch*.085));ctx.fill();
-          ctx.fillStyle='#8b1641';
+          ctx.fillStyle='#987888';
           ctx.beginPath();ctx.roundRect(-half+lift*dirX*.13,-half+lift*.25,size,size,Math.max(1,pitch*.085));ctx.fill();
         }
         ctx.drawImage(atlas,tile.tone*frameSize,0,frameSize,frameSize,-half,-half,size,size);
@@ -98,16 +98,17 @@
       canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
       const cols=Math.max(20,Math.round(width/Math.min(29,Math.max(14,width/48))));
       pitch=width/cols;
-      const split=header.querySelector('.poster-stage').offsetWidth;
+      const stage=header.querySelector('.poster-stage');
+      const split=stage.offsetLeft;
       const band=parseFloat(getComputedStyle(header).getPropertyValue('--field-height'));
       const rows=Math.ceil(height/pitch);
       tiles=[];
       for(let col=0;col<cols;col++){
         const right=(col+.5)*pitch>=split;
-        const top=right ? height-band : 0;
-        const panelRows=right ? Math.ceil(band/pitch) : rows;
+        const top=right ? 0 : height-band;
+        const panelRows=right ? rows : Math.ceil(band/pitch);
         for(let row=0;row<panelRows;row++){
-          const v=right ? (row+.38)/(band/pitch) : row/Math.max(1,panelRows-1);
+          const v=right ? row/Math.max(1,panelRows-1)*.40 : (row+.22)/(band/pitch);
           const wave=Math.sin(col*.24)*.075+Math.cos(col*.5+row*.5)*.022;
           tiles.push({x:(col+.5)*pitch,y:top+(row+.5)*pitch,tone:Math.round(clamp(v+wave)*(shades-1))});
         }
@@ -160,7 +161,7 @@
       title.lines.forEach((line,index)=>{
         const bounds=line.getBoundingClientRect();
         const scroll=clamp((innerHeight*.97-bounds.top)/(innerHeight*.32));
-        const elapsed=clamp((now-title.entered-index*105)/850);
+        const elapsed=clamp((now-title.entered-index*95)/720);
         const progress=Math.min(scroll,1-(1-elapsed)**1.7);
         const position=-1076+progress*(bounds.width+136);
         if(progress<1)line.style.setProperty('--ink-x',position.toFixed(2)+'px');

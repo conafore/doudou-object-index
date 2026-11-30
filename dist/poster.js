@@ -23,7 +23,7 @@ function createCataloguePoster() {
     clearTimeout(timer);
     if (pageCount() < 2 || paused || reduced.matches || !inView || hovering ||
         document.hidden || dialog.open || stage.contains(document.activeElement)) return;
-    timer = setTimeout(() => advance(false), 6200);
+    timer = setTimeout(() => advance(false), 9000);
   }
 
   function setPhoto(slot, product, index, animate) {
@@ -52,8 +52,9 @@ function createCataloguePoster() {
     if (!old) return;
     if (!animate || reduced.matches) { old.remove(); return; }
     const wipe = face.animate([
-      {clipPath:'inset(100% 0 0 0)'}, {clipPath:'inset(0 0 0 0)'}
-    ], {duration:360, delay:index*45, easing:'cubic-bezier(.2,.75,.22,1)', fill:'backwards'});
+      {opacity:0, transform:'translateY(5px)', clipPath:'inset(0 0 12% 0)'},
+      {opacity:1, transform:'translateY(0)', clipPath:'inset(0)'}
+    ], {duration:380, delay:index*65, easing:'cubic-bezier(.2,.75,.22,1)', fill:'backwards'});
     wipe.finished.then(() => old.remove(), () => old.remove());
   }
 

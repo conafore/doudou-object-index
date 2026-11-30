@@ -5,21 +5,30 @@ function observationDate(product) {
   return product.observedAt || '2026-11-25';
 }
 
+const newXhsPicks = products.filter(product => product.premium);
+
 const catalogueTopics = [
   {id: 'christmas', name: '圣诞特辑', cover: 'wondermood-christmas-calendar',
     description: '从交换礼物出发，看看哪些小物值得一起拆、一起玩'},
   {id: 'spring-festival', name: '春节特辑', cover: 'rossin-fu-sticker',
     description: '把年味带进日常，从剪纸、生肖和团圆茶席挑年礼'},
   {id: '3d-print', name: '3D 打印好物', cover: 'print-planter',
-    description: '看看创作者怎样用打印成型，把一个想法变成手边的小物'}
+    description: '看看创作者怎样用打印成型，把一个想法变成手边的小物'},
+  {id: 'xhs-finds', name: '小红书精选',
+    cover: newXhsPicks[0]?.id || 'aircrop-sock-calendar',
+    description: '关注设计品牌、颜值和居家用途，收录可查来源的上新与高互动好物'}
 ];
 
 const catalogueWeeks = [
   {
     start: '2026-11-30', end: '2026-12-06', edited: '2026-11-30',
-    coverPicks: ['pine-mini-puzzle','print-spinner'],
-    description: '这一期挑了适合交换的圣诞礼物、带回家的年礼和桌面上的 3D 打印小物',
+    coverPicks: [...newXhsPicks.slice(0,2).map(product=>product.id), 'pine-mini-puzzle','print-spinner'],
+    description: '这一期挑了小红书设计好物、圣诞交换礼物、春节年礼和 3D 打印物件',
     picks: [
+      ...newXhsPicks.map(product => ({id:product.id, topic:'xhs-finds', note:product.idea})),
+      {id:'aircrop-sock-calendar', topic:'xhs-finds', note:'袜子形状的日历可以挂上衣架，换个月份就像换一件衣服。'},
+      {id:'felt-cornucopia-calendar', topic:'xhs-finds', note:'毛毡的触感让台历更像一件桌面摆件，适合看软材料怎样支撑翻页。'},
+      {id:'red-note-6adc79ea000000002c0240ae', topic:'xhs-finds', note:'把断桥雪景缩进迷你画框，能放在书桌上，也适合做城市伴手礼。'},
       {id: 'wondermood-christmas-calendar', topic: 'christmas', note: '日期像彩球一样挂在树枝上。值得看的是，同一张纸怎样兼顾读日期和节日装饰。'},
       {id: 'rossin-fu-sticker', topic: 'spring-festival', note: '把四个字放在门贴四角，进门时能一眼读出祝福。适合作为异形年画的版式参考。'},
       {id: 'print-planter', topic: '3d-print', note: '内盆、底座和橙色横框分开成型。打样时换一组框架颜色，就能比较两套桌面配色。'},

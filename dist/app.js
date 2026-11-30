@@ -6,8 +6,23 @@ const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dbKey = 'doudou.object-lab.selections.v1';
 const state = {category:'全部品类',channel:'全部',kind:'全部',query:'',modal:null};
 const byId = new Map(products.map(p => [p.id,p]));
-const openingIds = new Set(['voice-card','aet-head-ring','print-planter','dtr-highlight-calendar','shm-totem-bookmark','shm-jewel-tote','dy-729edc7e20']);
-const catalogOrder = [...Array.from(openingIds, id => byId.get(id)).filter(Boolean), ...products.filter(p => !openingIds.has(p.id))];
+const featuredIds = new Set([
+ 'aet-head-ring','print-planter','dtr-highlight-calendar','shm-totem-bookmark',
+ 'aircrop-sock-calendar','felt-cornucopia-calendar','red-note-6adc79ea000000002c0240ae',
+ ...products.filter(product=>product.premium).map(product=>product.id)
+]);
+function shuffle(items) {
+ const order = items.slice();
+ for(let end=order.length-1;end>0;end--){
+  const index = Math.floor(Math.random()*(end+1));
+  [order[end],order[index]] = [order[index],order[end]];
+ }
+ return order;
+}
+const catalogOrder = [
+ ...shuffle(products.filter(product=>featuredIds.has(product.id))),
+ ...shuffle(products.filter(product=>!featuredIds.has(product.id)))
+];
 const categories = ['全部品类',...new Set(products.map(p => p.category))];
 const editionMap = new Map(catalogueWeeks.map(week => [week.start, week]));
 const latestEdition = catalogueWeeks[0];
@@ -29,6 +44,7 @@ function editionIndex() {
  const date = $('#edition-date');
  date.innerHTML = catalogueWeeks.map(week => '<option value="'+week.start+'">'+weekRange(week)+'</option>').join('');
  date.addEventListener('change', () => { location.hash = 'week/'+date.value });
+ $('#topic-links').style.setProperty('--topics', topicMap.size);
  $('#topic-links').innerHTML = [...topicMap.values()].map(topic => {
   const cover = byId.get(topic.cover);
   return '<a class="topic-link" href="#topic/'+topic.id+'">'+(cover?'<img src="'+cover.image+'" width="56" height="56" alt="">':'')+
@@ -69,7 +85,7 @@ function applyCollectionRoute(animate = false) {
  const target = week || topic;
  const picks = week?.picks || (topic && Array.from(topic.picks.values()));
  const next = target ? {
-  key:targetKey, items:picks.map(pick => byId.get(pick.id)),
+  key:targetKey, items:catalogOrder.filter(product=>picks.some(pick=>pick.id===product.id)),
   title:week ? weekRange(week)+' 周选' : topic.name, description:target.description
  } : {key:'catalog', items:catalogOrder};
  if (week) selectedWeek=week;
@@ -135,9 +151,10 @@ const photoLabels = {
 };
 function photoLabel(p) { return p.photoLabel || photoLabels[p.id] || (p.caption.includes('AI') ? 'AI 研发概念图' : '商品白底图'); }
 function card(product) {
- const {id,name,image,channel,category,metric,value} = product;
+ const {id,image} = product;
+ const [name,channel,category,metric,value] = ['name','channel','category','metric','value'].map(key=>escapeText(product[key]));
  const [width,height] = photoSizes[id];
- const wide = width / height >= 1.55 && width >= 450;
+ const wide = width / height >= 1.55 && !product.singleColumn;
  return `<article class="card${wide?' card-wide':''}" data-id="${id}">
    <button class="card-main" data-product="${id}" aria-label="查看${name}的选品详情">
      <span class="picture" style="view-transition-name:sample-${id}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}，${photoLabel(product)}" loading="lazy" decoding="async"></span>
@@ -197,7 +214,7 @@ function fillFolder(){
  const ids=Object.keys(saved);$('#dialog-content').innerHTML=head('我的选品夹')+'<div class="panel-pad">'+(ids.length?'<p class="folder-intro">已选 '+ids.length+' 款 · 选品和打样笔记保存在当前浏览器</p>'+ids.map(id=>{const p=byId.get(id);return '<div class="saved-row"><button class="saved-open" data-product="'+id+'"><img src="'+p.image+'" alt=""><span><span class="saved-name">'+p.name+'</span><span class="saved-meta">'+p.category+' · '+(saved[id]?'已有打样笔记':p.tags[0])+'</span></span></button><a class="studio-folder-link" href="#studio/'+id+'" aria-label="用'+p.name+'试样">试样</a><button class="close-icon" data-save="'+id+'" aria-label="移出选品夹 · '+p.name+'">'+icon('x')+'</button></div>'}).join('')+'<div class="folder-footer"><button class="dark-btn" data-action="export">'+icon('download')+'导出选品清单</button></div>':'<div class="empty folder-empty"><div>'+icon('bookmark')+'<p><strong>选品夹还是空的</strong></p><p>点商品图右上角的书签，把想打样的品留在这里</p><button data-action="browse">去选品</button></div></div>')+'</div>';
 }
 function fillSources(){
- $('#dialog-content').innerHTML=head('来源与采集说明')+'<div class="panel-pad"><section class="source-block"><h3>按周选编</h3><p>每期按周一至周日归档。周刊日期记录编辑选入的时间，选品详情保留来源采样日和原始指标。圣诞、春节专题也收录适合节日送礼的常规款。</p></section><section class="source-block"><h3>抖店</h3><p>商机中心提供关键词近 30 天搜索与成交区间。潜力商品卡使用平台显示的商品销量，具体周期见详情。商家后台链接需要相应店铺权限。</p><a href="'+marketUrl+'" target="_blank" rel="noopener noreferrer">进入抖店商机中心</a></section><section class="source-block"><h3>小红书</h3><p>笔记互动统计截至采集时。套装或新品合集共用一篇笔记时，点赞、收藏与分享归属于整篇内容。小红书店铺的已售数据按商品卡展示。3D 打印创作案例保留作者分享的笔记链接，实物和制作方式经同一作者的作品页交叉核对。</p></section><section class="source-block"><h3>产品图与研发建议</h3><p>图鉴包含平台商品图、原帖单品裁切和 AI 白底研发概念图。商品图按原照取出主体。AI 修整图用于补全被手指等遮挡的部分。龙鳞装日历的原帖是新品预告，页面使用 AI 装帧示意图。备有来源原图的选品可在详情中下载。材质和工艺建议供打样讨论，正式规格以样品为准。</p></section></div>';
+ $('#dialog-content').innerHTML=head('来源与采集说明')+'<div class="panel-pad"><section class="source-block"><h3>按周选编</h3><p>每期按周一至周日归档。周刊日期记录编辑选入的时间，选品详情保留来源采样日和原始指标。圣诞、春节专题也收录适合节日送礼的常规款。</p></section><section class="source-block"><h3>抖店</h3><p>商机中心提供关键词近 30 天搜索与成交区间。潜力商品卡使用平台显示的商品销量，具体周期见详情。商家后台链接需要相应店铺权限。</p><a href="'+marketUrl+'" target="_blank" rel="noopener noreferrer">进入抖店商机中心</a></section><section class="source-block"><h3>小红书</h3><p>笔记互动统计截至采集时。套装或新品合集共用一篇笔记时，点赞、收藏与分享归属于整篇内容。小红书店铺的已售数据按商品卡展示。3D 打印创作案例保留作者分享的笔记链接，实物和制作方式经同一作者的作品页交叉核对。</p></section><section class="source-block"><h3>产品图与研发建议</h3><p>图鉴包含平台商品图、原帖单品裁切和 AI 白底研发概念图。商品图按原照取出主体。AI 修整图用于补全被手指等遮挡的部分。龙鳞装日历的原帖是新品预告，页面使用 AI 装帧示意图。本次更新统一重做白底图，能匹配到更清晰源照片的优先恢复原照；低清底稿保留原始细节并做适度锐化。备有来源原图的选品可在详情中下载。材质和工艺建议供打样讨论，正式规格以样品为准。</p></section></div>';
 }
 function showModal(target,origin){
  const el=$('#dialog');const wasOpen=el.open;
@@ -239,7 +256,7 @@ function dismiss(force=false){
   el.close();state.modal=null;lastModal=null;el.classList.remove('leaving');document.body.classList.remove('lock');
   if(focusBack?.isConnected)focusBack.focus({preventScroll:true});else $('#folder-open').focus({preventScroll:true});
  }
- if(focusBack?.dataset.coverId && $('.detail-media img')?.src === focusBack.querySelector('img')?.src){
+ if(focusBack?.matches('[data-cover-id],.card-main,.poster-object') && $('.detail-media img')?.src === focusBack.querySelector('img')?.src){
   movePhoto($('.detail-media img'), finish, () => focusBack.querySelector('img'));
  }else{
   el.classList.add('leaving');dismissTimer=setTimeout(finish,motion?110:0);
@@ -257,7 +274,12 @@ document.addEventListener('click',e=>{
  if(!b){if(e.target===$('#dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss(true)}return}
  if(b.dataset.save){const id=b.dataset.save;toggleSave(id);if(state.modal===id)$('#dialog [data-save]')?.focus({preventScroll:true});return}
  if(b.dataset.coverId){movePhoto(b.querySelector('img'),()=>showModal(b.dataset.coverId,b),()=>$('.detail-media img'));return}
- if(b.dataset.product){showModal(b.dataset.product,b);return}
+ if(b.dataset.product){
+  const id=b.dataset.product;
+  const photo=b.matches('.card-main,.poster-object') ? b.querySelector('.packshot,.poster-face:last-child img') : null;
+  movePhoto(photo,()=>showModal(id,b),()=>$('.detail-media img'));
+  return;
+ }
  if(b.dataset.category){const c=b.dataset.category;if(state.category!==c)changeList(()=>{state.category=c},e.detail===0?'[data-category="'+c+'"]':null);return}
  if(b.dataset.filter){const k=b.dataset.filter,v=b.dataset.value;state[k]=v;filterContent();changeList(()=>{});$('#filter-panel [data-filter="'+k+'"][data-value="'+v+'"]')?.focus();return}
  if(b.classList.contains('source-open')){showModal('sources',b);return}
