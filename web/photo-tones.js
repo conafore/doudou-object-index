@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 const photoTones = {
  "heytea-kusama-bobo-cup": "packshot",
  "heytea-emoji-ceramic-cup": "packshot",
@@ -99,5 +99,8 @@ const photoTones = {
  "mplus-69045b4329cf2f": "packshot",
  "mplus-da004b4e854b37": "packshot",
  "mplus-5372e0f2ad05a9": "packshot",
- "mplus-1bf482b1ecd0a5": "packshot"
+ "mplus-1bf482b1ecd0a5": "packshot",
+ "vam-tower-bridge-enamel-pin-badge-159183": "packshot",
+ "vam-big-ben-enamel-pin-badge-159185": "packshot",
+ "vam-bicycle-enamel-pin-badge-171876": "packshot"
 };

@@ -1,7 +1,85 @@
-"use strict";
-const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
+'use strict';
+const marketUrl = 'https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search';
 const referenceImages = {};
 const products = [
+  {
+    "id": "vam-bicycle-enamel-pin-badge-171876",
+    "name": "V&A · Bicycle enamel pin badge",
+    "category": "文创纪念",
+    "topic": "artist-ip",
+    "premium": true,
+    "newThisWeek": true,
+    "tags": [
+      "艺术家IP",
+      "馆藏联名",
+      "每日上新"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏联名",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "image": "assets/catalogue/vam-bicycle-enamel-pin-badge-171876.webp",
+    "caption": "标准白底商品图",
+    "evidence": "2026-12-01 AIHOT 每日自动采集自 V&A 官方商店并完成 1200×1200 纯白底准入处理。",
+    "idea": "源自国际馆藏与艺术家联名档案，适合参考图案构图、材质工艺与礼盒陈列。",
+    "sample": "打样可参考官方实物比例与表面工艺处理，保持纯白底展示调性。",
+    "url": "https://www.vam.ac.uk/shop/east/east-fashion/bicycle-enamel-pin-badge-171876.html",
+    "source": "V&A Shop · 官方商品页",
+    "observedAt": "2026-12-01",
+    "cataloguedAt": "2026-12-01"
+  },
+  {
+    "id": "vam-big-ben-enamel-pin-badge-159185",
+    "name": "V&A · Big Ben enamel pin badge",
+    "category": "文创纪念",
+    "topic": "artist-ip",
+    "premium": true,
+    "newThisWeek": true,
+    "tags": [
+      "艺术家IP",
+      "馆藏联名",
+      "每日上新"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏联名",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "image": "assets/catalogue/vam-big-ben-enamel-pin-badge-159185.webp",
+    "caption": "标准白底商品图",
+    "evidence": "2026-12-01 AIHOT 每日自动采集自 V&A 官方商店并完成 1200×1200 纯白底准入处理。",
+    "idea": "源自国际馆藏与艺术家联名档案，适合参考图案构图、材质工艺与礼盒陈列。",
+    "sample": "打样可参考官方实物比例与表面工艺处理，保持纯白底展示调性。",
+    "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/big-ben-enamel-pin-badge-159185.html",
+    "source": "V&A Shop · 官方商品页",
+    "observedAt": "2026-12-01",
+    "cataloguedAt": "2026-12-01"
+  },
+  {
+    "id": "vam-tower-bridge-enamel-pin-badge-159183",
+    "name": "V&A · Tower Bridge enamel pin badge",
+    "category": "文创纪念",
+    "topic": "artist-ip",
+    "premium": true,
+    "newThisWeek": true,
+    "tags": [
+      "艺术家IP",
+      "馆藏联名",
+      "每日上新"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏联名",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "image": "assets/catalogue/vam-tower-bridge-enamel-pin-badge-159183.webp",
+    "caption": "标准白底商品图",
+    "evidence": "2026-12-01 AIHOT 每日自动采集自 V&A 官方商店并完成 1200×1200 纯白底准入处理。",
+    "idea": "源自国际馆藏与艺术家联名档案，适合参考图案构图、材质工艺与礼盒陈列。",
+    "sample": "打样可参考官方实物比例与表面工艺处理，保持纯白底展示调性。",
+    "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/tower-bridge-enamel-pin-badge-159183.html",
+    "source": "V&A Shop · 官方商品页",
+    "observedAt": "2026-12-01",
+    "cataloguedAt": "2026-12-01"
+  },
   {
     "id": "heytea-kusama-bobo-cup",
     "name": "喜茶 × 草间弥生「给世界加点波波」限定波波杯",

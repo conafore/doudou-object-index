@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 const photoSizes = {
   "heytea-kusama-bobo-cup": [
     1200,
@@ -397,6 +397,18 @@ const photoSizes = {
     1200
   ],
   "mplus-1bf482b1ecd0a5": [
+    1200,
+    1200
+  ],
+  "vam-tower-bridge-enamel-pin-badge-159183": [
+    1200,
+    1200
+  ],
+  "vam-big-ben-enamel-pin-badge-159185": [
+    1200,
+    1200
+  ],
+  "vam-bicycle-enamel-pin-badge-171876": [
     1200,
     1200
   ]

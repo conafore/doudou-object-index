@@ -1,4 +1,4 @@
-name: AIHOT Daily Curation & Sync
+name: AIHOT Daily Curation & Auto-Matting
 
 on:
   schedule:
@@ -20,16 +20,21 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: tools/package.json
 
-      - name: Run AIHOT daily collection & admission filter
+      - name: Install image matting dependencies
+        run: npm install --prefix tools --no-package-lock
+
+      - name: Run AIHOT daily collection, auto-matting & admission sync
         run: node tools/aihot-daily-sync.mjs
 
-      - name: Commit updated daily feed
+      - name: Commit newly matted products & daily feed
         run: |
           git config user.name "aihot-curator[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet web/aihot-daily.json; then
-            git add web/aihot-daily.json
-            git commit -m "chore(aihot): daily IP & tea-brand merch curation sync"
+          if [ -n "$(git status --porcelain web/)" ]; then
+            git add web/
+            git commit -m "chore(aihot): daily auto-matted IP & tea-brand merch additions"
             git push
           fi

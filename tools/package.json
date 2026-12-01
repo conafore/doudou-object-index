@@ -1,0 +1,9 @@
+{
+  "name": "doudou-object-index-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.7.0",
+    "sharp": "^0.34.5"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T07:37:29.920Z",
+  "updatedAt": "2026-12-01T08:04:09.334Z",
   "standardVersion": 1,
   "tracks": [
     {
@@ -16,7 +16,12 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 100,
+  "totalCuratedPool": 103,
+  "newlyAddedToday": [
+    "vam-bicycle-enamel-pin-badge-171876",
+    "vam-big-ben-enamel-pin-badge-159185",
+    "vam-tower-bridge-enamel-pin-badge-159183"
+  ],
   "leads": [
     {
       "id": "product-aircrop-sock-calendar",
@@ -478,6 +483,51 @@
       "signal": {
         "label": "原帖获赞",
         "value": "95 次"
+      }
+    },
+    {
+      "id": "curated-vam-bicycle-enamel-pin-badge-171876",
+      "productId": "vam-bicycle-enamel-pin-badge-171876",
+      "title": "V&A · Bicycle enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/bicycle-enamel-pin-badge-171876.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-big-ben-enamel-pin-badge-159185",
+      "productId": "vam-big-ben-enamel-pin-badge-159185",
+      "title": "V&A · Big Ben enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/big-ben-enamel-pin-badge-159185.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-tower-bridge-enamel-pin-badge-159183",
+      "productId": "vam-tower-bridge-enamel-pin-badge-159183",
+      "title": "V&A · Tower Bridge enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/tower-bridge-enamel-pin-badge-159183.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     },
     {
