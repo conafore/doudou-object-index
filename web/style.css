@@ -1968,6 +1968,10 @@ dialog {
   .catalog-head {
     border-radius: 16px;
   }
+  .poster-heading {
+    text-align: left;
+    align-items: flex-start;
+  }
   #cards .card-text {
     padding: 10px 11px 12px;
   }
@@ -1979,4 +1983,110 @@ dialog {
 h1[tabindex="-1"]:focus {
   outline: none;
 }
+
+/* Dewu-Grade Uniform 1:1 White Packshot System & Merged Pool Controls */
+.hero-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  font: 600 11px/1 "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.14em;
+  color: var(--secondary);
+}
+
+.poster-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.poster-meta .poster-total {
+  margin-top: 0;
+}
+
+.poster-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.poster-badges button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 29px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--canvas);
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 160ms ease, color 160ms ease, background-color 160ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .poster-badges button:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+    background: #fff;
+  }
+}
+
+/* 5-topic strip on desktop, 2-col grid on mobile */
+.topic-links {
+  grid-template-columns: repeat(var(--topics, 5), minmax(0, 1fr));
+}
+
+@media (max-width: 1050px) {
+  .topic-links {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .topic-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Uniform 1:1 Dewu studio white packshot stage */
+#cards .picture {
+  aspect-ratio: 1 / 1 !important;
+  background: #ffffff;
+}
+
+#cards .picture.is-packshot .packshot,
+#cards .packshot {
+  inset: 7%;
+  width: 86%;
+  height: 86%;
+  object-fit: contain;
+}
+
+#cards .card-name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.84em;
+}
+
+.poster-face img {
+  padding: 8px;
+  object-fit: contain;
+}
+
+footer.shell button {
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  footer.shell button:hover {
+    color: var(--ink);
+  }
+}
+
 
