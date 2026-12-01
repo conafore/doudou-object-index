@@ -232,12 +232,13 @@ function card(product) {
  const aspectRatio = width / height;
  const frameRatio = Math.max(.72,Math.min(2.08,aspectRatio));
  const wide = aspectRatio >= 1.55 && !product.singleColumn;
+ const tone = typeof photoTones !== 'undefined' && photoTones[id] === 'scene' ? ' is-scene' : ' is-packshot';
  return `<article class="card${wide?' card-wide':''}" data-id="${id}">
    <button class="card-main" data-product="${id}" aria-label="查看${name}的选品详情">
-     <span class="picture" style="--photo-frame:${frameRatio.toFixed(3)};view-transition-name:sample-${id}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}，${label}" loading="lazy" decoding="async"></span>
+     <span class="picture${tone}" style="--photo-frame:${frameRatio.toFixed(3)};view-transition-name:sample-${id}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}" loading="lazy" decoding="async"></span>
      <span class="card-text">
        <span class="card-name">${name}</span>
-       <span class="card-type">${category}<span aria-hidden="true">·</span>${channel}${label.startsWith('AI')?'<span aria-hidden="true">·</span>'+label:''}</span>
+       <span class="card-type">${category}<span aria-hidden="true">·</span>${channel}</span>
        <span class="metric">${metric} <strong>${value}</strong></span>
      </span>
    </button>

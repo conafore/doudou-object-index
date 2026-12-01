@@ -39,22 +39,18 @@ const setTrendsVisible = (() => {
  function renderCard(lead,index) {
   const product = byId.get(lead.productId);
   const title = escapeText(lead.title);
-  const statusLabel = escapeText(lead.status);
-  const dateLabel = '收录 ';
   const link = new URL(lead.url);
   const [width,height] = photoSizes[product.id];
-  const photo = '<button class="trend-photo" type="button" data-product="'+product.id+'" aria-label="查看'+title+'的选品详情"><img src="'+product.image+'" width="'+width+'" height="'+height+'" alt="'+title+'" loading="'+(index<8?'eager':'lazy')+'" decoding="async"></button>';
+  const tone = typeof photoTones !== 'undefined' && photoTones[product.id] === 'scene' ? ' is-scene' : ' is-packshot';
+  const photo = '<button class="trend-photo'+tone+'" type="button" data-product="'+product.id+'" aria-label="查看'+title+'的选品详情"><img src="'+product.image+'" width="'+width+'" height="'+height+'" alt="'+title+'" loading="'+(index<8?'eager':'lazy')+'" decoding="async"></button>';
   const details = lead.signal ? '<p class="trend-signal">'+escapeText(lead.signal.label)+' <strong>'+escapeText(lead.signal.value)+'</strong></p>' : '';
-  const tags = lead.tags.slice(0,3).map(tag=>'<span>'+escapeText(tag)+'</span>').join('');
-  const actions = '<button type="button" data-product="'+product.id+'" class="trend-card-button">选品详情</button>';
   return '<article class="trend-card">'+photo+'<div class="trend-card-body"><div class="trend-card-info">'+
-    '<span>'+escapeText(lead.channel)+' · '+escapeText(lead.category)+'</span><span>'+statusLabel+'</span></div><h2>'+title+'</h2>'+
-    (lead.summary?'<p class="trend-summary">'+escapeText(lead.summary)+'</p>':'')+
-    details+(tags?'<div class="trend-tags">'+tags+'</div>':'')+
-    '<p class="trend-card-date">'+dateLabel+'<time datetime="'+escapeText(lead.observedAt)+'">'+escapeText(short(lead.observedAt))+'</time>'+
-    (lead.publishedAt?' · 原帖 '+escapeText(short(lead.publishedAt)):'')+(lead.author?' · '+escapeText(lead.author):'')+'</p>'+
-    '<div class="trend-card-actions">'+actions+
-    (link.protocol==='https:'?'<a href="'+escapeText(link.href)+'" target="_blank" rel="noopener noreferrer">查看来源</a>':'')+'</div></div></article>';
+    '<span>'+escapeText(lead.channel)+' · '+escapeText(lead.category)+'</span>'+
+    '<time datetime="'+escapeText(lead.observedAt)+'">'+escapeText(short(lead.observedAt))+'</time></div>'+
+    '<h2><button type="button" class="trend-title-btn" data-product="'+product.id+'">'+title+'</button></h2>'+
+    details+
+    '<div class="trend-card-actions"><button type="button" data-product="'+product.id+'" class="trend-card-button">详情</button>'+
+    (link.protocol==='https:'?'<a href="'+escapeText(link.href)+'" target="_blank" rel="noopener noreferrer">来源</a>':'')+'</div></div></article>';
  }
 
  function render() {
