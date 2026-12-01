@@ -1,0 +1,1216 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T08:05:41.131Z",
+  "standardVersion": 1,
+  "tracks": [
+    {
+      "id": "artist-ip",
+      "name": "艺术家与潮流 IP"
+    },
+    {
+      "id": "tea-brand",
+      "name": "茶饮与品牌周边"
+    },
+    {
+      "id": "museum-craft",
+      "name": "高审美馆藏与独立设计"
+    }
+  ],
+  "totalCuratedPool": 113,
+  "newlyAddedToday": [
+    "vam-three-graces-enamel-pin-badge-167530",
+    "vam-london-bus-enamel-pin-badge-159187",
+    "vam-magnifying-glass-enamel-pin-badge-17",
+    "vam-bauhaus-chair-enamel-pin-badge-17187",
+    "vam-london-telephone-booth-enamel-pin-ba",
+    "vam-butterfly-dome-enamel-pin-badge-1715",
+    "vam-butterfly-wings-enamel-pin-badge-171",
+    "vam-green-spray-can-enamel-pin-badge-171",
+    "vam-vintage-stereo-receiver-enamel-pin-1",
+    "vam-vintage-record-player-enamel-pin-171"
+  ],
+  "leads": [
+    {
+      "id": "product-aircrop-sock-calendar",
+      "productId": "aircrop-sock-calendar",
+      "title": "AirCrop 2027 袜子造型日历",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://www.xiaohongshu.com/explore/6af86765000000002a01bcb9",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "657 次"
+      }
+    },
+    {
+      "id": "product-apec-brocade-scarf",
+      "productId": "apec-brocade-scarf",
+      "title": "同心合锦非遗围巾",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/explore/6b0020d3000000002903ec2b",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "220 次"
+      }
+    },
+    {
+      "id": "product-bronze-relic",
+      "productId": "bronze-relic",
+      "title": "青铜文物立体磁贴",
+      "channel": "抖店",
+      "category": "文创纪念",
+      "url": "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search?clueChannel=bu_all&clueId=%E5%8D%9A%E7%89%A9%E9%A6%86%E6%96%87%E5%88%9B&source=business_center",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "近30天销量",
+        "value": "250–500件"
+      }
+    },
+    {
+      "id": "product-dtr-highlight-calendar",
+      "productId": "dtr-highlight-calendar",
+      "title": "DTR 2027 高光木架台历",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://xhslink.com/m/8w5hhZvMJbz",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品页已售",
+        "value": "39 件"
+      }
+    },
+    {
+      "id": "product-heytea-cloisonne-bowl",
+      "productId": "heytea-cloisonne-bowl",
+      "title": "喜茶景泰蓝主题茶碗",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://www.xiaohongshu.com/explore/6ad8511b000000002c0141c6",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "1,073 次"
+      }
+    },
+    {
+      "id": "product-heytea-cloisonne-clip",
+      "productId": "heytea-cloisonne-clip",
+      "title": "喜茶景泰蓝主题回形针",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6ad8511b000000002c0141c6",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "1,073 次"
+      }
+    },
+    {
+      "id": "product-heytea-cloisonne-magnet",
+      "productId": "heytea-cloisonne-magnet",
+      "title": "喜茶景泰蓝主题冰箱贴盲袋",
+      "channel": "小红书",
+      "category": "文创纪念",
+      "url": "https://www.xiaohongshu.com/explore/6ad8511b000000002c0141c6",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "1,073 次"
+      }
+    },
+    {
+      "id": "product-ink-orchid-embroidery",
+      "productId": "ink-orchid-embroidery",
+      "title": "东方墨兰绶带鸟刺绣书签",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6afd07fa000000002203a459",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "72 次"
+      }
+    },
+    {
+      "id": "product-ink-orchid-magnet",
+      "productId": "ink-orchid-magnet",
+      "title": "东方墨兰祥云造型冰箱贴",
+      "channel": "小红书",
+      "category": "文创纪念",
+      "url": "https://www.xiaohongshu.com/explore/6afd07fa000000002203a459",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "72 次"
+      }
+    },
+    {
+      "id": "product-notes-kokuyo-campus-storage-kit",
+      "productId": "notes-kokuyo-campus-storage-kit",
+      "title": "国誉 Campus · 便携收纳限定套组",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/discovery/item/6aec8f5b0000000003022e8e",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "笔记点赞",
+        "value": "28 赞"
+      }
+    },
+    {
+      "id": "product-notes-kokuyo-campus-stripe-charm",
+      "productId": "notes-kokuyo-campus-stripe-charm",
+      "title": "国誉 Campus · 横线小本挂件",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/discovery/item/6aec8f5b0000000003022e8e",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "笔记点赞",
+        "value": "28 赞"
+      }
+    },
+    {
+      "id": "product-notes-mocasu-foil-architecture-tote",
+      "productId": "notes-mocasu-foil-architecture-tote",
+      "title": "苏州当代美术馆 · 银色文创袋",
+      "channel": "小红书",
+      "category": "布艺袋包",
+      "url": "https://www.xiaohongshu.com/discovery/item/6a8d081d000000002800347c",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "笔记点赞",
+        "value": "33 赞"
+      }
+    },
+    {
+      "id": "product-notes-nmc-hall-light-magnet",
+      "productId": "notes-nmc-hall-light-magnet",
+      "title": "中国国家博物馆 · 一眼千年亮灯冰箱贴",
+      "channel": "小红书",
+      "category": "文创纪念",
+      "url": "https://www.xiaohongshu.com/discovery/item/6b0652040000000026012235",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "笔记点赞",
+        "value": "8 赞"
+      }
+    },
+    {
+      "id": "product-papercut-earring",
+      "productId": "papercut-earring",
+      "title": "豆豆剪纸国风花鸟耳饰",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/explore/6aeb3153000000000602d9ee",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "29 次"
+      }
+    },
+    {
+      "id": "product-papercut-pendant",
+      "productId": "papercut-pendant",
+      "title": "豆豆剪纸圆形镂空项链",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/explore/6aeb3153000000000602d9ee",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "29 次"
+      }
+    },
+    {
+      "id": "product-pine-mini-puzzle",
+      "productId": "pine-mini-puzzle",
+      "title": "多次方「放青松」造型拼图",
+      "channel": "小红书",
+      "category": "手作拼装",
+      "url": "https://www.xiaohongshu.com/explore/6ad1b967000000001a02a3ab",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "44 次"
+      }
+    },
+    {
+      "id": "product-print-crackle-vase",
+      "productId": "print-crackle-vase",
+      "title": "冰裂宋韵花器",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://xhslink.cn/o/4Vzz3e9llK4",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "案例类型",
+        "value": "作者实物"
+      }
+    },
+    {
+      "id": "product-print-luminous-rose",
+      "productId": "print-luminous-rose",
+      "title": "夜光蔷薇与螺旋花器",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://xhslink.com/o/G1VXNGXbsv",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "案例类型",
+        "value": "作者实物"
+      }
+    },
+    {
+      "id": "product-print-planter",
+      "productId": "print-planter",
+      "title": "解构方器多肉花盆",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://xhslink.com/o/7WgO1nghdPi",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "案例类型",
+        "value": "作者实物"
+      }
+    },
+    {
+      "id": "product-print-track",
+      "productId": "print-track",
+      "title": "希尔伯特长程滚珠轨道",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://www.xiaohongshu.com/discovery/item/6b06f2dd000000001802c115?xsec_source=app_share",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "案例类型",
+        "value": "作者实物"
+      }
+    },
+    {
+      "id": "product-red-shop-695f2728bd92f500013f1983",
+      "productId": "red-shop-695f2728bd92f500013f1983",
+      "title": "小西天琉璃渡童子风铎冰箱贴",
+      "channel": "小红书",
+      "category": "文创纪念",
+      "url": "https://xhslink.com/m/50GoDJsoA4s",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "39件"
+      }
+    },
+    {
+      "id": "product-rshop-689960f1bc668f0015f22259",
+      "productId": "rshop-689960f1bc668f0015f22259",
+      "title": "广西师大社 黑塞刺绣工装包",
+      "channel": "小红书",
+      "category": "布艺袋包",
+      "url": "https://www.xiaohongshu.com/goods-detail/689960f1bc668f0015f22259",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "1003 件"
+      }
+    },
+    {
+      "id": "product-rshop-68b53c1a62c1ee00017d0eed",
+      "productId": "rshop-68b53c1a62c1ee00017d0eed",
+      "title": "Marcast 自由现金流刺绣帽",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/goods-detail/68b53c1a62c1ee00017d0eed",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "37 件"
+      }
+    },
+    {
+      "id": "product-rshop-68d90b5f53446d0001ad4f29",
+      "productId": "rshop-68d90b5f53446d0001ad4f29",
+      "title": "KAN 迷你皮质挂坠",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/goods-detail/68d90b5f53446d0001ad4f29",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "2万+ 件"
+      }
+    },
+    {
+      "id": "product-rshop-68da2ad07c1a0300011c9410",
+      "productId": "rshop-68da2ad07c1a0300011c9410",
+      "title": "良友书坊 诗歌彩色笔记本",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/goods-detail/68da2ad07c1a0300011c9410",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "4 件"
+      }
+    },
+    {
+      "id": "product-rshop-69df64e698fb9300010497c6",
+      "productId": "rshop-69df64e698fb9300010497c6",
+      "title": "好命良品 穴位图案运动长袜",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/goods-detail/69df64e698fb9300010497c6",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "6 件"
+      }
+    },
+    {
+      "id": "product-rshop-69f33ba7273c7d0001225455",
+      "productId": "rshop-69f33ba7273c7d0001225455",
+      "title": "云冈妙音 石窟主题冰箱贴",
+      "channel": "小红书",
+      "category": "文创纪念",
+      "url": "https://www.xiaohongshu.com/goods-detail/69f33ba7273c7d0001225455",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "2 件"
+      }
+    },
+    {
+      "id": "product-rshop-6a72b0584f10100015618c00",
+      "productId": "rshop-6a72b0584f10100015618c00",
+      "title": "广西师大社 卡夫卡双肩包",
+      "channel": "小红书",
+      "category": "布艺袋包",
+      "url": "https://www.xiaohongshu.com/goods-detail/6a72b0584f10100015618c00",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "3408 件"
+      }
+    },
+    {
+      "id": "product-rshop-6a842a152f88c60001018c18",
+      "productId": "rshop-6a842a152f88c60001018c18",
+      "title": "RUGUIJEWEL 复古星座金币吊坠",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/goods-detail/6a842a152f88c60001018c18",
+      "observedAt": "2026-11-30",
+      "status": "已入库",
+      "signal": {
+        "label": "商品卡已售",
+        "value": "6 件"
+      }
+    },
+    {
+      "id": "product-shm-jewel-notebook",
+      "productId": "shm-jewel-notebook",
+      "title": "上博珠宝展纹样笔记本",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6affd4060000000018038e80",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "112 次"
+      }
+    },
+    {
+      "id": "product-shm-jewel-tote",
+      "productId": "shm-jewel-tote",
+      "title": "上博珠宝展纹样托特包",
+      "channel": "小红书",
+      "category": "随身配件",
+      "url": "https://www.xiaohongshu.com/explore/6affd4060000000018038e80",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "112 次"
+      }
+    },
+    {
+      "id": "product-shm-lock-bells",
+      "productId": "shm-lock-bells",
+      "title": "上博锁形铃坠书签",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6affd4060000000018038e80",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "112 次"
+      }
+    },
+    {
+      "id": "product-shm-totem-bookmark",
+      "productId": "shm-totem-bookmark",
+      "title": "上博美洲展刺绣图腾书签",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6b054b740000000025009b3d",
+      "observedAt": "2026-11-25",
+      "status": "已入库",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "95 次"
+      }
+    },
+    {
+      "id": "curated-vam-three-graces-enamel-pin-badge-167530",
+      "productId": "vam-three-graces-enamel-pin-badge-167530",
+      "title": "V&A · Three Graces enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/three-graces-enamel-pin-badge-167530.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-london-bus-enamel-pin-badge-159187",
+      "productId": "vam-london-bus-enamel-pin-badge-159187",
+      "title": "V&A · London bus enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/london-bus-enamel-pin-badge-159187.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-magnifying-glass-enamel-pin-badge-17",
+      "productId": "vam-magnifying-glass-enamel-pin-badge-17",
+      "title": "V&A · Magnifying glass enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/magnifying-glass-enamel-pin-badge-171531.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-bauhaus-chair-enamel-pin-badge-17187",
+      "productId": "vam-bauhaus-chair-enamel-pin-badge-17187",
+      "title": "V&A · Bauhaus chair enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/bauhaus-chair-enamel-pin-badge-171878.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-london-telephone-booth-enamel-pin-ba",
+      "productId": "vam-london-telephone-booth-enamel-pin-ba",
+      "title": "V&A · London telephone booth enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/london-telephone-booth-enamel-pin-badge-159188.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-butterfly-dome-enamel-pin-badge-1715",
+      "productId": "vam-butterfly-dome-enamel-pin-badge-1715",
+      "title": "V&A · Butterfly dome enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/butterfly-dome-enamel-pin-badge-171532.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-butterfly-wings-enamel-pin-badge-171",
+      "productId": "vam-butterfly-wings-enamel-pin-badge-171",
+      "title": "V&A · Butterfly wings enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/butterfly-wings-enamel-pin-badge-171530.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-green-spray-can-enamel-pin-badge-171",
+      "productId": "vam-green-spray-can-enamel-pin-badge-171",
+      "title": "V&A · Green spray can enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/green-spray-can-enamel-pin-badge-171877.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-vintage-stereo-receiver-enamel-pin-1",
+      "productId": "vam-vintage-stereo-receiver-enamel-pin-1",
+      "title": "V&A · Vintage stereo receiver enamel pin",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/vintage-stereo-receiver-enamel-pin-171848.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-vintage-record-player-enamel-pin-171",
+      "productId": "vam-vintage-record-player-enamel-pin-171",
+      "title": "V&A · Vintage record player enamel pin",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/vintage-record-player-enamel-pin-171847.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-bicycle-enamel-pin-badge-171876",
+      "productId": "vam-bicycle-enamel-pin-badge-171876",
+      "title": "V&A · Bicycle enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/bicycle-enamel-pin-badge-171876.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-big-ben-enamel-pin-badge-159185",
+      "productId": "vam-big-ben-enamel-pin-badge-159185",
+      "title": "V&A · Big Ben enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/big-ben-enamel-pin-badge-159185.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-tower-bridge-enamel-pin-badge-159183",
+      "productId": "vam-tower-bridge-enamel-pin-badge-159183",
+      "title": "V&A · Tower Bridge enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/tower-bridge-enamel-pin-badge-159183.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-heytea-kusama-bobo-cup",
+      "productId": "heytea-kusama-bobo-cup",
+      "title": "喜茶 × 草间弥生「给世界加点波波」限定波波杯",
+      "channel": "品牌联名",
+      "category": "桌面生活",
+      "url": "https://socialbeta.com/campaign/23050",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "联名企划",
+        "value": "草间弥生中国新茶饮首联"
+      }
+    },
+    {
+      "id": "curated-heytea-emoji-ceramic-cup",
+      "productId": "heytea-emoji-ceramic-cup",
+      "title": "喜茶 × 智力有限「灵感小表情」随行陶瓷杯",
+      "channel": "品牌联名",
+      "category": "桌面生活",
+      "url": "https://socialbeta.com/campaign/29131",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "联名企划",
+        "value": "独立插画工作室共创"
+      }
+    },
+    {
+      "id": "curated-heytea-fendi-joy-cup",
+      "productId": "heytea-fendi-joy-cup",
+      "title": "喜茶 × FENDI「喜悦黄」限定杯与皮革纹杯套",
+      "channel": "品牌联名",
+      "category": "随身配件",
+      "url": "https://www.cbndata.com/information/242676",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "现象级跨界",
+        "value": "新茶饮首个奢牌联动"
+      }
+    },
+    {
+      "id": "curated-popmart-molly-lamborghini",
+      "productId": "popmart-molly-lamborghini",
+      "title": "泡泡玛特 × 兰博基尼 MEGA SPACE MOLLY 联名手办",
+      "channel": "品牌联名",
+      "category": "文创纪念",
+      "url": "https://socialbeta.com/campaign/21552",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "限定规格",
+        "value": "1000% / 400% 珍藏款"
+      }
+    },
+    {
+      "id": "curated-popmart-skullpanda-monalisa",
+      "productId": "popmart-skullpanda-monalisa",
+      "title": "SKULLPANDA × 浦东美术馆《蒙娜丽莎》艺术手办",
+      "channel": "品牌联名",
+      "category": "文创纪念",
+      "url": "https://socialbeta.com/campaign/21414",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "艺术跨界",
+        "value": "馆藏名画联名限定"
+      }
+    },
+    {
+      "id": "curated-popmart-labubu-art-fridge",
+      "productId": "popmart-labubu-art-fridge",
+      "title": "泡泡玛特 LABUBU 龙家升手绘涂鸦桌面冰箱",
+      "channel": "品牌联名",
+      "category": "桌面生活",
+      "url": "https://socialbeta.com/campaign/27434",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "品类破圈",
+        "value": "艺术家手稿满印涂鸦"
+      }
+    },
+    {
+      "id": "curated-vam-bowie-ziggy-tote",
+      "productId": "vam-bowie-ziggy-tote",
+      "title": "V&A × David Bowie《Ziggy Stardust》肖像托特包",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/david-bowie/david-bowie-ziggy-stardust-portrait-tote-bag-170172.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-bowie-cap",
+      "productId": "vam-bowie-cap",
+      "title": "V&A × David Bowie 极简字标刺绣棒球帽",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/david-bowie/david-bowie-man-who-sold-the-world-cap-170175.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-schiaparelli-tote",
+      "productId": "vam-schiaparelli-tote",
+      "title": "Schiaparelli × V&A 错视蝴蝶结艺术托特包",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/schiaparelli-fashion-becomes-art/schiaparelli-fashion-becomes-art-tote-bag-171299.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 展览特辑"
+      }
+    },
+    {
+      "id": "curated-vam-paolozzi-keyring",
+      "productId": "vam-paolozzi-keyring",
+      "title": "Eduardo Paolozzi 波普几何提花织带钥匙扣",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/eduardo-paolozzi-keyring-171628.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A East 限定"
+      }
+    },
+    {
+      "id": "curated-vam-gromit-pin",
+      "productId": "vam-gromit-pin",
+      "title": "阿德曼动画 × V&A「掌门狗阿高」硬珐琅徽章",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/inside-aardman-wallace-gromit-and-friends/gromit-enamel-pin-badge-171700.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A × Aardman"
+      }
+    },
+    {
+      "id": "curated-vam-morph-pin",
+      "productId": "vam-morph-pin",
+      "title": "阿德曼动画 × V&A「黏土人 Morph」珐琅徽章",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/inside-aardman-wallace-gromit-and-friends/morph-enamel-pin-badge-171698.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A × Aardman"
+      }
+    },
+    {
+      "id": "curated-vam-queen-pin",
+      "productId": "vam-queen-pin",
+      "title": "V&A 波普皇冠剪影镀金珐琅徽章",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/queen-enamel-pin-badge-159189.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-morris-bird-charm",
+      "productId": "vam-morris-bird-charm",
+      "title": "William Morris「草莓小偷」皮革贴布包挂",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/keyrings/william-morris-strawberry-thief-bag-charm-173206.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 馆藏大师系列"
+      }
+    },
+    {
+      "id": "curated-vam-cherry-charm",
+      "productId": "vam-cherry-charm",
+      "title": "V&A East 立体亮釉红樱桃黄铜包挂",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/cherry-bag-charm-171832.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A East 限定"
+      }
+    },
+    {
+      "id": "curated-vam-morris-merton-mug",
+      "productId": "vam-morris-merton-mug",
+      "title": "William Morris 莫顿青花骨瓷茶饮马克杯",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/mugs-and-cups/william-morris-merton-mug-169342.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 馆藏骨瓷"
+      }
+    },
+    {
+      "id": "curated-vam-hokusai-postcards",
+      "productId": "vam-hokusai-postcards",
+      "title": "葛饰北斋与日本浮世绘典藏百张明信片礼盒",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/japanese-woodblock-prints-100-postcards-144079.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 出版典藏"
+      }
+    },
+    {
+      "id": "curated-vam-dearle-hyacinth-tote",
+      "productId": "vam-dearle-hyacinth-tote",
+      "title": "V&A × John Henry Dearle 风信子轻量化折叠包",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/fashion/bags-totes/dearle-hyacinth-foldable-tote-bag-171467.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-london-16216495915386",
+      "productId": "london-16216495915386",
+      "title": "Feben 串珠手提袋",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://designmuseumshop.com/products/feben-beaded-bag-black",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-london-16216495784314",
+      "productId": "london-16216495784314",
+      "title": "Feben 多色织物包挂",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://designmuseumshop.com/products/feben-fabric-bag-charm",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-london-16133771690362",
+      "productId": "london-16133771690362",
+      "title": "Seletti 纹样电脑包",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://designmuseumshop.com/products/seletti-laptop-bag-snakes",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-london-16126244815226",
+      "productId": "london-16126244815226",
+      "title": "Yinka Ilori 万花筒拼图",
+      "channel": "设计馆商店",
+      "category": "手作拼装",
+      "url": "https://designmuseumshop.com/products/yi-kaleidoscopic-blooms-jigsaw-puzzle",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-london-16044657934714",
+      "productId": "london-16044657934714",
+      "title": "Kenzo × NIGO 伦敦巴士钥匙扣",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://designmuseumshop.com/products/nigo-x-kenzo-keyring-bus",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-london-15439431532922",
+      "productId": "london-15439431532922",
+      "title": "韦斯·安德森交通图案拉链袋",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://designmuseumshop.com/products/wa-transport-zip-pouch",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-10103268049186",
+      "productId": "whitney-10103268049186",
+      "title": "利希滕斯坦 ART 刺绣布贴",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://shop.whitney.org/products/lichtenstein-art-embroidered-patch",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-15440921100578",
+      "productId": "whitney-15440921100578",
+      "title": "霍珀《蓝色之夜》围巾",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://shop.whitney.org/products/hopper-soir-bleu-scarf",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-15383520968994",
+      "productId": "whitney-15383520968994",
+      "title": "利希滕斯坦 Mirror 帆布包",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://shop.whitney.org/products/roy-lichtenstein-like-new-mirror-tote",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-15383486562594",
+      "productId": "whitney-15383486562594",
+      "title": "Like New 展览红色托特包",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://shop.whitney.org/products/roy-lichtenstein-like-new-red-tote",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-9958461210914",
+      "productId": "whitney-9958461210914",
+      "title": "安迪·沃霍尔 Flowers 钥匙扣",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://shop.whitney.org/products/andy-warhol-metal-flowers-keychain",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-15326640374050",
+      "productId": "whitney-15326640374050",
+      "title": "利希滕斯坦《小小大画》磁贴",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://shop.whitney.org/products/roy-lichtenstein-little-big-painting-magnet",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-15326639554850",
+      "productId": "whitney-15326639554850",
+      "title": "利希滕斯坦水果静物磁贴",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://shop.whitney.org/products/roy-lichtenstein-still-life-with-crystal-bowl-magnet",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-15339439718690",
+      "productId": "whitney-15339439718690",
+      "title": "利希滕斯坦《小小大画》笔记本",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://shop.whitney.org/products/roy-lichtenstein-little-big-painting-journal",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-9958463144226",
+      "productId": "whitney-9958463144226",
+      "title": "安迪·沃霍尔自画像磁贴",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://shop.whitney.org/products/andy-warhol-self-portrait-magnet",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-10007090888994",
+      "productId": "whitney-10007090888994",
+      "title": "巴斯奎特面具钥匙扣",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://shop.whitney.org/products/jean-michel-basquiat-mask-keychain",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-whitney-10027734958370",
+      "productId": "whitney-10027734958370",
+      "title": "Robert Indiana LOVE 斜挎袋",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://shop.whitney.org/products/robert-indiana-love-crossbody-tote-bag",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "官方商品页"
+      }
+    }
+  ]
+}

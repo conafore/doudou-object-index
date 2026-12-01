@@ -6,10 +6,6 @@ const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dbKey = 'doudou.object-lab.selections.v1';
 const state = {category:'全部品类',channel:'全部',kind:'全部',period:'全部',query:'',modal:null};
 const byId = new Map(products.map(p => [p.id,p]));
-const featuredIds = new Set([
- 'print-planter','dtr-highlight-calendar','shm-totem-bookmark','aircrop-sock-calendar',
- ...products.filter(product=>product.premium).map(product=>product.id)
-]);
 function shuffle(items) {
  const order = items.slice();
  for(let end=order.length-1;end>0;end--){
@@ -18,17 +14,27 @@ function shuffle(items) {
  }
  return order;
 }
+const featuredIds = new Set([
+ 'heytea-kusama-bobo-cup','popmart-skullpanda-monalisa','vam-bowie-ziggy-tote','heytea-emoji-ceramic-cup',
+ 'whitney-9958461210914','popmart-molly-lamborghini','heytea-cloisonne-bowl','vam-gromit-pin',
+ 'heytea-fendi-joy-cup','london-16044657934714','vam-schiaparelli-tote','vam-morris-bird-charm',
+ 'popmart-labubu-art-fridge','whitney-10007090888994','print-planter','aircrop-sock-calendar',
+ ...products.filter(product=>product.premium).map(product=>product.id)
+]);
 function alternateProducts(items) {
- const remaining = shuffle(items).map(product => ({product, family: product.family || product.category}));
+ const priority = items.filter(p => p.topic === 'tea-brand' || p.topic === 'artist-ip');
+ const rest = items.filter(p => p.topic !== 'tea-brand' && p.topic !== 'artist-ip');
+ const remaining = [...shuffle(priority), ...shuffle(rest)].map(product => ({product, family: product.family || product.category}));
  const mixed = [];
  while (remaining.length) {
   const recent = mixed.slice(-5);
-  const score = entry => (mixed.length<22 && !featuredIds.has(entry.product.id) && !entry.product.newThisWeek ? 3 : 0)
+  const windowLen = Math.min(remaining.length, 18);
+  const score = entry => (mixed.length<24 && !featuredIds.has(entry.product.id) ? 4 : 0)
    + recent.reduce((penalty, previous, index) => penalty + (previous.family===entry.family ? index+3 : 0)
      + (previous.product.category===entry.product.category ? 1 : 0)
      + (entry.product.merchant && previous.product.merchant===entry.product.merchant ? index+3 : 0), 0);
   let best = 0;
-  for (let i=1; i<remaining.length; i++) if (score(remaining[i]) < score(remaining[best])) best=i;
+  for (let i=1; i<windowLen; i++) if (score(remaining[i]) < score(remaining[best])) best=i;
   mixed.push(remaining.splice(best,1)[0]);
  }
  return mixed.map(entry=>entry.product);
@@ -232,12 +238,13 @@ function card(product) {
  const aspectRatio = width / height;
  const frameRatio = Math.max(.72,Math.min(2.08,aspectRatio));
  const wide = aspectRatio >= 1.55 && !product.singleColumn;
+ const tone = typeof photoTones !== 'undefined' && photoTones[id] === 'scene' ? ' is-scene' : ' is-packshot';
  return `<article class="card${wide?' card-wide':''}" data-id="${id}">
    <button class="card-main" data-product="${id}" aria-label="查看${name}的选品详情">
-     <span class="picture" style="--photo-frame:${frameRatio.toFixed(3)};view-transition-name:sample-${id}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}，${label}" loading="lazy" decoding="async"></span>
+     <span class="picture${tone}" style="--photo-frame:${frameRatio.toFixed(3)};view-transition-name:sample-${id}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}" loading="lazy" decoding="async"></span>
      <span class="card-text">
        <span class="card-name">${name}</span>
-       <span class="card-type">${category}<span aria-hidden="true">·</span>${channel}${label.startsWith('AI')?'<span aria-hidden="true">·</span>'+label:''}</span>
+       <span class="card-type">${category}<span aria-hidden="true">·</span>${channel}</span>
        <span class="metric">${metric} <strong>${value}</strong></span>
      </span>
    </button>
@@ -307,13 +314,16 @@ function fillFolder(){
  const ids=Object.keys(saved);$('#dialog-content').innerHTML=head('我的选品夹')+'<div class="panel-pad">'+(ids.length?'<p class="folder-intro">已选 '+ids.length+' 款 · 选品和打样笔记保存在当前浏览器</p>'+ids.map(id=>{const p=byId.get(id);return '<div class="saved-row"><button class="saved-open" data-product="'+id+'"><img src="'+p.image+'" alt=""><span><span class="saved-name">'+p.name+'</span><span class="saved-meta">'+p.category+' · '+(saved[id]?'已有打样笔记':p.tags[0])+'</span></span></button><a class="studio-folder-link" href="#studio/'+id+'" aria-label="用'+p.name+'试样">试样</a><button class="close-icon" data-save="'+id+'" aria-label="移出选品夹 · '+p.name+'">'+icon('x')+'</button></div>'}).join('')+'<div class="folder-footer"><button class="dark-btn" data-action="export">'+icon('download')+'导出选品清单</button></div>':'<div class="empty folder-empty"><div>'+icon('bookmark')+'<p><strong>选品夹还是空的</strong></p><p>点商品图右上角的书签，把想打样的品留在这里</p><button data-action="browse">去选品</button></div></div>')+'</div>';
 }
 function fillSources(){
- $('#dialog-content').innerHTML=head('来源与采集说明')+'<div class="panel-pad"><section class="source-block"><h3>按周选编</h3><p>每期按周一至周日归档。周刊日期记录编辑选入的时间，选品详情保留来源采样日和原始指标。节庆特辑涵盖圣诞、元旦和新春，也收录适合节日送礼的常规款。</p></section><section class="source-block"><h3>抖店</h3><p>商机中心提供关键词近 30 天搜索与成交区间。潜力商品卡使用平台显示的商品销量，具体周期见详情。商家后台链接需要相应店铺权限。</p><a href="'+marketUrl+'" target="_blank" rel="noopener noreferrer">进入抖店商机中心</a></section><section class="source-block"><h3>小红书</h3><p>笔记互动统计截至采集时。套装或新品合集共用一篇笔记时，点赞、收藏与分享归属于整篇内容。小红书店铺的已售数据按商品卡展示。3D 打印创作案例可点击原始来源查看作者分享。部分案例附有模型页用来核对实物和制作方式。</p></section><section class="source-block"><h3>淘宝天猫与设计馆商店</h3><p>第三方聚合榜单用于观察趋势。榜单位置按采样页面记录，馆店商品可点击官方出处核对。</p></section><section class="source-block"><h3>实物照片与打样建议</h3><p>商品图统一为白底或简洁实拍。照片从原始素材整理，保留产品比例。详情的材料和工艺建议用于初步打样讨论。</p></section></div>';
+ $('#dialog-content').innerHTML=head('采集与溯源说明')+'<div class="panel-pad"><section class="source-block"><h3>选品池与趋势信号合一</h3><p>站内已将每周趋势线索与严选商品池合并管理，顶部可直接切换「艺术家与潮流 IP」「茶饮与品牌周边」「节庆与礼赠」「先锋造物」四大专题。</p></section><section class="source-block"><h3>品牌联名与设计馆商店</h3><p>涵盖喜茶联名企划、泡泡玛特跨界潮玩、V&amp;A 博物馆、惠特尼美术馆（Whitney）、伦敦设计博物馆、Cooper Hewitt 与 M+ 博物馆官方在售衍生品，点击「查看原始来源」可直接核验出处。</p></section><section class="source-block"><h3>小红书与抖店商机</h3><p>互动与销量指标截至采样日，仅保留通过得物级纯净白底图标准核验的单品。需要查看商机大盘可前往抖店商机中心。</p><a href="'+marketUrl+'" target="_blank" rel="noopener noreferrer">进入抖店商机中心</a></section></div>';
+}
+function fillStandards(){
+ $('#dialog-content').innerHTML=head('文创选品池准入标准')+'<div class="panel-pad"><section class="source-block"><h3>01 · 设计调性准入</h3><p>聚焦四大核心方向：<strong>艺术家与美术馆联名 IP</strong>、<strong>喜茶等新茶饮及生活方式品牌周边</strong>、<strong>潮流文创与独立设计师器物</strong>、<strong>高审美馆藏衍生品</strong>。拒收廉价通货、土味玩梗贴纸与普通日用配件。</p></section><section class="source-block"><h3>02 · 得物级白底商品图准入</h3><p>全库统一执行 <code>1200 × 1200</code>（1:1 方画幅）纯净白底棚拍标准，单品主体居中占比约 <code>76%–80%</code>。严禁电商促销牛皮癣文案、严禁平台水印遮挡、严禁杂乱桌面随手拍及边缘毛刺的劣质抠图。</p></section><section class="source-block"><h3>03 · 信号与 1:1 溯源准入</h3><p>入池单品须具备可核验的品牌联名档案、馆藏商店在售记录或社交平台高互动信号，商品名称、白底图与原始出处链接严格一一对应。</p></section><section class="source-block"><h3>04 · AIHOT 每日自动采集与自动抠白底</h3><p>后台每日定时抓取艺术家联名、茶咖品牌周边与馆藏衍生品，自动执行 AI 抠白底并裁切为 <code>1200 × 1200</code> 标准图后加入选品池，旧品永久保留，选品池持续扩充。</p></section></div>';
 }
 function showModal(target,origin){
  const el=$('#dialog');const wasOpen=el.open;
  clearTimeout(dismissTimer);el.classList.remove('leaving');if(!wasOpen){focusBack=origin||document.activeElement;lastModal=null}else if(state.modal==='folder'&&byId.has(target)){lastModal='folder'}
  state.modal=target;el.classList.toggle('compact',!byId.has(target));
- if(target==='folder')fillFolder();else if(target==='sources')fillSources();else fillProduct(target);
+ if(target==='folder')fillFolder();else if(target==='sources')fillSources();else if(target==='standards')fillStandards();else fillProduct(target);
  if(!wasOpen){el.showModal();document.body.classList.add('lock')}el.scrollTop=0;
  const close=el.querySelector('[data-action=close]');close?.focus({preventScroll:true});
 
@@ -379,6 +389,8 @@ document.addEventListener('click',e=>{
  if(b.dataset.category){const c=b.dataset.category;if(state.category!==c)changeList(()=>{state.category=c},e.detail===0?'[data-category="'+c+'"]':null);return}
  if(b.dataset.filter){const k=b.dataset.filter,v=b.dataset.value;state[k]=v;filterContent();changeList(()=>{});$('#filter-panel [data-filter="'+k+'"][data-value="'+v+'"]')?.focus();return}
  if(b.classList.contains('source-open')){showModal('sources',b);return}
+ if(b.classList.contains('standard-open')){showModal('standards',b);return}
+ if(b.id==='aihot-refresh'){void syncAihot(true);return}
  if(b.id==='folder-open'){showModal('folder',b);return}
  if(b.id==='filter-button'){if(b.getAttribute('aria-expanded')==='true')closeFilter(true);else openFilter();return}
  switch(b.dataset.action){case 'filter-reset':state.channel=state.kind=state.period='全部';closeFilter(true);changeList(()=>{});break;case 'reset':changeList(fullReset);break;case 'close':dismiss();break;case 'browse':dismiss(true);if($('#selection-view').hidden||$('#catalog').hidden)location.hash='catalog';else $('#catalog').scrollIntoView();break;case 'export':exportList();break;}
@@ -395,6 +407,7 @@ const gallery = createSampleGallery({
  sync: updateSavedControls,
 });
 window.addEventListener('storage',e=>{if(e.key!==dbKey)return;saved=readSaved();updateSavedControls();if(state.modal==='folder')fillFolder();else if(byId.has(state.modal)&&document.activeElement.id!=='sample-note')fillProduct(state.modal)});
+$('#catalog-total').textContent = products.length;
 mountCover(products);
 setPosterItems(posterPicks);
 editionIndex();
@@ -402,3 +415,51 @@ syncEditionIndex();
 if (/^#(?:topic|week)\//.test(location.hash)) applyCollectionRoute();
 if (!$('#cards').children.length) render();
 window.addEventListener('hashchange',()=>applyCollectionRoute(true));
+
+const aihotDateFmt = new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+let aihotBusy = false;
+async function syncAihot(manual = false) {
+ const pill = $('#aihot-refresh');
+ if (!pill || aihotBusy) return;
+ aihotBusy = true;
+ pill.disabled = true;
+ if (manual) pill.textContent = 'AIHOT 同步中…';
+ try {
+  const [dailyRes, apiRes] = await Promise.allSettled([
+   fetch('aihot-daily.json', {cache:'no-store', signal:AbortSignal.timeout(5000)}),
+   fetch('/api/trends', {cache:'no-store', credentials:'same-origin', signal:AbortSignal.timeout(6000)})
+  ]);
+  let latestStamp = '';
+  let updatedSignals = 0;
+  for (const res of [dailyRes, apiRes]) {
+   if (res.status !== 'fulfilled' || !res.value.ok) continue;
+   const data = await res.value.json();
+   if (data?.updatedAt && data.updatedAt > latestStamp) latestStamp = data.updatedAt;
+   if (Array.isArray(data?.leads)) {
+    for (const lead of data.leads) {
+     // Strict Admission Gate: only enrich items that passed curated white-packshot admission.
+     const item = lead?.status === '已入库' && byId.get(lead.productId);
+     if (item && lead.signal?.label && lead.signal?.value) {
+      item.metric = lead.signal.label;
+      item.value = lead.signal.value;
+      updatedSignals++;
+     }
+    }
+   }
+  }
+  if (latestStamp) {
+   pill.textContent = 'AIHOT · ' + aihotDateFmt.format(new Date(latestStamp)) + ' 同步';
+   if (updatedSignals) render();
+   if (manual) notify('已同步 AIHOT 最新准入信号');
+  } else {
+   pill.textContent = 'AIHOT · 每日自动更新';
+   if (manual) notify('当前已是最新严选数据');
+  }
+ } catch {
+  pill.textContent = 'AIHOT · 每日自动更新';
+ } finally {
+  aihotBusy = false;
+  pill.disabled = false;
+ }
+}
+void syncAihot(false);

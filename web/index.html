@@ -38,18 +38,16 @@
     <a class="identity" href="#top" aria-label="抖音商城文创 · 首页"><img src="assets/brand.png" width="144" height="31" alt="抖音商城文创"></a>
     <nav aria-label="主导航">
       <a href="#catalog" class="catalog-link" aria-current="page">选品池</a>
-      <a href="#trends" class="trends-link">趋势线索</a>
       <a href="#gallery" class="gallery-link">动态画廊</a>
       <a class="studio-link" href="#studio">AI 工坊</a>
-      <button class="source-open" type="button">来源说明</button>
     </nav>
     <button class="folder-button" type="button" id="folder-open"><svg class="ic" aria-hidden="true"><use href="#i-bookmark"></use></svg>选品夹 <span id="folder-count">0</span></button>
   </div>
 </header>
 <main id="selection-view">
   <div class="cover-scroll" id="gallery" hidden><section class="cover" aria-labelledby="cover-title">
-    <h1 id="cover-title" data-ink-title tabindex="-1"><span class="faxian-word faxian-selection"><span class="heading-text">文创选品</span></span><span class="faxian-word faxian-lab"><span class="heading-text">研究室</span></span></h1>
-    <div class="cover-english" data-ink-title lang="en" aria-hidden="true"><span>Object</span><span>Index</span></div>
+    <h1 id="cover-title" tabindex="-1">文创选品<br>研究室</h1>
+    <div class="cover-english" lang="en" aria-hidden="true"><span>Object</span><span>Index</span></div>
     <div class="plates" role="group" aria-label="商品画廊，可左右拖动或用方向键切换"></div>
     <div class="cover-foot">
       <button type="button" class="cover-caption" aria-label="打开当前选品详情"><span class="cover-counter"></span><span class="cover-name"></span></button>
@@ -65,11 +63,18 @@
   <div id="gallery-editions" class="shell" hidden></div>
   <section id="catalog" class="shell" aria-labelledby="catalog-title">
     <header class="catalog-head">
-      <canvas class="relief-field" aria-hidden="true"></canvas>
       <div class="poster-heading">
-        <h1 id="catalog-title" data-ink-title tabindex="-1"><span class="faxian-word faxian-selection"><span class="heading-text">文创选品</span></span><span class="faxian-word faxian-lab"><span class="heading-text">研究室</span></span></h1>
-        <p class="poster-total"><strong id="catalog-total"></strong> 款外部选品 · 文创周边与独立设计</p>
-        <a class="poster-browse" href="#catalog-tools">浏览全库</a>
+        <div>
+          <span class="hero-eyebrow">CURATED OBJECT INDEX</span>
+          <h1 id="catalog-title" tabindex="-1">文创选品<br>研究室</h1>
+        </div>
+        <div class="poster-meta">
+          <p class="poster-total"><strong id="catalog-total"></strong> 款严选白底单品</p>
+          <div class="poster-badges">
+            <button type="button" class="standard-open">准入标准</button>
+            <button type="button" id="aihot-refresh" class="aihot-pill">AIHOT 每日同步</button>
+          </div>
+        </div>
       </div>
       <section class="poster-stage" aria-label="选品轮播" aria-roledescription="轮播">
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
@@ -156,34 +161,6 @@
     </div>
   </section>
 </main>
-<main id="trends" class="shell trends-page" aria-labelledby="trends-title" hidden>
-  <header class="trend-hero">
-    <div>
-      <h1 id="trends-title" tabindex="-1">趋势线索</h1>
-      <p>按周浏览已核验、附商品图的选品线索</p>
-    </div>
-    <div class="trend-sync"><span id="trend-updated">AIHOT 同步</span><button id="trend-refresh" type="button">刷新</button></div>
-  </header>
-  <section class="trend-content" aria-label="线索列表">
-    <div class="trend-toolbar">
-      <label class="trend-week">观察周<select id="trend-week"><option value="">全部时间</option></select></label>
-      <div class="trend-platform" role="group" aria-label="平台来源">
-        <button type="button" data-trend-channel="" aria-pressed="true">全部</button>
-        <button type="button" data-trend-channel="小红书" aria-pressed="false">小红书</button>
-        <button type="button" data-trend-channel="抖店" aria-pressed="false">抖店</button>
-        <button type="button" data-trend-channel="淘宝 / 天猫" aria-pressed="false">淘宝 / 天猫</button>
-        <button type="button" data-trend-channel="设计馆商店" aria-pressed="false">设计馆商店</button>
-      </div>
-      <div class="trend-filters">
-        <label class="sr-only" for="trend-category">产品类别</label>
-        <select id="trend-category"><option value="">全部类别</option></select>
-        <label class="search-box trend-search"><span class="sr-only">搜索线索</span><svg class="ic" aria-hidden="true"><use href="#i-search"></use></svg><input id="trend-search" type="search" placeholder="搜索线索" autocomplete="off"></label>
-      </div>
-    </div>
-    <div class="trend-list-meta"><p id="trend-count" aria-live="polite"></p><p id="trend-message" role="status" hidden></p></div>
-    <div id="trend-cards" class="trend-cards"></div>
-  </section>
-</main>
 <main id="design360" class="shell award-page" aria-labelledby="design360-title" hidden>
   <header class="award-intro">
     <div>
@@ -200,7 +177,7 @@
 </main>
 <main id="studio" class="studio-shell" aria-labelledby="studio-title" hidden>
   <header class="studio-header">
-    <div><h1 id="studio-title" data-ink-title tabindex="-1"><span class="faxian-word faxian-studio"><span class="heading-text">AI 工坊</span></span></h1><p>把兜兜 IP 或自己的图案放上选品，预览打样效果</p></div>
+    <div><h1 id="studio-title" tabindex="-1">AI 工坊</h1><p>预览 IP 与图案在选品上的打样效果</p></div>
     <button class="dark-btn" id="studio-export" type="button" disabled><svg class="ic" aria-hidden="true"><use href="#i-download"></use></svg>导出 PNG</button>
   </header>
   <div class="studio-layout">
@@ -239,8 +216,8 @@
   </div>
   <a class="studio-back" href="#catalog">返回选品池</a>
 </main>
-<footer class="shell"><span>本期选编 <time id="edition-updated"></time></span><button class="source-open" type="button">采集与图片说明</button></footer>
+<footer class="shell"><span>本期选编 <time id="edition-updated"></time> · AIHOT 每日自动采集与白底准入</span><div><button class="standard-open" type="button">选品准入标准</button> · <button class="source-open" type="button">采集说明</button></div></footer>
 <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
 <div id="toast" role="status"></div>
-<script src="products.js"></script><script src="award-works.js"></script><script src="photo-sizes.js"></script><script src="editions.js"></script><script src="masonry.js"></script><script src="cover.js"></script><script src="gallery.js"></script><script src="poster.js"></script><script src="app.js"></script><script src="trends.js"></script><script src="studio-data.js"></script><script src="awards.js"></script><script src="studio.js"></script><script src="surface-motion.js"></script>
+<script src="products.js"></script><script src="award-works.js"></script><script src="photo-sizes.js"></script><script src="photo-tones.js"></script><script src="editions.js"></script><script src="masonry.js"></script><script src="cover.js"></script><script src="gallery.js"></script><script src="poster.js"></script><script src="app.js"></script><script src="studio-data.js"></script><script src="awards.js"></script><script src="studio.js"></script>
 </body></html>

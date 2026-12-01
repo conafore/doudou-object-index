@@ -252,7 +252,6 @@
       document.body.classList.remove('lock'); lastModal = null; state.modal = null;
     }
     const entering = studio.hidden;
-    setTrendsVisible(false);
     setAwardVisible(false);
     pool.hidden = true; studio.hidden = false; $('footer.shell').hidden = true;
     setPageNavigation('.studio-link', '#studio-title', '跳到打样工坊');
@@ -265,12 +264,14 @@
     }
   }
   function route() {
+    if (location.hash === '#trends' || location.hash === '#trends-title') {
+      history.replaceState(history.state, '', '#catalog');
+    }
     const match = location.hash.match(/^#studio(?:\/([\w-]+))?$/);
     if (match) { enterStudio(match[1]); return; }
     if (location.hash === '#studio-title' && !studio.hidden) return;
     if (location.hash === '#design360' || location.hash === '#design360-title') {
       const entering = $('#design360').hidden;
-      setTrendsVisible(false);
       studio.hidden = true; pool.hidden = true; $('footer.shell').hidden = true;
       setAwardVisible(true);
       setPageNavigation('.topic-award-link', '#design360-title', '跳到文创设计特辑');
@@ -280,22 +281,9 @@
       }
       return;
     }
-    if (location.hash === '#trends' || location.hash === '#trends-title') {
-      const entering = $('#trends').hidden;
-      setAwardVisible(false);
-      studio.hidden = true; pool.hidden = true; $('footer.shell').hidden = true;
-      setTrendsVisible(true);
-      setPageNavigation('.trends-link', '#trends-title', '跳到趋势线索');
-      if (entering) {
-        window.scrollTo({top:0,behavior:'instant'});
-        $('#trends-title').focus({preventScroll:true});
-      }
-      return;
-    }
     const cover = $('#gallery'), catalog = $('#catalog');
     const galleryOpen = location.hash === '#gallery' || location.hash === '#cover-title' && !cover.hidden && !pool.hidden;
-    const changingPage = !studio.hidden || !$('#trends').hidden || !$('#design360').hidden || galleryOpen === cover.hidden;
-    setTrendsVisible(false);
+    const changingPage = !studio.hidden || !$('#design360').hidden || galleryOpen === cover.hidden;
     setAwardVisible(false);
     studio.hidden = true; pool.hidden = false; $('footer.shell').hidden = false;
     cover.hidden = !galleryOpen; catalog.hidden = galleryOpen;
