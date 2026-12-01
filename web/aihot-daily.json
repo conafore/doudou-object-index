@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T08:04:09.334Z",
+  "updatedAt": "2026-12-01T08:05:41.131Z",
   "standardVersion": 1,
   "tracks": [
     {
@@ -16,11 +16,18 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 103,
+  "totalCuratedPool": 113,
   "newlyAddedToday": [
-    "vam-bicycle-enamel-pin-badge-171876",
-    "vam-big-ben-enamel-pin-badge-159185",
-    "vam-tower-bridge-enamel-pin-badge-159183"
+    "vam-three-graces-enamel-pin-badge-167530",
+    "vam-london-bus-enamel-pin-badge-159187",
+    "vam-magnifying-glass-enamel-pin-badge-17",
+    "vam-bauhaus-chair-enamel-pin-badge-17187",
+    "vam-london-telephone-booth-enamel-pin-ba",
+    "vam-butterfly-dome-enamel-pin-badge-1715",
+    "vam-butterfly-wings-enamel-pin-badge-171",
+    "vam-green-spray-can-enamel-pin-badge-171",
+    "vam-vintage-stereo-receiver-enamel-pin-1",
+    "vam-vintage-record-player-enamel-pin-171"
   ],
   "leads": [
     {
@@ -483,6 +490,156 @@
       "signal": {
         "label": "原帖获赞",
         "value": "95 次"
+      }
+    },
+    {
+      "id": "curated-vam-three-graces-enamel-pin-badge-167530",
+      "productId": "vam-three-graces-enamel-pin-badge-167530",
+      "title": "V&A · Three Graces enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/three-graces-enamel-pin-badge-167530.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-london-bus-enamel-pin-badge-159187",
+      "productId": "vam-london-bus-enamel-pin-badge-159187",
+      "title": "V&A · London bus enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/london-bus-enamel-pin-badge-159187.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-magnifying-glass-enamel-pin-badge-17",
+      "productId": "vam-magnifying-glass-enamel-pin-badge-17",
+      "title": "V&A · Magnifying glass enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/magnifying-glass-enamel-pin-badge-171531.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-bauhaus-chair-enamel-pin-badge-17187",
+      "productId": "vam-bauhaus-chair-enamel-pin-badge-17187",
+      "title": "V&A · Bauhaus chair enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/bauhaus-chair-enamel-pin-badge-171878.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-london-telephone-booth-enamel-pin-ba",
+      "productId": "vam-london-telephone-booth-enamel-pin-ba",
+      "title": "V&A · London telephone booth enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/london-telephone-booth-enamel-pin-badge-159188.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-butterfly-dome-enamel-pin-badge-1715",
+      "productId": "vam-butterfly-dome-enamel-pin-badge-1715",
+      "title": "V&A · Butterfly dome enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/butterfly-dome-enamel-pin-badge-171532.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-butterfly-wings-enamel-pin-badge-171",
+      "productId": "vam-butterfly-wings-enamel-pin-badge-171",
+      "title": "V&A · Butterfly wings enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/butterfly-wings-enamel-pin-badge-171530.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-green-spray-can-enamel-pin-badge-171",
+      "productId": "vam-green-spray-can-enamel-pin-badge-171",
+      "title": "V&A · Green spray can enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/green-spray-can-enamel-pin-badge-171877.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-vintage-stereo-receiver-enamel-pin-1",
+      "productId": "vam-vintage-stereo-receiver-enamel-pin-1",
+      "title": "V&A · Vintage stereo receiver enamel pin",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/vintage-stereo-receiver-enamel-pin-171848.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-vintage-record-player-enamel-pin-171",
+      "productId": "vam-vintage-record-player-enamel-pin-171",
+      "title": "V&A · Vintage record player enamel pin",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/vintage-record-player-enamel-pin-171847.html",
+      "observedAt": "2026-12-01",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     },
     {

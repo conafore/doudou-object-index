@@ -411,5 +411,45 @@ const photoSizes = {
   "vam-bicycle-enamel-pin-badge-171876": [
     1200,
     1200
+  ],
+  "vam-vintage-record-player-enamel-pin-171": [
+    1200,
+    1200
+  ],
+  "vam-vintage-stereo-receiver-enamel-pin-1": [
+    1200,
+    1200
+  ],
+  "vam-green-spray-can-enamel-pin-badge-171": [
+    1200,
+    1200
+  ],
+  "vam-butterfly-wings-enamel-pin-badge-171": [
+    1200,
+    1200
+  ],
+  "vam-butterfly-dome-enamel-pin-badge-1715": [
+    1200,
+    1200
+  ],
+  "vam-london-telephone-booth-enamel-pin-ba": [
+    1200,
+    1200
+  ],
+  "vam-bauhaus-chair-enamel-pin-badge-17187": [
+    1200,
+    1200
+  ],
+  "vam-magnifying-glass-enamel-pin-badge-17": [
+    1200,
+    1200
+  ],
+  "vam-london-bus-enamel-pin-badge-159187": [
+    1200,
+    1200
+  ],
+  "vam-three-graces-enamel-pin-badge-167530": [
+    1200,
+    1200
   ]
 };

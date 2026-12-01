@@ -102,5 +102,15 @@ const photoTones = {
  "mplus-1bf482b1ecd0a5": "packshot",
  "vam-tower-bridge-enamel-pin-badge-159183": "packshot",
  "vam-big-ben-enamel-pin-badge-159185": "packshot",
- "vam-bicycle-enamel-pin-badge-171876": "packshot"
+ "vam-bicycle-enamel-pin-badge-171876": "packshot",
+ "vam-vintage-record-player-enamel-pin-171": "packshot",
+ "vam-vintage-stereo-receiver-enamel-pin-1": "packshot",
+ "vam-green-spray-can-enamel-pin-badge-171": "packshot",
+ "vam-butterfly-wings-enamel-pin-badge-171": "packshot",
+ "vam-butterfly-dome-enamel-pin-badge-1715": "packshot",
+ "vam-london-telephone-booth-enamel-pin-ba": "packshot",
+ "vam-bauhaus-chair-enamel-pin-badge-17187": "packshot",
+ "vam-magnifying-glass-enamel-pin-badge-17": "packshot",
+ "vam-london-bus-enamel-pin-badge-159187": "packshot",
+ "vam-three-graces-enamel-pin-badge-167530": "packshot"
 };
