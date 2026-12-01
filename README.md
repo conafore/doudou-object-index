@@ -1,26 +1,26 @@
-# 文创选品研究室
+# 文创选品研究室 · Netlify 公开版源码
 
-这是 2026 年 11 月 30 日上线的静态网页源码。图片和脚本随包提供，无需安装前端依赖。
+[查看当前线上版本](https://doudou-object-index.netlify.app/)
 
 ## 本地预览
 
-在本目录运行以下命令，然后打开 http://127.0.0.1:8000/ 。按 Ctrl+C 停止预览。
+在解压后的项目根目录运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory web` ，然后打开 http://127.0.0.1:8000/ 。站点使用原生 HTML、CSS 和 JavaScript，无需安装依赖。
 
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
-```
+## 修改位置
 
-## 常用文件
-
-| 文件 | 内容 |
+| 内容 | 文件 |
 | --- | --- |
-| dist/index.html、dist/style.css | 页面结构、排版与响应式样式 |
-| dist/products.js、dist/photo-sizes.js | 选品资料、来源与图片尺寸 |
-| dist/editions.js | 按周归档、专题成员与入选理由 |
-| dist/app.js | 检索、筛选、详情和选品夹 |
-| dist/poster.js、dist/cover.js、dist/gallery.js | 首页选品轮播、动态画廊与选品浏览交互 |
-| dist/surface-motion.js | 方块浮雕、指针互动与发现体标题的网点显色 |
-| dist/studio.js、dist/studio-data.js | AI 工坊、本地图案合成、PNG 导出和载体模板 |
-| dist/assets/ | 本地图片、品牌素材及第三方许可 |
+| 首页与样式 | `web/index.html`、`web/style.css` |
+| 全库、瀑布流与筛选 | `web/app.js`、`web/gallery.js` |
+| 商品与来源信息 | `web/products.js`、`web/photo-sizes.js` |
+| 周刊和专题 | `web/editions.js` |
+| 商品图 | `web/assets/catalogue/` |
+| Design 360° 特辑 | `web/award-works.js`、`web/awards.js`、`web/assets/award360/` |
+| 趋势线索 | `web/trends.js` |
+| AI 工坊预览 | `web/studio.js`、`web/studio-data.js` |
 
-选品夹和打样笔记存储在使用者浏览器内。访问原始平台链接时需要联网。
+商品 ID、图片路径和尺寸索引需要对应。趋势页只展示已核验且有商品图的资料。静态预览会读取站内选品作为备用数据。
+
+## 部署
+
+Netlify 的发布目录为 `web`，可从 Git 仓库导入。随包的 `netlify.toml` 将趋势读取请求转到现有公开接口。AIHOT 后台及发布凭证由站点管理者单独维护。

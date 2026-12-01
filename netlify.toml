@@ -1,0 +1,8 @@
+[build]
+  publish = "web"
+
+[[redirects]]
+  from = "/api/trends"
+  to = "https://doudou-object-index-nov26.grittycow1026.chatgpt.site/api/trends"
+  status = 200
+  force = true
