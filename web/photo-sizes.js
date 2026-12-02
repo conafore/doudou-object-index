@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 const photoSizes = {
   "heytea-kusama-bobo-cup": [
     1200,
@@ -621,6 +621,14 @@ const photoSizes = {
     1200
   ],
   "vam-william-morris-larkspur-mug-169340": [
+    1200,
+    1200
+  ],
+  "vam-auto-164098": [
+    1200,
+    1200
+  ],
+  "vam-auto-98926": [
     1200,
     1200
   ]

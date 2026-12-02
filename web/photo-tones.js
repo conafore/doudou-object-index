@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 const photoTones = {
  "heytea-kusama-bobo-cup": "packshot",
  "heytea-emoji-ceramic-cup": "packshot",
@@ -155,5 +155,7 @@ const photoTones = {
  "vam-living-objects-mugs-set-set0111": "packshot",
  "vam-edmund-de-waal-mug-for-maggies-17376": "packshot",
  "vam-john-henry-dearle-oak-tree-mug-16934": "packshot",
- "vam-william-morris-larkspur-mug-169340": "packshot"
+ "vam-william-morris-larkspur-mug-169340": "packshot",
+ "vam-auto-164098": "packshot",
+ "vam-auto-98926": "packshot"
 };

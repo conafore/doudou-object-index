@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-164098",
+    "name": "V&A · V&A Seaweed tote bag",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 164098",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/bags-totes/va-seaweed-tote-bag-164098.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-164098.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-03",
+    "cataloguedAt": "2026-12-03"
+  },
+  {
+    "id": "vam-auto-98926",
+    "name": "V&A · C. F. A. Voysey Sweet pea silk scarf",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 98926",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/scarves/c.-f.-a.-voysey-sweet-pea-silk-scarf-98926.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-98926.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-03",
+    "cataloguedAt": "2026-12-03"
+  },
+  {
     "id": "vam-william-morris-larkspur-mug-169340",
     "name": "V&A · William Morris Larkspur mug",
     "category": "桌面生活",

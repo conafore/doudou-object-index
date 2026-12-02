@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T04:23:21.197Z",
+  "updatedAt": "2026-12-02T22:26:01.146Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,18 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 121,
+  "totalCuratedPool": 158,
   "newlyAddedToday": [
-    "popmart-hirono-between-places-cup",
-    "popmart-hirono-between-places-tapestry",
-    "popmart-nyota-shake-shack-weekly-charms",
-    "popmart-labubu-made-to-shine-flowers",
-    "popmart-molly-beyond-beauty-flowers",
-    "popmart-monsters-snowy-night-countdown",
-    "popmart-hirono-pleated-breathing-candle",
-    "popmart-twinkle-wishes-wrapping-paper",
-    "vam-auto-170774",
-    "vam-auto-170808"
+    "vam-auto-164098",
+    "vam-auto-98926"
   ],
   "leads": [
     {
@@ -1820,6 +1812,36 @@
       "category": "纸品文具",
       "url": "https://www.vam.ac.uk/shop/homeware/stationery/neon-florals-a5-notebook---set-of-three-170808.html",
       "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-164098",
+      "productId": "vam-auto-164098",
+      "title": "V&A · V&A Seaweed tote bag",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/bags-totes/va-seaweed-tote-bag-164098.html",
+      "observedAt": "2026-12-03",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-98926",
+      "productId": "vam-auto-98926",
+      "title": "V&A · C. F. A. Voysey Sweet pea silk scarf",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/scarves/c.-f.-a.-voysey-sweet-pea-silk-scarf-98926.html",
+      "observedAt": "2026-12-03",
       "status": "已入库",
       "topic": "museum-craft",
       "signal": {
