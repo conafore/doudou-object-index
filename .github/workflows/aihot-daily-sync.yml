@@ -35,7 +35,7 @@ jobs:
           cache-dependency-path: tools/package-lock.json
 
       - name: Install image dependencies
-        run: npm ci --prefix tools
+        run: npm ci --prefix tools --onnxruntime-node-install-cuda=skip
 
       - name: Review product sources and images
         env:
