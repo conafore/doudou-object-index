@@ -443,5 +443,13 @@ const photoSizes = {
   "vam-three-graces-enamel-pin-badge-167530": [
     1200,
     1200
+  ],
+  "vam-auto-170774": [
+    1200,
+    1200
+  ],
+  "vam-auto-170808": [
+    1200,
+    1200
   ]
 };

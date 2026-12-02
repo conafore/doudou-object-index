@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T08:05:41.131Z",
-  "standardVersion": 1,
+  "updatedAt": "2026-12-02T03:57:54.978Z",
+  "standardVersion": 2,
   "tracks": [
     {
       "id": "artist-ip",
@@ -16,18 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 111,
+  "totalCuratedPool": 113,
   "newlyAddedToday": [
-    "vam-three-graces-enamel-pin-badge-167530",
-    "vam-london-bus-enamel-pin-badge-159187",
-    "vam-magnifying-glass-enamel-pin-badge-17",
-    "vam-bauhaus-chair-enamel-pin-badge-17187",
-    "vam-london-telephone-booth-enamel-pin-ba",
-    "vam-butterfly-dome-enamel-pin-badge-1715",
-    "vam-butterfly-wings-enamel-pin-badge-171",
-    "vam-green-spray-can-enamel-pin-badge-171",
-    "vam-vintage-stereo-receiver-enamel-pin-1",
-    "vam-vintage-record-player-enamel-pin-171"
+    "vam-auto-170774",
+    "vam-auto-170808"
   ],
   "leads": [
     {
@@ -1180,6 +1172,36 @@
       "signal": {
         "label": "来源",
         "value": "官方商品页"
+      }
+    },
+    {
+      "id": "curated-vam-auto-170774",
+      "productId": "vam-auto-170774",
+      "title": "V&A · V&A advent calendar by Lukas the illustrator",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/christmas/hosting-home-decor/va-advent-calendar-by-lukas-the-illustrator-170774.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-170808",
+      "productId": "vam-auto-170808",
+      "title": "V&A · Neon florals A5 notebook - set of three",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/neon-florals-a5-notebook---set-of-three-170808.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]

@@ -110,5 +110,7 @@ const photoTones = {
  "vam-bauhaus-chair-enamel-pin-badge-17187": "packshot",
  "vam-magnifying-glass-enamel-pin-badge-17": "packshot",
  "vam-london-bus-enamel-pin-badge-159187": "packshot",
- "vam-three-graces-enamel-pin-badge-167530": "packshot"
+ "vam-three-graces-enamel-pin-badge-167530": "packshot",
+ "vam-auto-170774": "packshot",
+ "vam-auto-170808": "packshot"
 };
