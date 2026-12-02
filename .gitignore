@@ -1,5 +1,4 @@
 /.netlify/
 /.env
 tools/node_modules/
-package-lock.json
-tools/package-lock.json
+/package-lock.json

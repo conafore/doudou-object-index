@@ -40,14 +40,6 @@ const photoSizes = {
     1200,
     1200
   ],
-  "vam-gromit-pin": [
-    1200,
-    1200
-  ],
-  "vam-morph-pin": [
-    1200,
-    1200
-  ],
   "vam-queen-pin": [
     1200,
     1200

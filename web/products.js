@@ -601,58 +601,6 @@ const products = [
     "cataloguedAt": "2026-12-01"
   },
   {
-    "id": "vam-gromit-pin",
-    "name": "阿德曼动画 × V&A「掌门狗阿高」硬珐琅徽章",
-    "category": "文创纪念",
-    "topic": "artist-ip",
-    "premium": true,
-    "newThisWeek": true,
-    "tags": [
-      "掌门狗IP",
-      "动画联名",
-      "硬珐琅吧唧"
-    ],
-    "channel": "设计馆商店",
-    "kind": "馆藏联名",
-    "metric": "来源",
-    "value": "V&A × Aardman",
-    "image": "assets/catalogue/vam-gromit-pin.webp",
-    "caption": "标准白底商品图",
-    "evidence": "V&A 与定格动画传奇工作室 Aardman 联合推出的《超级无敌掌门狗》阿高（Gromit）造型珐琅胸针。",
-    "idea": "极简异形金属刀模精准还原角色立耳与眼神神态，镀黑镍线条让浅米色珐琅面更显干净高级。",
-    "sample": "建议使用真珐琅/仿珐琅齐平抛光工艺配黑镍电镀边线，背面配双刺蝴蝶扣防旋转。",
-    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/inside-aardman-wallace-gromit-and-friends/gromit-enamel-pin-badge-171700.html",
-    "source": "V&A Shop · 官方商品页",
-    "observedAt": "2026-12-01",
-    "cataloguedAt": "2026-12-01"
-  },
-  {
-    "id": "vam-morph-pin",
-    "name": "阿德曼动画 × V&A「黏土人 Morph」珐琅徽章",
-    "category": "文创纪念",
-    "topic": "artist-ip",
-    "premium": true,
-    "newThisWeek": true,
-    "tags": [
-      "定格动画IP",
-      "角色周边",
-      "珐琅胸针"
-    ],
-    "channel": "设计馆商店",
-    "kind": "馆藏联名",
-    "metric": "来源",
-    "value": "V&A × Aardman",
-    "image": "assets/catalogue/vam-morph-pin.webp",
-    "caption": "标准白底商品图",
-    "evidence": "V&A × Aardman 特展限定周边，还原经典定格黏土角色 Morph 挥手动态轮廓。",
-    "idea": "赤陶棕单色块面搭配高光釉感，在帆布包与衣领上极具辨识度与复古趣味。",
-    "sample": "打样时注意陶土棕潘通色号校准，边缘留出均匀金属包边增强立体感。",
-    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/inside-aardman-wallace-gromit-and-friends/morph-enamel-pin-badge-171698.html",
-    "source": "V&A Shop · 官方商品页",
-    "observedAt": "2026-12-01",
-    "cataloguedAt": "2026-12-01"
-  },
-  {
     "id": "vam-queen-pin",
     "name": "V&A 波普皇冠剪影镀金珐琅徽章",
     "category": "文创纪念",

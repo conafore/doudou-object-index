@@ -1,34 +1,16 @@
 {
-  "version": 1,
-  "name": "文创选品研究室 · AIHOT 每日采集与白底准入规范",
-  "schedule": "0 9 * * * Asia/Shanghai",
-  "tracks": [
-    {
-      "id": "artist-ip",
-      "name": "艺术家与潮流 IP",
-      "keywords": ["草间弥生", "村上隆", "奈良美智", "安迪·沃霍尔", "巴斯奎特", "利希滕斯坦", "大卫·鲍伊", "SKULLPANDA", "MEGA SPACE MOLLY", "LABUBU", "泡泡玛特联名", "美术馆联名", "V&A", "MoMA", "Whitney", "UCCA"]
-    },
-    {
-      "id": "tea-brand",
-      "name": "茶饮与品牌周边",
-      "keywords": ["喜茶联名", "喜茶周边", "HEYTEA", "霸王茶姬周边", "Manner联名", "蓝瓶咖啡周边", "奈雪联名", "限定随行杯", "联名马克杯", "品牌金属挂件", "联名冰箱贴"]
-    },
-    {
-      "id": "museum-craft",
-      "name": "高审美馆藏与独立设计",
-      "keywords": ["博物馆文创", "非遗联名", "景泰蓝", "独立设计工作室", "馆藏衍生品", "先锋3D打印器物"]
-    }
-  ],
-  "rejectKeywords": [
-    "996", "廉价劳动力", "打工人怨种", "限时折", "满300减", "清仓秒杀", "买一送一", "义乌批发", "开关面板", "手机支架批发"
-  ],
+  "version": 2,
+  "maxSocialAdditions": 8,
+  "maxMuseumAdditions": 2,
+  "museumQueries": ["william morris", "postcard", "hokusai", "arts and crafts", "art nouveau", "stationery"],
+  "museumProductPattern": "\\b(enamel pin|tote|pouch|charm|keyring|notebook|notecards?|stationery|postcards?|bookmark|calendar|mug|coaster|tray|tea towel|magnet|scarf|ornament)\\b",
+  "rejectPattern": "动漫|动画|二次元|谷子|吧唧|痛包|原神|鸣潮|崩坏|游戏周边|海绵宝宝|小猪佩奇|三丽鸥|迪士尼|抖音商城文创|兜兜|抽奖|义乌批发|清仓秒杀|满[0-9]+减|动漫角色|aardman|gromit|wallace.and.gromit|disney|snoopy|peanuts|anime|manga|sanrio|hello.kitty|pok[eé]mon|harry.potter|minecraft|game.merch",
   "imageStandard": {
-    "style": "dewu-pure-white-packshot",
     "canvasSize": [1200, 1200],
-    "backgroundHex": "#FFFFFF",
-    "objectFillRatio": [0.74, 0.82],
     "minSourceDimension": 600,
-    "minOuterWhiteRatio": 0.78,
-    "forbidWatermarks": ["小红书", "抖音号", "淘宝促销横幅"]
+    "minSubjectDimension": 320,
+    "minSharpness": 1.5,
+    "minOuterWhiteRatio": 0.94,
+    "objectFillRatio": [0.72, 0.83]
   }
 }

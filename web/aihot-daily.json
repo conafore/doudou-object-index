@@ -16,7 +16,7 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 113,
+  "totalCuratedPool": 111,
   "newlyAddedToday": [
     "vam-three-graces-enamel-pin-badge-167530",
     "vam-london-bus-enamel-pin-badge-159187",
@@ -835,36 +835,6 @@
       "signal": {
         "label": "来源",
         "value": "V&A East 限定"
-      }
-    },
-    {
-      "id": "curated-vam-gromit-pin",
-      "productId": "vam-gromit-pin",
-      "title": "阿德曼动画 × V&A「掌门狗阿高」硬珐琅徽章",
-      "channel": "设计馆商店",
-      "category": "文创纪念",
-      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/inside-aardman-wallace-gromit-and-friends/gromit-enamel-pin-badge-171700.html",
-      "observedAt": "2026-12-01",
-      "status": "已入库",
-      "topic": "artist-ip",
-      "signal": {
-        "label": "来源",
-        "value": "V&A × Aardman"
-      }
-    },
-    {
-      "id": "curated-vam-morph-pin",
-      "productId": "vam-morph-pin",
-      "title": "阿德曼动画 × V&A「黏土人 Morph」珐琅徽章",
-      "channel": "设计馆商店",
-      "category": "文创纪念",
-      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/inside-aardman-wallace-gromit-and-friends/morph-enamel-pin-badge-171698.html",
-      "observedAt": "2026-12-01",
-      "status": "已入库",
-      "topic": "artist-ip",
-      "signal": {
-        "label": "来源",
-        "value": "V&A × Aardman"
       }
     },
     {

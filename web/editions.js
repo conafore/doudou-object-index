@@ -104,7 +104,6 @@ const catalogueWeeks = [
       'whitney-9958461210914',
       'popmart-molly-lamborghini',
       'heytea-cloisonne-bowl',
-      'vam-gromit-pin',
       'heytea-fendi-joy-cup',
       'london-16044657934714',
       'vam-schiaparelli-tote',

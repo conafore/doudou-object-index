@@ -10,8 +10,6 @@ const photoTones = {
  "vam-bowie-cap": "packshot",
  "vam-schiaparelli-tote": "packshot",
  "vam-paolozzi-keyring": "packshot",
- "vam-gromit-pin": "packshot",
- "vam-morph-pin": "packshot",
  "vam-queen-pin": "packshot",
  "vam-morris-bird-charm": "packshot",
  "vam-cherry-charm": "packshot",
