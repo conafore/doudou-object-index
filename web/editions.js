@@ -95,8 +95,11 @@ const catalogueWeeks = [
   {
     start: '2026-11-30',
     end: '2026-12-06',
-    edited: '2026-12-01',
+    edited: '2026-12-02',
     coverPicks: keepExisting([
+      'popmart-hirono-between-places-cup',
+      'popmart-nyota-shake-shack-weekly-charms',
+      'popmart-monsters-snowy-night-countdown',
       'heytea-kusama-bobo-cup',
       'popmart-skullpanda-monalisa',
       'vam-bowie-ziggy-tote',
@@ -117,7 +120,7 @@ const catalogueWeeks = [
       'london-16176404693370',
       'print-planter'
     ]),
-    description: '严选艺术家联名 IP、喜茶等新茶饮品牌周边、国际设计馆限定与先锋文创单品，统一采用得物级纯净白底商品图标准。',
+    description: '本周新增潮玩 IP 的器物、织物、餐饮联名与节庆礼赠周边。',
     picks: [...artistIpPicks, ...teaBrandPicks, ...festivePicks, ...printPicks]
   },
   {

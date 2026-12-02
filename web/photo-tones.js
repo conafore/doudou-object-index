@@ -112,5 +112,13 @@ const photoTones = {
  "vam-london-bus-enamel-pin-badge-159187": "packshot",
  "vam-three-graces-enamel-pin-badge-167530": "packshot",
  "vam-auto-170774": "packshot",
- "vam-auto-170808": "packshot"
+ "vam-auto-170808": "packshot",
+ "popmart-hirono-between-places-cup": "scene",
+ "popmart-hirono-between-places-tapestry": "scene",
+ "popmart-nyota-shake-shack-weekly-charms": "scene",
+ "popmart-labubu-made-to-shine-flowers": "scene",
+ "popmart-molly-beyond-beauty-flowers": "scene",
+ "popmart-monsters-snowy-night-countdown": "scene",
+ "popmart-hirono-pleated-breathing-candle": "packshot",
+ "popmart-twinkle-wishes-wrapping-paper": "packshot"
 };

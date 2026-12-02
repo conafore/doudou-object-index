@@ -451,5 +451,37 @@ const photoSizes = {
   "vam-auto-170808": [
     1200,
     1200
+  ],
+  "popmart-hirono-between-places-cup": [
+    1200,
+    1600
+  ],
+  "popmart-hirono-between-places-tapestry": [
+    1200,
+    1600
+  ],
+  "popmart-nyota-shake-shack-weekly-charms": [
+    1200,
+    840
+  ],
+  "popmart-labubu-made-to-shine-flowers": [
+    1200,
+    1600
+  ],
+  "popmart-molly-beyond-beauty-flowers": [
+    1200,
+    1600
+  ],
+  "popmart-monsters-snowy-night-countdown": [
+    1200,
+    1200
+  ],
+  "popmart-hirono-pleated-breathing-candle": [
+    1200,
+    1200
+  ],
+  "popmart-twinkle-wishes-wrapping-paper": [
+    1200,
+    1200
   ]
 };

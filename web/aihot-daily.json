@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T03:57:54.978Z",
+  "updatedAt": "2026-12-02T04:23:21.197Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,12 +16,140 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 113,
+  "totalCuratedPool": 121,
   "newlyAddedToday": [
+    "popmart-hirono-between-places-cup",
+    "popmart-hirono-between-places-tapestry",
+    "popmart-nyota-shake-shack-weekly-charms",
+    "popmart-labubu-made-to-shine-flowers",
+    "popmart-molly-beyond-beauty-flowers",
+    "popmart-monsters-snowy-night-countdown",
+    "popmart-hirono-pleated-breathing-candle",
+    "popmart-twinkle-wishes-wrapping-paper",
     "vam-auto-170774",
     "vam-auto-170808"
   ],
   "leads": [
+    {
+      "id": "curated-popmart-hirono-between-places-cup",
+      "productId": "popmart-hirono-between-places-cup",
+      "title": "Hirono 小野「风止之处」编绳陶杯",
+      "channel": "品牌联名",
+      "category": "桌面生活",
+      "url": "https://www.sina.cn/news/detail/5370258232706446.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "国内线上发售",
+        "value": "12 月 3 日 22:00"
+      }
+    },
+    {
+      "id": "curated-popmart-hirono-between-places-tapestry",
+      "productId": "popmart-hirono-between-places-tapestry",
+      "title": "Hirono 小野「风止之处」流苏挂毯",
+      "channel": "品牌联名",
+      "category": "布艺织物",
+      "url": "https://www.sina.cn/news/detail/5370258232706446.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "国内线上发售",
+        "value": "12 月 3 日 22:00"
+      }
+    },
+    {
+      "id": "curated-popmart-nyota-shake-shack-weekly-charms",
+      "productId": "popmart-nyota-shake-shack-weekly-charms",
+      "title": "Nyota × Shake Shack「星愿」联名挂饰",
+      "channel": "品牌联名",
+      "category": "随身配件",
+      "url": "https://foodaily.com/index.php/articles/42641",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "国内首周",
+        "value": "12 月 1–7 日 · 汉堡款"
+      }
+    },
+    {
+      "id": "curated-popmart-labubu-made-to-shine-flowers",
+      "productId": "popmart-labubu-made-to-shine-flowers",
+      "title": "LABUBU「Made to Shine」永生花",
+      "channel": "品牌联名",
+      "category": "礼盒包装",
+      "url": "https://www.sina.cn/news/detail/5369948697526704.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "国内线上发售",
+        "value": "12 月 3 日 22:00"
+      }
+    },
+    {
+      "id": "curated-popmart-molly-beyond-beauty-flowers",
+      "productId": "popmart-molly-beyond-beauty-flowers",
+      "title": "MOLLY「Beyond Beauty」永生花",
+      "channel": "品牌联名",
+      "category": "礼盒包装",
+      "url": "https://www.sina.cn/news/detail/5369948697526704.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "国内线上发售",
+        "value": "12 月 3 日 22:00"
+      }
+    },
+    {
+      "id": "curated-popmart-monsters-snowy-night-countdown",
+      "productId": "popmart-monsters-snowy-night-countdown",
+      "title": "THE MONSTERS「雪夜嘉年华」倒数礼盒",
+      "channel": "品牌联名",
+      "category": "礼盒包装",
+      "url": "https://www.popmart.com/us/products/9667/a-very-monsters-countdown-gift-box-snowy-night-carnival",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "美国官网发售",
+        "value": "11 月 12 日 · 当地时间"
+      }
+    },
+    {
+      "id": "curated-popmart-hirono-pleated-breathing-candle",
+      "productId": "popmart-hirono-pleated-breathing-candle",
+      "title": "Hirono「Pleated Breathing」香薰蜡烛",
+      "channel": "品牌联名",
+      "category": "桌面生活",
+      "url": "https://www.popmart.com/gb/products/hirono-pleated-breathing-series-scented-candles/478d148b-5c30-4c2d-a49c-20add369033f",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "英国官网发售",
+        "value": "11 月 6 日 · 当地时间"
+      }
+    },
+    {
+      "id": "curated-popmart-twinkle-wishes-wrapping-paper",
+      "productId": "popmart-twinkle-wishes-wrapping-paper",
+      "title": "星星人「心愿达成」礼品包装纸",
+      "channel": "品牌联名",
+      "category": "纸品文具",
+      "url": "https://www.popmart.com/us/products/10048/%5B%240.01-add-on-deals%5D-wishes-come-true-series-wrapping-paper-twinkle-twinkle",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "美国官网活动",
+        "value": "指定商品可加购"
+      }
+    },
     {
       "id": "product-aircrop-sock-calendar",
       "productId": "aircrop-sock-calendar",
