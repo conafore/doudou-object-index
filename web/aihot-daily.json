@@ -613,6 +613,501 @@
       }
     },
     {
+      "id": "curated-vam-william-morris-larkspur-mug-169340",
+      "productId": "vam-william-morris-larkspur-mug-169340",
+      "title": "V&A · William Morris Larkspur mug",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/mugs-and-cups/william-morris-larkspur-mug-169340.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-john-henry-dearle-oak-tree-mug-16934",
+      "productId": "vam-john-henry-dearle-oak-tree-mug-16934",
+      "title": "V&A · John Henry Dearle Oak Tree mug",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/mugs-and-cups/john-henry-dearle-oak-tree-mug-169341.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-edmund-de-waal-mug-for-maggies-17376",
+      "productId": "vam-edmund-de-waal-mug-for-maggies-17376",
+      "title": "V&A · Edmund de Waal mug for Maggie's",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/mugs-and-cups/edmund-de-waal-mug-for-maggies-173767.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-living-objects-mugs-set-set0111",
+      "productId": "vam-living-objects-mugs-set-set0111",
+      "title": "V&A · Living Objects mugs set",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/living-objects-mugs-set-SET0111.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-blush-charcoal-concrete-plant-pot-17",
+      "productId": "vam-blush-charcoal-concrete-plant-pot-17",
+      "title": "V&A · Blush & charcoal concrete plant pot",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/blush-charcoal-concrete-plant-pot-172023.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-neon-peonies-risograph---10-x-12-pri",
+      "productId": "vam-neon-peonies-risograph---10-x-12-pri",
+      "title": "V&A · Neon peonies risograph - 10 x 12 &quot; print",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-prints/neon-peonies-risograph---10-x-12-print-172010.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-sundae-beaded-necklace-by-hattie-buz",
+      "productId": "vam-sundae-beaded-necklace-by-hattie-buz",
+      "title": "V&A · Sundae beaded necklace by Hattie Buzzard",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/jewellery/necklaces/sundae-beaded-necklace-by-hattie-buzzard-171844.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-candy-beaded-drop-earrings-by-hattie",
+      "productId": "vam-candy-beaded-drop-earrings-by-hattie",
+      "title": "V&A · Candy beaded drop earrings by Hattie Buzzard",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/jewellery/earrings/candy-beaded-drop-earrings-by-hattie-buzzard-171842.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-lilac-moss-beaded-bracelet-by-hattie",
+      "productId": "vam-lilac-moss-beaded-bracelet-by-hattie",
+      "title": "V&A · Lilac + moss beaded bracelet by Hattie Buzzard",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/jewellery/bracelets/lilac-moss-beaded-bracelet-by-hattie-buzzard-171840.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-nasooka-rave-culture-theory-vase-by-",
+      "productId": "vam-nasooka-rave-culture-theory-vase-by-",
+      "title": "V&A · Nasooka, Rave Culture Theory vase by Clink Street Ceramics",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/nasooka-rave-culture-theory-vase-by-clink-street-ceramics-171900.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-blue-crochet-crossbody-bag-by-loopd-",
+      "productId": "vam-blue-crochet-crossbody-bag-by-loopd-",
+      "title": "V&A · Blue crochet crossbody bag by Loopd Studio",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/blue-crochet-crossbody-bag-by-loopd-studio-171837.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-lilac-candleholder-172029",
+      "productId": "vam-lilac-candleholder-172029",
+      "title": "V&A · Lilac candleholder",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/lilac-candleholder-172029.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-ewa-wax-print-cotton-scrunchie-17186",
+      "productId": "vam-ewa-wax-print-cotton-scrunchie-17186",
+      "title": "V&A · Ewa wax print cotton scrunchie",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/ewa-wax-print-cotton-scrunchie-171864.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-ewa-wax-print-cotton-pouch-171852",
+      "productId": "vam-ewa-wax-print-cotton-pouch-171852",
+      "title": "V&A · Ewa wax print cotton pouch",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/ewa-wax-print-cotton-pouch-171852.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-ankara-wax-print-crossbody-bag-17184",
+      "productId": "vam-ankara-wax-print-crossbody-bag-17184",
+      "title": "V&A · Ankara wax print crossbody bag",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/ankara-wax-print-crossbody-bag-171849.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-save-our-planet-save-our-cities-tote",
+      "productId": "vam-save-our-planet-save-our-cities-tote",
+      "title": "V&A · Save Our Planet, Save Our Cities! tote bag",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/save-our-planet-save-our-cities-tote-bag-171875.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-a-place-beyond-by-thomas-j-price-lim",
+      "productId": "vam-a-place-beyond-by-thomas-j-price-lim",
+      "title": "V&A · A Place Beyond by Thomas J Price – limited edition t-shirt",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/a-place-beyond-by-thomas-j-price-limited-edition-t-shirt-171626p.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-living-objects-cotton-cap-by-gavin-c",
+      "productId": "vam-living-objects-cotton-cap-by-gavin-c",
+      "title": "V&A · Living Objects cotton cap by Gavin Connell",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/living-objects-cotton-cap-by-gavin-connell-171765.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-living-objects-jar-pin-badge-by-gavi",
+      "productId": "vam-living-objects-jar-pin-badge-by-gavi",
+      "title": "V&A · Living Objects jar pin badge by Gavin Connell",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/living-objects-jar-pin-badge-by-gavin-connell-171764.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-ayo-wax-print-cotton-scrunchie-17186",
+      "productId": "vam-ayo-wax-print-cotton-scrunchie-17186",
+      "title": "V&A · Ayo wax print cotton scrunchie",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/ayo-wax-print-cotton-scrunchie-171865.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-blue-check-coffee-mug-172208",
+      "productId": "vam-blue-check-coffee-mug-172208",
+      "title": "V&A · Blue check coffee mug",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/blue-check-coffee-mug-172208.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-flowers-coffee-mug-172207",
+      "productId": "vam-flowers-coffee-mug-172207",
+      "title": "V&A · Flowers coffee mug",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/flowers-coffee-mug-172207.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-red-leaves-serving-tray-172026",
+      "productId": "vam-red-leaves-serving-tray-172026",
+      "title": "V&A · Red leaves serving tray",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/red-leaves-serving-tray-172026.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-ayo-wax-print-cotton-mini-pouch-1718",
+      "productId": "vam-ayo-wax-print-cotton-mini-pouch-1718",
+      "title": "V&A · Ayo wax print cotton mini pouch",
+      "channel": "设计馆商店",
+      "category": "布艺袋包",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/ayo-wax-print-cotton-mini-pouch-171850.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-comedy-history-and-tragedy-charm-bra",
+      "productId": "vam-comedy-history-and-tragedy-charm-bra",
+      "title": "V&A · Comedy, History and Tragedy charm bracelet by Pindex Studio",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/jewellery/bracelets/comedy-history-and-tragedy-charm-bracelet-by-pindex-studio-172112.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-living-objects-green-mug-by-gavin-co",
+      "productId": "vam-living-objects-green-mug-by-gavin-co",
+      "title": "V&A · Living Objects green mug by Gavin Connell",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/living-objects-green-mug-by-gavin-connell-171763.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-triple-o-pink-candleholder-172031",
+      "productId": "vam-triple-o-pink-candleholder-172031",
+      "title": "V&A · Triple O Pink candleholder",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-homeware/triple-o-pink-candleholder-172031.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-david-bowie-is-extended-paperback-ed",
+      "productId": "vam-david-bowie-is-extended-paperback-ed",
+      "title": "V&A · David Bowie Is – extended paperback edition exhibition book",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/david-bowie/david-bowie-is-extended-paperback-edition-exhibition-book-170953.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-the-music-is-black-a-british-story-e",
+      "productId": "vam-the-music-is-black-a-british-story-e",
+      "title": "V&A · The Music is Black: A British Story exhibition book",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/the-music-is-black/the-music-is-black-a-british-story-exhibition-book-172074.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-garthwaite-one-of-a-kind-t-shirt-by-",
+      "productId": "vam-garthwaite-one-of-a-kind-t-shirt-by-",
+      "title": "V&A · Garthwaite one-of-a-kind t-shirt by Imprint Works",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/garthwaite-one-of-a-kind-t-shirt-by-imprint-works-171925p.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-claude-cahun-aveux-non-avenus-no--3-",
+      "productId": "vam-claude-cahun-aveux-non-avenus-no--3-",
+      "title": "V&A · Claude Cahun Aveux non Avenus no. 3 t-shirt",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/claude-cahun-aveux-non-avenus-no.-3-t-shirt-171617p.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-moonstrips-empire-news-by-eduardo-pa",
+      "productId": "vam-moonstrips-empire-news-by-eduardo-pa",
+      "title": "V&A · Moonstrips Empire News by Eduardo Paolozzi - 50 x 70 cm poster",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-prints/moonstrips-empire-news-by-eduardo-paolozzi---50-x-70-cm-poster-172151.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-eduardo-paolozzi-sweatshirt-171612p",
+      "productId": "vam-eduardo-paolozzi-sweatshirt-171612p",
+      "title": "V&A · Eduardo Paolozzi sweatshirt",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/east/east-fashion/eduardo-paolozzi-sweatshirt-171612p.html",
+      "observedAt": "2026-12-02",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
       "id": "curated-vam-three-graces-enamel-pin-badge-167530",
       "productId": "vam-three-graces-enamel-pin-badge-167530",
       "title": "V&A · Three Graces enamel pin badge",
