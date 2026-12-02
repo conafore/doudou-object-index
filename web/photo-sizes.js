@@ -73,8 +73,8 @@ const photoSizes = {
     1200
   ],
   "ink-orchid-magnet": [
-    1200,
-    1200
+    862,
+    646
   ],
   "pine-mini-puzzle": [
     1200,
@@ -101,8 +101,8 @@ const photoSizes = {
     1200
   ],
   "ink-orchid-embroidery": [
-    1200,
-    1200
+    862,
+    646
   ],
   "apec-brocade-scarf": [
     1200,
@@ -237,8 +237,8 @@ const photoSizes = {
     1200
   ],
   "london-16176404627834": [
-    1200,
-    1200
+    2000,
+    2000
   ],
   "london-16133771690362": [
     1200,

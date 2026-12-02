@@ -871,8 +871,8 @@ const products = [
     "kind": "笔记互动",
     "metric": "原帖获赞",
     "value": "72 次",
-    "image": "assets/catalogue/ink-orchid-magnet.webp",
-    "caption": "标准白底商品图",
+    "image": "assets/catalogue/ink-orchid-magnet.webp?v=20261202-photo",
+    "caption": "柒宝造原帖 · 场景图",
     "evidence": "项目发布方介绍，馆藏祥云的卷曲线条被用于《人生何处不相逢》冰箱贴的造型。页面标注日期 2026-11-18。截至 11 月 25 日，该篇笔记共获赞 72 次，互动数按整篇计算。",
     "idea": "以纹样本身决定外形，轮廓就能讲清主题，适合做小尺寸收藏件。",
     "sample": "试两档线条宽度，检查最细处强度；再实际测试磁吸后的倾斜和下滑。",
@@ -884,7 +884,8 @@ const products = [
     "sourceLocator": "在小红书搜索「东方墨兰博物馆联名，把文化做成可触摸之物」，核对发布者「柒宝造」。",
     "observedAt": "2026-11-25",
     "publishedAt": "2026-11-18",
-    "family": "冰箱贴"
+    "family": "冰箱贴",
+    "photoLabel": "柒宝造原帖 · 场景图"
   },
   {
     "id": "pine-mini-puzzle",
@@ -1068,10 +1069,10 @@ const products = [
     "kind": "笔记互动",
     "metric": "原帖获赞",
     "value": "72 次",
-    "image": "assets/catalogue/ink-orchid-embroidery.webp",
-    "caption": "标准白底商品图",
-    "evidence": "同一联名笔记介绍绶带鸟和缠枝花的刺绣书签，配图可见长条主体与流苏。页面标注日期 2026-11-18。截至 11 月 25 日，该篇笔记共获赞 72 次，互动数按整篇计算。",
-    "idea": "细线与流苏把传统鸟花纹样转成可触的书页标记。",
+    "image": "assets/catalogue/ink-orchid-embroidery.webp?v=20261202-photo",
+    "caption": "柒宝造原帖 · 场景图",
+    "evidence": "同一联名笔记介绍绶带鸟和缠枝花的刺绣书签，原帖场景图展示三种不同轮廓的刺绣书签。页面标注日期 2026-11-18。截至 11 月 25 日，该篇笔记共获赞 72 次，互动数按整篇计算。",
+    "idea": "用不同轮廓和细密针脚，把传统鸟花纹样用到书页标记上。",
     "sample": "对比针距与底布的硬挺程度，连续夹入和抽出后查看边缘是否勾丝。",
     "url": "https://www.xiaohongshu.com/explore/6afd07fa000000002203a459",
     "source": "小红书 · 柒宝造",
@@ -1081,7 +1082,8 @@ const products = [
     "sourceLocator": "在小红书搜索「东方墨兰博物馆联名，把文化做成可触摸之物」，核对发布者「柒宝造」。",
     "observedAt": "2026-11-25",
     "publishedAt": "2026-11-18",
-    "family": "书签"
+    "family": "书签",
+    "photoLabel": "柒宝造原帖 · 场景图"
   },
   {
     "id": "apec-brocade-scarf",
@@ -2034,14 +2036,15 @@ const products = [
       "布艺袋包",
       "博物馆与设计机构"
     ],
-    "image": "assets/catalogue/london-16176404627834.webp",
-    "caption": "标准白底商品图",
+    "image": "assets/catalogue/london-16176404627834.webp?v=20261202-photo",
+    "caption": "Design Museum 官方白底图",
     "cataloguedAt": "2026-12-01",
     "newThisWeek": true,
     "observedAt": "2026-12-01",
     "idea": "可参考图案在布面的比例和提手、袋口的衔接。",
     "sample": "先试布料挺度、背带位置和包身印花比例。",
-    "family": "托特包"
+    "family": "托特包",
+    "photoLabel": "Design Museum 官方白底图"
   },
   {
     "id": "london-16133771690362",

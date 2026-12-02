@@ -69,7 +69,7 @@ async function silhouette(image) {
     secondary: (other?.area || 0) / largest, borderWhite: 1 - stainedBorder / border};
 }
 
-export async function preparePackshot(input, standard, {allowMatting = false} = {}) {
+async function readSourcePhoto(input, standard) {
   const source = sharp(input, inputOptions);
   const meta = await source.metadata();
   if (!['jpeg', 'png', 'webp', 'avif', 'heif'].includes(meta.format) || (meta.pages ?? 1) !== 1) {
@@ -79,7 +79,23 @@ export async function preparePackshot(input, standard, {allowMatting = false} = 
     throw new Error('source-too-small');
   }
 
-  const oriented = await source.rotate().toColourspace('srgb').png().toBuffer();
+  return source.rotate().toColourspace('srgb');
+}
+
+export async function prepareScenePhoto(input, standard) {
+  const source = await readSourcePhoto(input, standard);
+  const image = await source.flatten({background: white}).png().toBuffer();
+  const sample = await sharp(image).resize(480, 480, {fit: 'inside', withoutEnlargement: true})
+    .greyscale().png().toBuffer();
+  const {sharpness} = await sharp(sample).stats();
+  if (sharpness < standard.minSharpness) throw new Error('soft-focus');
+  return sharp(image).resize(1600, 1600, {fit: 'inside', withoutEnlargement: true})
+    .webp({quality: 91, effort: 4}).toBuffer({resolveWithObject: true});
+}
+
+export async function preparePackshot(input, standard, {allowMatting = false} = {}) {
+  const source = await readSourcePhoto(input, standard);
+  const oriented = await source.png().toBuffer();
   let flat = await sharp(oriented).flatten({background: white}).png().toBuffer();
   let subject = await silhouette(flat);
   if (subject.borderWhite < standard.minOuterWhiteRatio || subject.fill > 0.95) {

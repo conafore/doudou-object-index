@@ -1,7 +1,7 @@
 import {readFile, writeFile, rename, access} from 'node:fs/promises';
 import path from 'node:path';
 import vm from 'node:vm';
-import {imageSignature, preparePackshot, sameImage} from './image-admission.mjs';
+import {imageSignature, preparePackshot, prepareScenePhoto, sameImage} from './image-admission.mjs';
 
 const web = path.resolve(import.meta.dirname, '../web');
 const config = await readJson(path.join(import.meta.dirname, 'aihot-curation-config.json'));
@@ -136,7 +136,8 @@ function socialCandidate(record) {
       evidence: excerpt, idea: photo, url, source: record.channel + ' · 原始商品来源',
       sourceLocator: clean(record.author, 70) ? '在' + record.channel + '搜索「' + title + '」，作者「' + clean(record.author, 70) + '」。' : undefined
     },
-    imageUrl: record.imageUrl, imageHost: record.channel === '小红书' ? allowedXhsImage : allowedDouyinImage
+    imageUrl: record.imageUrl, imageHost: record.channel === '小红书' ? allowedXhsImage : allowedDouyinImage,
+    allowScene: evidence.cleanScene === true
   };
 }
 
@@ -215,7 +216,7 @@ async function stagedWrite(file, body) {
   await rename(staged, file);
 }
 
-async function admit({product, imageUrl, imageHost, allowMatting}) {
+async function admit({product, imageUrl, imageHost, allowMatting, allowScene}) {
   const key = urlKey(product.url);
   const nameKey = titleKey(product.name);
   if (byId.has(product.id) || existingUrls.has(key) || existingTitles.has(nameKey)) {
@@ -224,8 +225,19 @@ async function admit({product, imageUrl, imageHost, allowMatting}) {
   if (!imageUrl) return skip('source-photo-missing');
   let image;
   let signature;
+  let tone = 'packshot';
+  let size = config.imageStandard.canvasSize;
   try {
-    image = await preparePackshot(await download(imageUrl, imageHost, 12_000_000), config.imageStandard, {allowMatting});
+    const source = await download(imageUrl, imageHost, 12_000_000);
+    try {
+      image = await preparePackshot(source, config.imageStandard, {allowMatting});
+    } catch (error) {
+      if (!allowScene || !['unclean-background', 'unclear-subject-or-cutout', 'packshot-quality-check'].includes(error.message)) throw error;
+      const scene = await prepareScenePhoto(source, config.imageStandard);
+      image = scene.data;
+      size = [scene.info.width, scene.info.height];
+      tone = 'scene';
+    }
     signature = await imageSignature(image);
   } catch (error) {
     // Capture stable reasons without printing source/CDN URLs.
@@ -244,14 +256,15 @@ async function admit({product, imageUrl, imageHost, allowMatting}) {
   }
 
   Object.assign(product, {
-    image: 'assets/catalogue/' + product.id + '.webp', caption: '标准白底商品图',
+    image: 'assets/catalogue/' + product.id + '.webp', caption: tone === 'scene' ? '来源原图 · 场景展示' : '标准白底商品图',
     sample: '以原始商品页的尺寸、材质和结构为准。', observedAt: today, cataloguedAt: today
   });
+  if (tone === 'scene') product.photoLabel = product.caption;
   existingUrls.add(key);
   existingTitles.add(nameKey);
   byId.set(product.id, product);
   signatures.get(category).push(signature);
-  additions.push({product, image});
+  additions.push({product, image, size, tone});
 }
 
 if (batchPath) {
@@ -280,10 +293,10 @@ console.log(JSON.stringify({date: today, preview: dryRun, accepted: additions.ma
   ({id: product.id, name: product.name, channel: product.channel, url: product.url})), skipped: counts}));
 
 if (additions.length && !dryRun) {
-  for (const {product, image} of additions) {
+  for (const {product, image, size, tone} of additions) {
     await stagedWrite(path.join(web, product.image), image);
-    sizes[product.id] = config.imageStandard.canvasSize;
-    tones[product.id] = 'packshot';
+    sizes[product.id] = size;
+    tones[product.id] = tone;
   }
 
   const nextProducts = [...additions.map(({product}) => product), ...products];
