@@ -1,4 +1,4 @@
-'use strict';
+"use strict";
 const photoSizes = {
   "heytea-kusama-bobo-cup": [
     1200,
@@ -73,8 +73,8 @@ const photoSizes = {
     1200
   ],
   "ink-orchid-magnet": [
-    862,
-    646
+    1200,
+    1200
   ],
   "pine-mini-puzzle": [
     1200,
@@ -101,8 +101,8 @@ const photoSizes = {
     1200
   ],
   "ink-orchid-embroidery": [
-    862,
-    646
+    1200,
+    1200
   ],
   "apec-brocade-scarf": [
     1200,
@@ -237,8 +237,8 @@ const photoSizes = {
     1200
   ],
   "london-16176404627834": [
-    2000,
-    2000
+    1200,
+    1200
   ],
   "london-16133771690362": [
     1200,
@@ -481,6 +481,146 @@ const photoSizes = {
     1200
   ],
   "popmart-twinkle-wishes-wrapping-paper": [
+    1200,
+    1200
+  ],
+  "vam-gromit-pin": [
+    1200,
+    1200
+  ],
+  "vam-morph-pin": [
+    1200,
+    1200
+  ],
+  "vam-eduardo-paolozzi-sweatshirt-171612p": [
+    1200,
+    1200
+  ],
+  "vam-moonstrips-empire-news-by-eduardo-pa": [
+    1200,
+    1200
+  ],
+  "vam-claude-cahun-aveux-non-avenus-no--3-": [
+    1200,
+    1200
+  ],
+  "vam-garthwaite-one-of-a-kind-t-shirt-by-": [
+    1200,
+    1200
+  ],
+  "vam-the-music-is-black-a-british-story-e": [
+    1200,
+    1200
+  ],
+  "vam-david-bowie-is-extended-paperback-ed": [
+    1200,
+    1200
+  ],
+  "vam-triple-o-pink-candleholder-172031": [
+    1200,
+    1200
+  ],
+  "vam-living-objects-green-mug-by-gavin-co": [
+    1200,
+    1200
+  ],
+  "vam-comedy-history-and-tragedy-charm-bra": [
+    1200,
+    1200
+  ],
+  "vam-ayo-wax-print-cotton-mini-pouch-1718": [
+    1200,
+    1200
+  ],
+  "vam-red-leaves-serving-tray-172026": [
+    1200,
+    1200
+  ],
+  "vam-flowers-coffee-mug-172207": [
+    1200,
+    1200
+  ],
+  "vam-blue-check-coffee-mug-172208": [
+    1200,
+    1200
+  ],
+  "vam-ayo-wax-print-cotton-scrunchie-17186": [
+    1200,
+    1200
+  ],
+  "vam-living-objects-jar-pin-badge-by-gavi": [
+    1200,
+    1200
+  ],
+  "vam-living-objects-cotton-cap-by-gavin-c": [
+    1200,
+    1200
+  ],
+  "vam-a-place-beyond-by-thomas-j-price-lim": [
+    1200,
+    1200
+  ],
+  "vam-save-our-planet-save-our-cities-tote": [
+    1200,
+    1200
+  ],
+  "vam-ankara-wax-print-crossbody-bag-17184": [
+    1200,
+    1200
+  ],
+  "vam-ewa-wax-print-cotton-pouch-171852": [
+    1200,
+    1200
+  ],
+  "vam-ewa-wax-print-cotton-scrunchie-17186": [
+    1200,
+    1200
+  ],
+  "vam-lilac-candleholder-172029": [
+    1200,
+    1200
+  ],
+  "vam-blue-crochet-crossbody-bag-by-loopd-": [
+    1200,
+    1200
+  ],
+  "vam-nasooka-rave-culture-theory-vase-by-": [
+    1200,
+    1200
+  ],
+  "vam-lilac-moss-beaded-bracelet-by-hattie": [
+    1200,
+    1200
+  ],
+  "vam-candy-beaded-drop-earrings-by-hattie": [
+    1200,
+    1200
+  ],
+  "vam-sundae-beaded-necklace-by-hattie-buz": [
+    1200,
+    1200
+  ],
+  "vam-neon-peonies-risograph---10-x-12-pri": [
+    1200,
+    1200
+  ],
+  "vam-blush-charcoal-concrete-plant-pot-17": [
+    1200,
+    1200
+  ],
+  "vam-living-objects-mugs-set-set0111": [
+    1200,
+    1200
+  ],
+  "vam-edmund-de-waal-mug-for-maggies-17376": [
+    1200,
+    1200
+  ],
+  "vam-john-henry-dearle-oak-tree-mug-16934": [
+    1200,
+    1200
+  ],
+  "vam-william-morris-larkspur-mug-169340": [
     1200,
     1200
   ]
