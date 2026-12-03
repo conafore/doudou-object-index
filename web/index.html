@@ -69,7 +69,7 @@
           <h1 id="catalog-title" tabindex="-1">文创选品<br>研究室</h1>
         </div>
         <div class="poster-meta">
-          <p class="poster-total"><strong id="catalog-total"></strong> 款严选白底单品</p>
+          <p class="poster-total"><strong id="catalog-total"></strong> 款严选单品</p>
           <div class="poster-badges">
             <button type="button" class="standard-open">准入标准</button>
             <button type="button" id="aihot-refresh" class="aihot-pill">AIHOT 每日同步</button>
@@ -77,8 +77,6 @@
         </div>
       </div>
       <section class="poster-stage" aria-label="选品轮播" aria-roledescription="轮播">
-        <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
-        <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
         <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
@@ -98,7 +96,12 @@
           <span id="edition-label" class="edition-date"></span>
         </div>
       </div>
-      <nav id="topic-links" class="topic-links" aria-label="选品专题"></nav>
+      <div class="edition-controls" aria-label="专题轮播控制">
+        <button type="button" data-step="-1" aria-label="上一个专题">‹</button>
+        <button type="button" class="edition-play" aria-label="暂停专题轮播">Ⅱ</button>
+        <button type="button" data-step="1" aria-label="下一个专题">›</button>
+      </div>
+      <nav class="edition-window" aria-label="选品专题"><div id="topic-links" class="topic-links"></div></nav>
     </section>
     <div id="collection-context" class="collection-context" hidden>
       <div><h2 id="collection-title"></h2><p id="collection-description"></p>
@@ -219,5 +222,5 @@
 <footer class="shell"><span>本期选编 <time id="edition-updated"></time> · AIHOT 每日自动采集与白底准入</span><div><button class="standard-open" type="button">选品准入标准</button> · <button class="source-open" type="button">采集说明</button></div></footer>
 <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
 <div id="toast" role="status"></div>
-<script src="products.js"></script><script src="award-works.js"></script><script src="photo-sizes.js"></script><script src="photo-tones.js"></script><script src="editions.js"></script><script src="masonry.js"></script><script src="cover.js"></script><script src="gallery.js"></script><script src="poster.js"></script><script src="app.js"></script><script src="studio-data.js"></script><script src="awards.js"></script><script src="studio.js"></script>
+<script src="products.js"></script><script src="award-works.js"></script><script src="photo-sizes.js"></script><script src="photo-tones.js"></script><script src="editions.js"></script><script src="masonry.js"></script><script src="cover.js"></script><script src="gallery.js"></script><script src="vendor/embla/embla-carousel.umd.js"></script><script src="edition-carousel.js"></script><script src="poster.js"></script><script src="app.js"></script><script src="studio-data.js"></script><script src="awards.js"></script><script src="studio.js"></script>
 </body></html>

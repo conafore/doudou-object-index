@@ -65,7 +65,6 @@ const shortDate = date => date.slice(5).replace('-', '.');
 const weekRange = week => shortDate(week.start)+' – '+shortDate(week.end);
 function editionIndex() {
  $('#all-link').innerHTML='全库<small>'+products.length+' 款</small>';
- $('#topic-links').style.setProperty('--topics', topicMap.size + 1);
  $('#topic-links').innerHTML = [...topicMap.values()].map(topic => {
  const cover = byId.get(topic.cover) || byId.get(topic.picks.keys().next().value);
   return '<a class="topic-link" href="#topic/'+topic.id+'">'+(cover?'<img src="'+cover.image+'" width="56" height="56" alt="">':'')+
@@ -411,6 +410,7 @@ $('#catalog-total').textContent = products.length;
 mountCover(products);
 setPosterItems(posterPicks);
 editionIndex();
+mountEditionCarousel();
 syncEditionIndex();
 if (/^#(?:topic|week)\//.test(location.hash)) applyCollectionRoute();
 if (!$('#cards').children.length) render();
