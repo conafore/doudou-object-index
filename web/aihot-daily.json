@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T22:26:01.146Z",
+  "updatedAt": "2026-12-03T02:37:10.437Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,8 +16,9 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 158,
+  "totalCuratedPool": 159,
   "newlyAddedToday": [
+    "xhs-auto-6b0584560000000026013001",
     "vam-auto-164098",
     "vam-auto-98926"
   ],
@@ -1847,6 +1848,21 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b0584560000000026013001",
+      "productId": "xhs-auto-6b0584560000000026013001",
+      "title": "East Rain · 苹果里的圣诞树银饰吊坠",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b0584560000000026013001",
+      "observedAt": "2026-12-03",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "原帖获赞",
+        "value": "45 次"
       }
     }
   ]

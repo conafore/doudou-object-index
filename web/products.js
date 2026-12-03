@@ -3,6 +3,31 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b0584560000000026013001",
+    "name": "East Rain · 苹果里的圣诞树银饰吊坠",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖获赞",
+    "value": "45 次",
+    "publishedAt": "2026-11-24",
+    "evidence": "作者原帖把作品标为原创银饰吊坠，介绍它作为去年的圣诞限定再度回归。图中苹果形吊坠开口内有一棵小圣诞树，可看到上方吊环与果形边框。",
+    "idea": "米白织物上展示苹果形银色吊坠，完整可见黑色凹腔里的小圣诞树、果形边框和吊环，周围点缀少量星形纽扣。",
+    "url": "https://www.xiaohongshu.com/explore/6b0584560000000026013001",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「East Rain · 苹果里的圣诞树银饰吊坠」，作者「East Rain」。",
+    "image": "assets/catalogue/xhs-auto-6b0584560000000026013001.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-03",
+    "cataloguedAt": "2026-12-03",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-164098",
     "name": "V&A · V&A Seaweed tote bag",
     "category": "随身配件",
