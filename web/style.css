@@ -2090,3 +2090,93 @@ footer.shell button {
 }
 
 
+/* A single exhibition wall: title panel, hero photograph and two smaller studies. */
+.catalog-head {
+  display:grid; grid-template: auto / minmax(220px, .78fr) minmax(0, 2fr);
+  min-height:0; height:auto; border-radius:4px; border:1px solid #d7d6d0; box-shadow:none;
+}
+.catalog-head .poster-heading {
+  grid-area:1/1; display:flex; flex-flow:column nowrap; align-items:flex-start; justify-content:space-between;
+  gap:18px; padding:clamp(20px,2.65vw,44px); background:#292a27; color:#fff;
+}
+.catalog-head .hero-eyebrow { color:#d3d1c7; font-size:10px; letter-spacing:.17em; margin-bottom:18px }
+.catalog-head h1 { font-size:clamp(40px,4.85vw,78px); line-height:1.05; letter-spacing:-.045em; color:#faf9f4 }
+.catalog-head .poster-meta { margin:0; gap:12px }
+.catalog-head .poster-total,.catalog-head #catalog-total { color:#faf9f4 }
+.catalog-head .poster-badges { gap:6px }
+.catalog-head .poster-badges button { color:#f5f3e9; border-color:#65655f; background:transparent }
+.catalog-head .poster-badges button:hover { background:#454641 }
+.catalog-head .poster-stage {
+  grid-area:1/2; width:100%; height:clamp(300px,28vw,446px); min-height:0; padding:0;
+  grid-template-columns:minmax(0,1.62fr) minmax(0,1fr); grid-template-rows:repeat(2,minmax(0,1fr)) 38px;
+  grid-template-areas:"main second" "main third" "controls controls"; gap:1px; background:#cfcec6;
+}
+.catalog-head .poster-stage[data-visible-products="1"] { grid-template-areas:"main main" "main main" "controls controls" }
+.catalog-head .poster-stage[data-visible-products="2"] { grid-template-areas:"main second" "main second" "controls controls" }
+.catalog-head .poster-stage .poster-object { margin:0; border:0; border-radius:0; box-shadow:none }
+.catalog-head .poster-face { background:#f5f3ed }
+.catalog-head .poster-object:nth-child(2) .poster-face { background:#eef0eb }
+.catalog-head .poster-object:nth-child(3) .poster-face { background:#f3eeea }
+.catalog-head .poster-face img { padding:clamp(6px,1vw,16px); object-fit:contain }
+.catalog-head .poster-caption { color:#353530; text-align:left; padding:2px 13px 8px; font-size:12px }
+.catalog-head .poster-object:first-child .poster-caption { font-size:clamp(13px,1.2vw,19px); font-weight:600; padding:3px clamp(12px,1.5vw,24px) 12px }
+.catalog-head .poster-controls {
+  justify-self:stretch; align-self:stretch; align-items:center; height:auto; flex-wrap:nowrap; padding:0 8px 0 14px;
+  gap:4px; background:#fff; justify-content:flex-end;
+}
+.poster-controls .poster-position { margin-right:auto; letter-spacing:.12em; color:#393932; opacity:1 }
+.catalog-head .poster-controls button,.edition-controls button {
+  display:grid; place-items:center; width:34px; height:32px; color:#363630; border:0; background:transparent;
+  border-radius:3px; cursor:pointer; transition:background .2s,scale .18s;
+}
+.catalog-head .poster-controls button:hover,.edition-controls button:hover { background:#eeede8 }
+.edition-controls button:active,.catalog-head .poster-controls button:active { scale:.94 }
+.edition-strip {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:8px 6px;
+  margin:clamp(16px,1.9vw,28px) 0 18px; padding:0; border:0;
+}
+.edition-strip .edition-week { display:flex; align-items:baseline; justify-content:flex-start; gap:clamp(10px,2vw,28px); padding:0; min-width:0 }
+.edition-week .edition-archive { margin:0; justify-content:flex-start }
+.edition-controls { display:flex; align-items:center }
+.edition-controls button { font:400 25px/1 Arial,sans-serif }
+.edition-controls .edition-play { font-size:14px }
+.edition-window { grid-column:1/-1; overflow:hidden; min-width:0; border-block:1px solid #d8d7d0 }
+.edition-window .topic-links { display:flex; gap:0; touch-action:pan-y pinch-zoom; align-items:stretch }
+.edition-window .topic-link {
+  --paper:#f1eceb; flex:0 0 30%; min-width:0; height:clamp(94px,8.25vw,134px);
+  display:flex; flex-flow:row-reverse nowrap; justify-content:space-between; align-items:center;
+  gap:10px; padding:10px clamp(14px,1.6vw,26px); border:0; border-right:1px solid #fff;
+  border-radius:0; box-shadow:none; color:#292a26; background:var(--paper);
+}
+.edition-window .topic-link:nth-child(2) { --paper:#eaf0e7 }
+.edition-window .topic-link:nth-child(3) { --paper:#f3eddf }
+.edition-window .topic-link:nth-child(4) { --paper:#e8eef1 }
+.edition-window .topic-link:nth-child(5) { --paper:#efebf2 }
+.edition-window .topic-link img { width:37%; height:100%; object-fit:contain; border-radius:0; mix-blend-mode:multiply; transition:scale .32s }
+.edition-window .topic-link span { text-align:left; font-size:clamp(15px,1.3vw,21px); line-height:1.32; white-space:normal }
+.edition-window .topic-link small { margin-top:5px; font-size:12px; color:#585953 }
+.edition-window .topic-link:hover img { scale:1.045 }
+.edition-window .topic-link:focus-visible,.edition-window .topic-link[aria-current] { outline:2px solid #41433c; outline-offset:-3px }
+@media(max-width:760px) {
+  .catalog-head { grid-template:auto auto / minmax(0,1fr) }
+  .catalog-head .poster-heading {
+    grid-area:1/1; flex-direction:row; align-items:flex-end; justify-content:space-between;
+    padding:clamp(15px,3vw,24px); gap:12px;
+  }
+  .catalog-head .hero-eyebrow { margin-bottom:8px; font-size:9px }
+  .catalog-head h1 { font-size:clamp(32px,7vw,46px) }
+  .catalog-head .poster-meta { max-width:47%; align-items:flex-end; gap:6px }
+  .catalog-head .poster-badges { justify-content:flex-end }
+  .catalog-head .poster-badges button { min-height:24px; padding-inline:7px; font-size:10px }
+  .catalog-head .poster-stage { grid-area:2/1; height:clamp(238px,50vw,318px); grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) }
+  .catalog-head .poster-caption { padding-inline:8px; font-size:10px }
+  .edition-window .topic-link { flex-basis:53%; height:90px; padding:10px 12px }
+}
+@media(max-width:460px) {
+  .edition-window .topic-link { flex-basis:73% }
+  .edition-controls button { width:27px }
+  .edition-week .edition-archive { flex-direction:column; align-items:flex-start; gap:0 }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .edition-window,.catalog-head .poster-heading,.catalog-head .poster-stage { animation:cover-in .45s ease-out backwards }
+}

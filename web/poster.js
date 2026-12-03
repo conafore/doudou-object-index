@@ -8,23 +8,22 @@ function createCataloguePoster() {
   const play = stage.querySelector('.poster-play');
   const next = stage.querySelector('.poster-next');
   const dialog = document.querySelector('#dialog');
-  const narrow = matchMedia('(max-width: 650px)');
-  const tablet = matchMedia('(max-width: 1000px)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let items = [];
   let page = 0;
-  let firstVisible = 0;
   let paused = false;
   let inView = false;
   let hovering = false;
   let timer;
-  const pageSize = () => narrow.matches ? 3 : tablet.matches ? 4 : slots.length;
-  const pageCount = () => Math.ceil(items.length / pageSize());
+  const pageSize = slots.length;
+  const pageCount = () => Math.ceil(items.length / pageSize);
 
   function schedule() {
     clearTimeout(timer);
-    if (pageCount() < 2 || paused || reduced.matches || !inView || hovering ||
-        document.hidden || dialog.open || stage.contains(document.activeElement)) return;
+    const focus = document.activeElement;
+    const usingPoster = focus !== play && (hovering || stage.contains(focus));
+    if (pageCount() < 2 || paused || reduced.matches || !inView || usingPoster ||
+        document.hidden || dialog.open) return;
     timer = setTimeout(() => advance(false), 5700);
   }
 
@@ -65,9 +64,8 @@ function createCataloguePoster() {
   }
 
   function paint(animate) {
-    const size = pageSize();
-    firstVisible = page*size;
-    const group = items.slice(firstVisible,firstVisible+size);
+    const firstVisible = page*pageSize;
+    const group = items.slice(firstVisible,firstVisible+pageSize);
     stage.dataset.visibleProducts = String(group.length);
     slots.forEach((slot,i) => setPhoto(slot,group[i],i,animate));
     position.textContent = String(page+1).padStart(2,'0')+' / '+String(pageCount()).padStart(2,'0');
@@ -83,7 +81,7 @@ function createCataloguePoster() {
     if (pageCount() < 2) return;
     page = (page+1) % pageCount();
     paint(true);
-    if (manual) announcement.textContent = items.slice(page*pageSize(),(page+1)*pageSize()).map(p=>p.name).join('、');
+    if (manual) announcement.textContent = items.slice(page*pageSize,(page+1)*pageSize).map(p=>p.name).join('、');
   }
   next.addEventListener('click', () => advance(true));
   play.addEventListener('click', () => { paused = !paused; paint(false); });
@@ -94,9 +92,6 @@ function createCataloguePoster() {
   document.addEventListener('visibilitychange',schedule);
   new MutationObserver(schedule).observe(dialog,{attributes:true,attributeFilter:['open']});
   new IntersectionObserver(([entry]) => { inView=entry.isIntersecting; schedule(); }).observe(stage);
-  const resize = () => { page = Math.floor(firstVisible/pageSize()); paint(false); };
-  narrow.addEventListener('change',resize);
-  tablet.addEventListener('change',resize);
   reduced.addEventListener('change', () => paint(false));
 
   return function setItems(list) {
