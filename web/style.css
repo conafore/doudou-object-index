@@ -2090,6 +2090,20 @@ footer.shell button {
 }
 
 
+/* Title glyphs from the original DouYinFaXianSans Bold face. */
+@font-face {
+  font-family: "Catalogue Faxian";
+  src: url("assets/catalog-title-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+#catalog-title {
+  font-family: "Catalogue Faxian", "DouYinFaXianSans Bold", "PingFang SC", sans-serif;
+  font-weight: 700;
+  font-synthesis: none;
+}
+
 /* A single exhibition wall: title panel, hero photograph and two smaller studies. */
 .catalog-head,.edition-strip {
   --ink:#111; --secondary:#555; --red:#111; --red-text:#111; --line:#ddd; --hover-fill:#eee;
