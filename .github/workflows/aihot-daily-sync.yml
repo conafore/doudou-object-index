@@ -47,7 +47,7 @@ jobs:
             node tools/aihot-daily-sync.mjs
           fi
 
-      - name: Publish accepted products to the existing Netlify site
+      - name: Save accepted products for the weekly release
         if: inputs.preview != true
         run: |
           if [ -z "$(git status --porcelain web/)" ]; then
@@ -56,5 +56,5 @@ jobs:
           git config user.name "aihot-curator[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add web/
-          git commit -m "Publish automatically reviewed products"
+          git commit -m "Collect automatically reviewed products"
           git push origin HEAD:main
