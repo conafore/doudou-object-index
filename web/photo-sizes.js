@@ -643,5 +643,37 @@ const photoSizes = {
   "vam-auto-171683": [
     1200,
     1200
+  ],
+  "xhs-auto-6ad1e343000000000a020290": [
+    1080,
+    1440
+  ],
+  "popmart-dimoo-flying-fantasia-earphone-case": [
+    1200,
+    1200
+  ],
+  "xhs-auto-6af07492000000001402ae22": [
+    1080,
+    1440
+  ],
+  "popmart-peach-riot-sugar-mode-modular-bracelet": [
+    1200,
+    1200
+  ],
+  "xhs-auto-697735780000000028023b82": [
+    1080,
+    1440
+  ],
+  "popmart-dear-birds-egg-plush-display-case": [
+    1200,
+    1200
+  ],
+  "popmart-meowgical-charge-plush-display-bag": [
+    1200,
+    1200
+  ],
+  "popmart-hirono-after-dark-reed-diffuser": [
+    1200,
+    1200
   ]
 };

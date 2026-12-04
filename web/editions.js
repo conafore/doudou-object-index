@@ -95,7 +95,7 @@ const catalogueWeeks = [
   {
     start: '2026-11-30',
     end: '2026-12-06',
-    edited: '2026-12-02',
+    edited: '2026-12-04',
     coverPicks: keepExisting([
       'popmart-hirono-between-places-cup',
       'popmart-nyota-shake-shack-weekly-charms',

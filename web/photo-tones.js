@@ -160,5 +160,13 @@ const photoTones = {
  "vam-auto-98926": "packshot",
  "xhs-auto-6b0584560000000026013001": "scene",
  "vam-auto-171815": "packshot",
- "vam-auto-171683": "packshot"
+ "vam-auto-171683": "packshot",
+ "xhs-auto-6ad1e343000000000a020290": "scene",
+ "popmart-dimoo-flying-fantasia-earphone-case": "scene",
+ "xhs-auto-6af07492000000001402ae22": "scene",
+ "popmart-peach-riot-sugar-mode-modular-bracelet": "scene",
+ "xhs-auto-697735780000000028023b82": "scene",
+ "popmart-dear-birds-egg-plush-display-case": "scene",
+ "popmart-meowgical-charge-plush-display-bag": "scene",
+ "popmart-hirono-after-dark-reed-diffuser": "scene"
 };
