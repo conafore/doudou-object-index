@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="抖音商城文创选品研究室，查看平台信号、记录打样方向，收藏候选单品。">
+<title>文创选品研究室 · 抖音商城文创</title>
+<link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-bookmark" viewBox="0 0 24 24">
+  <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+</symbol><symbol id="i-search" viewBox="0 0 24 24">
+  <circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" />
+</symbol><symbol id="i-sliders-horizontal" viewBox="0 0 24 24">
+  <line x1="21" x2="14" y1="4" y2="4" />
+  <line x1="10" x2="3" y1="4" y2="4" />
+  <line x1="21" x2="12" y1="12" y2="12" />
+  <line x1="8" x2="3" y1="12" y2="12" />
+  <line x1="21" x2="16" y1="20" y2="20" />
+  <line x1="12" x2="3" y1="20" y2="20" />
+  <line x1="14" x2="14" y1="2" y2="6" />
+  <line x1="8" x2="8" y1="10" y2="14" />
+  <line x1="16" x2="16" y1="18" y2="22" />
+</symbol><symbol id="i-x" viewBox="0 0 24 24">
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</symbol><symbol id="i-check" viewBox="0 0 24 24">
+  <path d="M20 6 9 17l-5-5" />
+</symbol><symbol id="i-download" viewBox="0 0 24 24">
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <polyline points="7 10 12 15 17 10" />
+  <line x1="12" x2="12" y1="15" y2="3" />
+</symbol></svg>
+<a class="skip" href="#catalog">跳到选品列表</a>
+<header class="masthead">
+  <div class="head-inner">
+    <a class="identity" href="#top" aria-label="抖音商城文创 · 首页"><img src="assets/brand.png" width="144" height="31" alt="抖音商城文创"></a>
+    <nav aria-label="主导航">
+      <a href="#catalog" class="catalog-link" aria-current="page">选品池</a>
+      <a href="#gallery" class="gallery-link">动态画廊</a>
+      <a class="studio-link" href="#studio">AI 工坊</a>
+    </nav>
+    <button class="folder-button" type="button" id="folder-open"><svg class="ic" aria-hidden="true"><use href="#i-bookmark"></use></svg>选品夹 <span id="folder-count">0</span></button>
+  </div>
+</header>
+<main id="selection-view">
+  <div class="cover-scroll" id="gallery" hidden><section class="cover" aria-labelledby="cover-title">
+    <h1 id="cover-title" tabindex="-1">文创选品<br>研究室</h1>
+    <div class="cover-english" lang="en" aria-hidden="true"><span>Object</span><span>Index</span></div>
+    <div class="plates" role="group" aria-label="商品画廊，可左右拖动或用方向键切换"></div>
+    <div class="cover-foot">
+      <button type="button" class="cover-caption" aria-label="打开当前选品详情"><span class="cover-counter"></span><span class="cover-name"></span></button>
+      <div class="cover-transport" role="group" aria-label="首页轮播控制">
+        <button type="button" data-cover-step="-1" aria-label="上一款选品" title="上一款"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+        <button type="button" class="cover-play" aria-label="暂停首页轮播" title="暂停轮播"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="pause-mark" d="M9 6v12m6-12v12"/><path class="play-mark" d="m8 5 10 7-10 7z"/></svg></button>
+        <button type="button" data-cover-step="1" aria-label="下一款选品" title="下一款"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+      </div>
+      <span id="cover-status" class="sr-only" role="status"></span>
+      <a href="#catalog" class="browse-link"><span>浏览全部选品</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+    </div>
+  </section></div>
+  <div id="gallery-editions" class="shell" hidden></div>
+  <section id="catalog" class="shell" aria-labelledby="catalog-title">
+    <header class="catalog-head">
+      <div class="poster-heading">
+        <div>
+          <span class="hero-eyebrow">CURATED OBJECT INDEX</span>
+          <h1 id="catalog-title" tabindex="-1">文创选品<br>研究室</h1>
+        </div>
+        <div class="poster-meta">
+          <p class="poster-total"><strong id="catalog-total"></strong> 款严选单品</p>
+          <div class="poster-badges">
+            <button type="button" class="standard-open">准入标准</button>
+            <button type="button" id="aihot-refresh" class="aihot-pill">AIHOT 每日同步</button>
+          </div>
+        </div>
+      </div>
+      <section class="poster-stage" aria-label="选品轮播" aria-roledescription="轮播">
+        <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
+        <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
+        <button type="button" class="poster-object" aria-label="查看选品详情" hidden></button>
+        <div class="poster-controls">
+          <span class="poster-position" aria-hidden="true"></span>
+          <button type="button" class="poster-play" aria-label="暂停选品轮播" title="暂停轮播"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path class="pause-line" d="M6 4v10m6-10v10"/><path class="play-line" d="m5 3 9 6-9 6z"/></svg></button>
+          <button type="button" class="poster-next" aria-label="浏览下一组商品" title="下一组"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="m6 3 6 6-6 6"/></svg></button>
+        </div>
+        <span class="sr-only poster-announcement" aria-live="polite"></span>
+      </section>
+    </header>
+    <section class="edition-strip" aria-label="全库与专题">
+      <div class="edition-week">
+        <a id="all-link" class="edition-link" href="#catalog">全库</a>
+        <div class="edition-archive">
+          <a id="week-link" href="#week/2026-11-30"></a>
+          <span id="edition-label" class="edition-date"></span>
+        </div>
+      </div>
+      <div class="edition-controls" aria-label="专题轮播控制">
+        <button type="button" data-step="-1" aria-label="上一个专题">‹</button>
+        <button type="button" class="edition-play" aria-label="暂停专题轮播">Ⅱ</button>
+        <button type="button" data-step="1" aria-label="下一个专题">›</button>
+      </div>
+      <nav class="edition-window" aria-label="选品专题"><div id="topic-links" class="topic-links"></div></nav>
+    </section>
+    <div id="collection-context" class="collection-context" hidden>
+      <div><h2 id="collection-title"></h2><p id="collection-description"></p>
+        <nav id="holiday-links" class="holiday-links" aria-label="节日筛选" hidden></nav>
+      </div>
+      <a class="collection-back" href="#catalog">查看全库</a>
+    </div>
+        <div class="toolbar" id="catalog-tools">
+          <div class="catalog-context">
+            <button type="button" id="category-toggle" aria-controls="category-sidebar" aria-expanded="false">
+              <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="1.5"/><path d="M8 4v12"/></svg>类别
+            </button>
+            <div id="result-count" aria-live="polite"></div>
+          </div>
+          <div class="catalog-tools">
+        <div class="view-switch" role="group" aria-label="选品浏览方式">
+      <button type="button" data-view="grid" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="9" rx="1"/><rect x="4" y="16" width="6" height="4" rx="1"/><rect x="14" y="4" width="6" height="5" rx="1"/><rect x="14" y="12" width="6" height="8" rx="1"/></svg>瀑布流</button>
+      <button type="button" data-view="ring" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="5.4" transform="rotate(-22 12 12)"/><path d="m9 16 2 3 4-2-1.5-3z" fill="currentColor" stroke="none"/></svg>环览</button>
+      <button type="button" data-view="stack" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="5" width="10" height="14" rx="1.4" transform="rotate(8 13 12)"/><path d="M6 7H4.5L5 19l6 1"/></svg>叠放</button>
+
+    </div>
+        <label class="search-box"><svg class="ic" aria-hidden="true"><use href="#i-search"></use></svg><input id="search" type="search" placeholder="搜索品名、材质或工艺" aria-label="搜索品名、材质或工艺"></label>
+        <div class="filter-wrap">
+          <button id="filter-button" class="filter-button" aria-controls="filter-panel" aria-haspopup="dialog" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-sliders-horizontal"></use></svg>筛选<span class="filter-on" hidden></span></button>
+          <div id="filter-panel" class="filter-panel" role="dialog" aria-label="筛选选品" hidden></div>
+        </div>
+      </div>
+    </div>
+    <div class="catalog-layout" id="catalog-layout">
+      <aside id="category-sidebar" class="catalog-sidebar" aria-labelledby="category-title" hidden>
+        <div class="sidebar-heading"><h2 id="category-title">产品类别</h2><button type="button" id="category-hide" aria-label="收起产品类别" title="收起产品类别"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="m12 5-5 5 5 5"/></svg></button></div>
+        <div class="categories" id="categories" role="group" aria-label="按品类筛选"></div>
+      </aside>
+      <div class="catalog-results" id="catalog-results">
+    <div id="showcase" class="showcase" hidden>
+      <div class="selection-info">
+        <p id="exhibit-type" class="exhibit-type"></p>
+        <h2 id="exhibit-name"></h2>
+        <div class="exhibit-metric"><span id="exhibit-metric"></span><strong id="exhibit-value"></strong></div>
+        <div class="exhibit-actions">
+          <button type="button" id="exhibit-details" class="dark-btn">选品详情</button>
+          <button type="button" id="exhibit-save" class="exhibit-save" aria-label="加入选品夹"><svg class="ic" aria-hidden="true"><use href="#i-bookmark"></use></svg></button>
+        </div>
+      </div>
+      <div id="gallery-stage" class="gallery-stage" tabindex="0" role="region" aria-roledescription="轮播" aria-label="商品卡片，使用左右方向键切换，回车查看详情"></div>
+      <div class="gallery-controls">
+        <button type="button" data-step="-1" aria-label="上一款"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+        <span id="gallery-count" aria-live="polite"></span>
+        <button type="button" id="gallery-play" class="ring-play" data-paused="false" aria-label="暂停环览" hidden><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path class="pause-line" d="M6 4v10m6-10v10"/><path class="play-line" d="m6 4 8 5-8 5z"/></svg></button>
+        <button type="button" data-step="1" aria-label="下一款"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+      </div>
+      <span class="gallery-hint">左右拖动翻看</span>
+    </div>
+    <section id="sample-index" class="sample-index" aria-label="快速定位样品" hidden>
+      <div class="index-heading"><h2>样品索引</h2><span id="index-count"></span></div>
+      <div class="index-track" id="index-track"></div>
+    </section>
+    <div id="cards" class="grid"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<main id="design360" class="shell award-page" aria-labelledby="design360-title" hidden>
+  <header class="award-intro">
+    <div>
+      <h1 id="design360-title" tabindex="-1">Design 360°<br>文创设计特辑</h1>
+      <p>从历年 Award360° 文创设计获奖作品里，找包装、纸品与文化周边的灵感。</p>
+      <a href="https://www.award360.cn/index.php?m=content&amp;c=index&amp;a=lists&amp;catid=30" target="_blank" rel="noopener noreferrer">Award360° 官方作品档案</a>
+    </div>
+    <div id="award-hero-images" class="award-hero-images" aria-hidden="true"></div>
+  </header>
+  <section class="award-exhibit" aria-label="历年获奖作品">
+    <div class="award-toolbar"><div id="award-years" role="group" aria-label="按获奖年份筛选"></div><p id="award-count" aria-live="polite"></p></div>
+    <div id="award-grid" class="award-grid"></div>
+  </section>
+</main>
+<main id="studio" class="studio-shell" aria-labelledby="studio-title" hidden>
+  <header class="studio-header">
+    <div><h1 id="studio-title" tabindex="-1">AI 工坊</h1><p>预览 IP 与图案在选品上的打样效果</p></div>
+    <button class="dark-btn" id="studio-export" type="button" disabled><svg class="ic" aria-hidden="true"><use href="#i-download"></use></svg>导出 PNG</button>
+  </header>
+  <div class="studio-layout">
+    <section class="studio-preview" aria-label="产品打样预览">
+      <div class="studio-stage">
+        <canvas id="studio-canvas" width="1200" height="1200" aria-label="产品与图案合成预览，可拖动图案，或通过位置滑块调整">产品打样画布</canvas>
+        <p class="studio-message" id="studio-message" role="status" hidden></p>
+      </div>
+      <div class="studio-caption"><span id="studio-caption"></span><span>1200 × 1200</span></div>
+    </section>
+    <div class="studio-controls">
+      <div class="studio-group">
+        <label class="studio-label" for="studio-carrier">打样载体</label>
+        <select id="studio-carrier"></select>
+      </div>
+      <section class="studio-group" aria-labelledby="art-label">
+        <h2 id="art-label">图案</h2>
+        <div class="studio-art-source"><button type="button" class="studio-ip" data-stamp="doudou"><img src="assets/studio-doudou.webp" width="22" height="27" alt="">兜兜 IP</button><label class="studio-upload"><input id="studio-file" type="file" accept="image/png,image/jpeg,image/svg+xml,.svg"><span>上传图案</span></label></div>
+        <div id="studio-stamps" class="studio-stamps" role="group" aria-label="涂鸦图案"></div>
+        <p class="studio-help" id="studio-art-name" aria-live="polite"></p>
+      </section>
+      <section class="studio-group" aria-labelledby="craft-label">
+        <h2 id="craft-label">工艺预览</h2>
+        <div id="studio-finishes" class="studio-finishes" role="group" aria-label="工艺"></div>
+      </section>
+      <section class="studio-group" aria-labelledby="placement-label">
+        <div class="studio-row"><h2 id="placement-label">图案位置</h2><button id="studio-reset" type="button" class="studio-text-btn">重置位置</button></div>
+        <div class="studio-sliders" id="studio-sliders"></div>
+        <p class="studio-help">也可以直接拖动画布上的图案</p>
+      </section>
+      <details id="studio-params" class="studio-group"><summary>渲染参数</summary>
+        <p class="studio-help">当前为本地合成预览，参数可供后续 AI 图生图使用</p>
+        <pre id="studio-json"></pre><div class="studio-param-actions"><button type="button" class="studio-text-btn" id="studio-copy">复制 JSON</button><button type="button" class="studio-text-btn" id="studio-download-json">导出 JSON</button></div>
+      </details>
+    </div>
+  </div>
+  <a class="studio-back" href="#catalog">返回选品池</a>
+</main>
+<footer class="shell"><span>本期选编 <time id="edition-updated"></time> · AIHOT 每日自动采集与白底准入</span><div><button class="standard-open" type="button">选品准入标准</button> · <button class="source-open" type="button">采集说明</button></div></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="products.js"></script><script src="award-works.js"></script><script src="photo-sizes.js"></script><script src="photo-tones.js"></script><script src="editions.js"></script><script src="masonry.js"></script><script src="cover.js"></script><script src="gallery.js"></script><script src="vendor/embla/embla-carousel.umd.js"></script><script src="edition-carousel.js"></script><script src="poster.js"></script><script src="app.js"></script><script src="studio-data.js"></script><script src="awards.js"></script><script src="studio.js"></script>
+</body></html>
