@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T02:37:10.437Z",
+  "updatedAt": "2026-12-04T01:46:00.514Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,11 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 159,
+  "totalCuratedPool": 161,
   "newlyAddedToday": [
-    "xhs-auto-6b0584560000000026013001",
-    "vam-auto-164098",
-    "vam-auto-98926"
+    "vam-auto-171815",
+    "vam-auto-171683"
   ],
   "leads": [
     {
@@ -1863,6 +1862,36 @@
       "signal": {
         "label": "原帖获赞",
         "value": "45 次"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171815",
+      "productId": "vam-auto-171815",
+      "title": "V&A · Micromosaic tigress A5 postcard",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/micromosaic-tigress-a5-postcard-171815.html",
+      "observedAt": "2026-12-04",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171683",
+      "productId": "vam-auto-171683",
+      "title": "V&A · Lucky charms enamel tray",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/lucky-charms-enamel-tray-171683.html",
+      "observedAt": "2026-12-04",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]

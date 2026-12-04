@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-171815",
+    "name": "V&A · Micromosaic tigress A5 postcard",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171815",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/micromosaic-tigress-a5-postcard-171815.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171815.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-04",
+    "cataloguedAt": "2026-12-04"
+  },
+  {
+    "id": "vam-auto-171683",
+    "name": "V&A · Lucky charms enamel tray",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "桌面生活"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171683",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/lucky-charms-enamel-tray-171683.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171683.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-04",
+    "cataloguedAt": "2026-12-04"
+  },
+  {
     "id": "xhs-auto-6b0584560000000026013001",
     "name": "East Rain · 苹果里的圣诞树银饰吊坠",
     "category": "3D 打印",

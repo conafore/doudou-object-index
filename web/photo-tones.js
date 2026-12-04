@@ -158,5 +158,7 @@ const photoTones = {
  "vam-william-morris-larkspur-mug-169340": "packshot",
  "vam-auto-164098": "packshot",
  "vam-auto-98926": "packshot",
- "xhs-auto-6b0584560000000026013001": "scene"
+ "xhs-auto-6b0584560000000026013001": "scene",
+ "vam-auto-171815": "packshot",
+ "vam-auto-171683": "packshot"
 };
