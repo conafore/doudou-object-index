@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T02:51:05.512Z",
+  "updatedAt": "2026-12-05T08:48:36.340Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,18 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 169,
+  "totalCuratedPool": 171,
   "newlyAddedToday": [
-    "xhs-auto-6ad1e343000000000a020290",
-    "popmart-dimoo-flying-fantasia-earphone-case",
-    "xhs-auto-6af07492000000001402ae22",
-    "popmart-peach-riot-sugar-mode-modular-bracelet",
-    "xhs-auto-697735780000000028023b82",
-    "popmart-dear-birds-egg-plush-display-case",
-    "popmart-meowgical-charge-plush-display-bag",
-    "popmart-hirono-after-dark-reed-diffuser",
-    "vam-auto-171815",
-    "vam-auto-171683"
+    "vam-auto-169326",
+    "vam-auto-149034"
   ],
   "leads": [
     {
@@ -2020,6 +2012,36 @@
       "signal": {
         "label": "美国官网发售",
         "value": "2026-09-03"
+      }
+    },
+    {
+      "id": "curated-vam-auto-169326",
+      "productId": "vam-auto-169326",
+      "title": "V&A · Floral Arts & Crafts notecards (pack of 8)",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/floral-arts-crafts-notecards-pack-of-8-169326.html",
+      "observedAt": "2026-12-05",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-149034",
+      "productId": "vam-auto-149034",
+      "title": "V&A · William Morris Blackthorn silk scarf",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-blackthorn-silk-scarf-149034.html",
+      "observedAt": "2026-12-05",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]

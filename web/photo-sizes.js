@@ -675,5 +675,13 @@ const photoSizes = {
   "popmart-hirono-after-dark-reed-diffuser": [
     1200,
     1200
+  ],
+  "vam-auto-169326": [
+    1200,
+    1200
+  ],
+  "vam-auto-149034": [
+    1200,
+    1200
   ]
 };
