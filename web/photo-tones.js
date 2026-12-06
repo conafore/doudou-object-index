@@ -170,5 +170,7 @@ const photoTones = {
  "popmart-meowgical-charge-plush-display-bag": "scene",
  "popmart-hirono-after-dark-reed-diffuser": "scene",
  "vam-auto-169326": "packshot",
- "vam-auto-149034": "packshot"
+ "vam-auto-149034": "packshot",
+ "vam-auto-171803": "packshot",
+ "vam-auto-172980": "packshot"
 };

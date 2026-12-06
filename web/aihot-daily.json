@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T08:48:36.340Z",
+  "updatedAt": "2026-12-06T08:34:21.334Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,10 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 171,
+  "totalCuratedPool": 173,
   "newlyAddedToday": [
-    "vam-auto-169326",
-    "vam-auto-149034"
+    "vam-auto-171803",
+    "vam-auto-172980"
   ],
   "leads": [
     {
@@ -2037,6 +2037,36 @@
       "category": "随身配件",
       "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-blackthorn-silk-scarf-149034.html",
       "observedAt": "2026-12-05",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171803",
+      "productId": "vam-auto-171803",
+      "title": "V&A · Peacock neon A6 notebook",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/peacock-neon-a6-notebook-171803.html",
+      "observedAt": "2026-12-06",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-172980",
+      "productId": "vam-auto-172980",
+      "title": "V&A · Iznik ship A6 notebook",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/iznik-ship-a6-notebook-172980.html",
+      "observedAt": "2026-12-06",
       "status": "已入库",
       "topic": "museum-craft",
       "signal": {
