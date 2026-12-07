@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T08:34:21.334Z",
+  "updatedAt": "2026-12-07T09:29:18.819Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,10 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 173,
+  "totalCuratedPool": 175,
   "newlyAddedToday": [
-    "vam-auto-171803",
-    "vam-auto-172980"
+    "vam-auto-171291",
+    "vam-auto-172920"
   ],
   "leads": [
     {
@@ -2067,6 +2067,36 @@
       "category": "纸品文具",
       "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/iznik-ship-a6-notebook-172980.html",
       "observedAt": "2026-12-06",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171291",
+      "productId": "vam-auto-171291",
+      "title": "V&A · Schiaparelli: Fashion Becomes Art magnet",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/schiaparelli-fashion-becomes-art/schiaparelli-fashion-becomes-art-magnet-171291.html",
+      "observedAt": "2026-12-07",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-172920",
+      "productId": "vam-auto-172920",
+      "title": "V&A · Micromosaic florals leather bookmark",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/micromosaic-florals-leather-bookmark-172920.html",
+      "observedAt": "2026-12-07",
       "status": "已入库",
       "topic": "museum-craft",
       "signal": {

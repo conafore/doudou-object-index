@@ -172,5 +172,7 @@ const photoTones = {
  "vam-auto-169326": "packshot",
  "vam-auto-149034": "packshot",
  "vam-auto-171803": "packshot",
- "vam-auto-172980": "packshot"
+ "vam-auto-172980": "packshot",
+ "vam-auto-171291": "packshot",
+ "vam-auto-172920": "packshot"
 };
