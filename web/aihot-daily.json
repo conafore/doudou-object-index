@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:29:18.819Z",
+  "updatedAt": "2026-12-08T02:51:42.612Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,10 +16,9 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 175,
+  "totalCuratedPool": 176,
   "newlyAddedToday": [
-    "vam-auto-171291",
-    "vam-auto-172920"
+    "xhs-auto-6b16a5990000000004025c5c"
   ],
   "leads": [
     {
@@ -2102,6 +2101,21 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b16a5990000000004025c5c",
+      "productId": "xhs-auto-6b16a5990000000004025c5c",
+      "title": "3D 打印亮灯微缩街屋摆件",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b16a5990000000004025c5c",
+      "observedAt": "2026-12-08",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "3"
       }
     }
   ]

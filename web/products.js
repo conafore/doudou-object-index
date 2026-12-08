@@ -3,6 +3,31 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b16a5990000000004025c5c",
+    "name": "3D 打印亮灯微缩街屋摆件",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖点赞",
+    "value": "3",
+    "publishedAt": "2026-12-07",
+    "evidence": "原帖写明这是 3D 打印的微缩街屋摆件，适合摆在书桌、床头柜或展示柜。正面照片能看到点亮的双层街屋、条纹雨棚、路灯和带车道标线的底座。",
+    "idea": "灰色台面上，奶黄色双层微缩街屋连着黑色车道底座，窗内亮灯，阳台有细栏杆，门前有条纹雨棚，旁边立着细路灯。整座模型和底座四边都在画内。",
+    "url": "https://www.xiaohongshu.com/explore/6b16a5990000000004025c5c",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「3D 打印亮灯微缩街屋摆件」，作者「荷望鱼🐟（3D打印摸索～）」。",
+    "image": "assets/catalogue/xhs-auto-6b16a5990000000004025c5c.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-08",
+    "cataloguedAt": "2026-12-08",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-171291",
     "name": "V&A · Schiaparelli: Fashion Becomes Art magnet",
     "category": "文创纪念",
