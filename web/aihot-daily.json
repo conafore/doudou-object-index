@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:40:16.881Z",
+  "updatedAt": "2026-12-09T12:22:19.902Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,11 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 178,
+  "totalCuratedPool": 180,
   "newlyAddedToday": [
-    "vam-auto-172982",
-    "vam-auto-172123",
-    "xhs-auto-6b16a5990000000004025c5c"
+    "vam-auto-84384",
+    "vam-auto-162233"
   ],
   "leads": [
     {
@@ -2143,6 +2142,36 @@
       "category": "纸品文具",
       "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/butterflies-2027-mini-calendar-172123.html",
       "observedAt": "2026-12-08",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-84384",
+      "productId": "vam-auto-84384",
+      "title": "V&A · William Morris Garden silk scarf",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-garden-silk-scarf-84384.html",
+      "observedAt": "2026-12-09",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-162233",
+      "productId": "vam-auto-162233",
+      "title": "V&A · William Morris Wallflower coaster",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-wallflower-coaster-162233.html",
+      "observedAt": "2026-12-09",
       "status": "已入库",
       "topic": "museum-craft",
       "signal": {

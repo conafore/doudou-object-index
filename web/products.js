@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-84384",
+    "name": "V&A · William Morris Garden silk scarf",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 84384",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-garden-silk-scarf-84384.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-84384.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-09",
+    "cataloguedAt": "2026-12-09"
+  },
+  {
+    "id": "vam-auto-162233",
+    "name": "V&A · William Morris Wallflower coaster",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "桌面生活"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 162233",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-wallflower-coaster-162233.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-162233.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-09",
+    "cataloguedAt": "2026-12-09"
+  },
+  {
     "id": "vam-auto-172982",
     "name": "V&A · Embroidered silk A6 notebook",
     "category": "纸品文具",
