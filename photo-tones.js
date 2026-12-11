@@ -168,5 +168,16 @@ const photoTones = {
  "xhs-auto-697735780000000028023b82": "scene",
  "popmart-dear-birds-egg-plush-display-case": "scene",
  "popmart-meowgical-charge-plush-display-bag": "scene",
- "popmart-hirono-after-dark-reed-diffuser": "scene"
+ "popmart-hirono-after-dark-reed-diffuser": "scene",
+ "vam-auto-169326": "packshot",
+ "vam-auto-149034": "packshot",
+ "vam-auto-171803": "packshot",
+ "vam-auto-172980": "packshot",
+ "vam-auto-171291": "packshot",
+ "vam-auto-172920": "packshot",
+ "xhs-auto-6b16a5990000000004025c5c": "scene",
+ "vam-auto-172982": "packshot",
+ "vam-auto-172123": "packshot",
+ "vam-auto-84384": "packshot",
+ "vam-auto-162233": "packshot"
 };
