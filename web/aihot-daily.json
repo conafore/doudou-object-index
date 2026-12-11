@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:22:19.902Z",
+  "updatedAt": "2026-12-11T16:06:05.748Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,10 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 180,
+  "totalCuratedPool": 182,
   "newlyAddedToday": [
-    "vam-auto-84384",
-    "vam-auto-162233"
+    "vam-auto-162145",
+    "vam-auto-171799"
   ],
   "leads": [
     {
@@ -2172,6 +2172,36 @@
       "category": "桌面生活",
       "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-wallflower-coaster-162233.html",
       "observedAt": "2026-12-09",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-162145",
+      "productId": "vam-auto-162145",
+      "title": "V&A · Compton leather loop keyring",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/compton-leather-loop-keyring-162145.html",
+      "observedAt": "2026-12-12",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171799",
+      "productId": "vam-auto-171799",
+      "title": "V&A · Kimono cranes notecards (pack of 8)",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/kimono-cranes-notecards-pack-of-8-171799.html",
+      "observedAt": "2026-12-12",
       "status": "已入库",
       "topic": "museum-craft",
       "signal": {
