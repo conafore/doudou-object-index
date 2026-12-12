@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:06:05.748Z",
+  "updatedAt": "2026-12-12T15:23:03.235Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -16,8 +16,10 @@
       "name": "高审美馆藏与独立设计"
     }
   ],
-  "totalCuratedPool": 182,
+  "totalCuratedPool": 184,
   "newlyAddedToday": [
+    "vam-auto-173598",
+    "vam-auto-172981",
     "vam-auto-162145",
     "vam-auto-171799"
   ],
@@ -2201,6 +2203,36 @@
       "channel": "设计馆商店",
       "category": "文创纪念",
       "url": "https://www.vam.ac.uk/shop/homeware/stationery/kimono-cranes-notecards-pack-of-8-171799.html",
+      "observedAt": "2026-12-12",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-173598",
+      "productId": "vam-auto-173598",
+      "title": "V&A · Ottoman pattern bookmark",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/ottoman-pattern-bookmark-173598.html",
+      "observedAt": "2026-12-12",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-172981",
+      "productId": "vam-auto-172981",
+      "title": "V&A · Cushion cover A6 notebook",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/cushion-cover-a6-notebook-172981.html",
       "observedAt": "2026-12-12",
       "status": "已入库",
       "topic": "museum-craft",
