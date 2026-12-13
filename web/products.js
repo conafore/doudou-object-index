@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-170914",
+    "name": "V&A · Kilburn Turquoise Chintz leather bookmark",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 170914",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/kilburn-turquoise-chintz-leather-bookmark-170914.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-170914.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-13",
+    "cataloguedAt": "2026-12-13"
+  },
+  {
+    "id": "vam-auto-171776",
+    "name": "V&A · Schiaparelli: Fashion Becomes Art bookmark",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171776",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/schiaparelli-fashion-becomes-art/schiaparelli-fashion-becomes-art-bookmark-171776.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171776.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-13",
+    "cataloguedAt": "2026-12-13"
+  },
+  {
     "id": "vam-auto-173598",
     "name": "V&A · Ottoman pattern bookmark",
     "category": "纸品文具",
