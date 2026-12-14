@@ -2146,3 +2146,20 @@ footer.shell button {
  #cards .growth-metric strong {font-size:12px}
  #cards .card-text {padding:11px}
 }
+
+/* Source links share the existing collection and dialog transitions. */
+#social-links {display:flex;flex-wrap:wrap}
+#social-links[hidden] {display:none}
+#social-links a[aria-current=true] {color:white;background:var(--ink);border-color:var(--ink)}
+#social-links a[aria-current=true] small {color:inherit}
+.social-source {margin-top:16px;border-left:2px solid var(--ink);padding-inline:14px 4px}
+.social-source h3 {font-size:14px;font-weight:620;line-height:1.4}
+.social-source p {font-size:13px;line-height:1.65;margin:5px 0;color:var(--secondary);overflow-wrap:anywhere}
+.social-source div {display:flex;flex-wrap:wrap;gap:4px 16px}
+.social-source a {font-size:13px;color:inherit;text-underline-offset:4px;padding:4px 0}
+@media (prefers-reduced-motion:no-preference) {
+ .social-source,.social-source a,#social-links a {animation:cover-in .23s ease-out backwards;transition:opacity .18s,transform .18s,background .18s,color .18s,border-color .18s}
+ .social-source a:last-child,#social-links a:nth-child(n+2) {animation-delay:.045s}
+ #social-links a:hover,.social-source a:hover {transform:translateY(-1px) scale(1.025)}
+ .social-source a:active,#social-links a:active {transform:scale(.965)}
+}

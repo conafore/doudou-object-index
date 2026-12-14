@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T08:26:18.534Z",
+  "updatedAt": "2026-12-14T09:20:57.767Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -38,10 +38,114 @@
     {
       "id": "museum",
       "name": "文博巧思"
+    },
+    {
+      "id": "gifts",
+      "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 100,
+  "totalCuratedPool": 200,
   "newlyAddedToday": [
+    "s2design-grin",
+    "tech-nio-g318",
+    "s2jp-quilt-panda",
+    "s2eu-roof",
+    "s2design-phone",
+    "tech-trip-lacquer",
+    "s2jp-sauce-shore",
+    "s2eu-dj",
+    "s2jp-festival-fish",
+    "tech-dji-chest",
+    "s2eu-tree",
+    "s2design-ocean",
+    "s2design-mirumi",
+    "tech-shokz-titanium",
+    "s2jp-wobble-glass",
+    "s2eu-orbit",
+    "tech-insta-mirror",
+    "s2jp-cat-canvas",
+    "s2design-softserve",
+    "s2eu-hippo",
+    "s2design-seoul",
+    "tech-feishu-seal",
+    "s2eu-color",
+    "s2jp-treasure-case",
+    "tech-douyin-window",
+    "s2design-cube",
+    "s2eu-elephant",
+    "s2jp-cat-warmers",
+    "s2eu-cuppa",
+    "s2jp-pet-ride",
+    "tech-vivo-gourd",
+    "s2design-cord",
+    "s2eu-puff",
+    "s2jp-foam-mug",
+    "tech-iflytek-sound",
+    "s2design-dogu",
+    "s2eu-perch",
+    "s2jp-sunfish-nap",
+    "tech-tencent-moon",
+    "s2design-noodles",
+    "s2eu-butterfly",
+    "s2jp-palm-bunny",
+    "tech-rednote-paper",
+    "s2design-rice",
+    "s2eu-tape",
+    "s2jp-paper-stage",
+    "tech-ant-gallop",
+    "s2design-otter",
+    "s2jp-strawberry-tent",
+    "tech-huya-towers",
+    "s2design-kotatsu",
+    "s2eu-cork",
+    "tech-alibaba-garden",
+    "s2design-wasabi",
+    "s2eu-unzipped",
+    "s2jp-match-incense",
+    "tech-mi-lantern",
+    "s2design-leaf",
+    "s2eu-forest",
+    "s2jp-flower-painting",
+    "tech-baidu-mahjong",
+    "s2design-clip",
+    "s2eu-cup",
+    "s2jp-edo-travel",
+    "s2design-cat",
+    "s2eu-rocket",
+    "s2jp-pocket-gallery",
+    "s2eu-origami",
+    "s2jp-comb-barrette",
+    "s2eu-shrink",
+    "s2jp-cedar-seasons",
+    "s2eu-speaker",
+    "s2jp-mask-pouch",
+    "s2eu-dinner",
+    "s2jp-sleepy-umbrella",
+    "s2eu-sun",
+    "s2jp-polar-clip",
+    "s2eu-supoon",
+    "s2jp-milk-can",
+    "s2eu-dachs",
+    "s2jp-paper-parrot",
+    "s2eu-mitt",
+    "s2jp-whale-bag",
+    "s2eu-ticket",
+    "s2jp-cocoa-pillow",
+    "s2eu-beetle",
+    "s2jp-cookie-toys",
+    "s2eu-flisk",
+    "s2jp-dumpling-purse",
+    "s2eu-flower",
+    "s2jp-glove-loop",
+    "s2eu-moon",
+    "s2jp-starfish-cake",
+    "s2eu-incense",
+    "s2jp-excavation",
+    "s2eu-pinball",
+    "s2jp-knit-pads",
+    "s2eu-valet",
+    "s2jp-whisker-charm",
+    "s2eu-laundry",
     "jp-flock",
     "fun-peacock",
     "paper-kyoto",
@@ -127,6 +231,1506 @@
     "select-puni-stand"
   ],
   "leads": [
+    {
+      "id": "curated-s2design-grin",
+      "productId": "s2design-grin",
+      "title": "提起杯子留个水笑脸",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.elmtoli.com/work",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "设计亮点",
+        "value": "水印显形 · 冷凝水"
+      }
+    },
+    {
+      "id": "curated-tech-nio-g318",
+      "productId": "tech-nio-g318",
+      "title": "蔚来「月光里程」318 立体路书礼盒",
+      "channel": "数英品牌原文",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1391760.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "等高线内托 · 地貌压纹"
+      }
+    },
+    {
+      "id": "curated-s2jp-quilt-panda",
+      "productId": "s2jp-quilt-panda",
+      "title": "装进被子才长胖的大熊猫",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.felissimo.co.jp/youmore/798190.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "2,152 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-roof",
+      "productId": "s2eu-roof",
+      "title": "合上书就有屋顶的床头灯",
+      "channel": "品牌官网",
+      "category": "光影玩具",
+      "url": "https://www.suck.uk.com/products/book-rest-lamp/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "阅读 · 夜灯"
+      }
+    },
+    {
+      "id": "curated-s2design-phone",
+      "productId": "s2design-phone",
+      "title": "听筒里装文具的电话背包",
+      "channel": "设计媒体",
+      "category": "通勤旅行",
+      "url": "https://soranews24.com/2018/04/12/specially-designed-japanese-public-telephone-backpack-has-twitter-ringing-with-enthusiasm/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "设计亮点",
+        "value": "磁吸听筒 · 隐藏笔袋"
+      }
+    },
+    {
+      "id": "curated-tech-trip-lacquer",
+      "productId": "tech-trip-lacquer",
+      "title": "携程「阙上月华」螺钿画框礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1586906.html#:~:text=%E6%90%BA%E7%A8%8B%E6%97%85%E8%A1%8C",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "螺钿漆艺 · 透雕铜片"
+      }
+    },
+    {
+      "id": "curated-s2jp-sauce-shore",
+      "productId": "s2jp-sauce-shore",
+      "title": "倒入酱汁就涨潮的小碟",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.felissimo.co.jp/nekobu/433107.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "官网收藏",
+        "value": "376 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-dj",
+      "productId": "s2eu-dj",
+      "title": "猫咪打碟抓板",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://www.suck.uk.com/products/catscratch/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "宠物 · 纸板"
+      }
+    },
+    {
+      "id": "curated-s2jp-festival-fish",
+      "productId": "s2jp-festival-fish",
+      "title": "青森金鱼灯手提包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/youmore/308358.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,728 次"
+      }
+    },
+    {
+      "id": "curated-tech-dji-chest",
+      "productId": "tech-dji-chest",
+      "title": "大疆「疆小喵」冷轧金属箱礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1586906.html#:~:text=%E5%A4%A7%E7%96%86%E5%88%9B%E6%96%B0",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "装备箱 · 金属腰封"
+      }
+    },
+    {
+      "id": "curated-s2eu-tree",
+      "productId": "s2eu-tree",
+      "title": "收进扁盒的孔雀圣诞树",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://studioroof.com/products/christmas-tree-peacock/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "节庆 · 插片"
+      }
+    },
+    {
+      "id": "curated-s2design-ocean",
+      "productId": "s2design-ocean",
+      "title": "把海底峡谷封进一盏灯",
+      "channel": "设计媒体",
+      "category": "光影玩具",
+      "url": "https://mymodernmet.com/samil-demirel-resin-lamp/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "木纹造景 · 透明树脂"
+      }
+    },
+    {
+      "id": "curated-s2design-mirumi",
+      "productId": "s2design-mirumi",
+      "title": "会躲眼神的毛绒包挂",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://store-uk.mirumi.tokyo/products/mirumi?variant=58270881087836",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "设计亮点",
+        "value": "转头互动 · 包挂"
+      }
+    },
+    {
+      "id": "curated-tech-shokz-titanium",
+      "productId": "tech-shokz-titanium",
+      "title": "韶音「自在状钛」茶饮礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1407181.html#:~:text=Shokz%E9%9F%B6%E9%9F%B3",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "折叠钛杯 · 同色异材"
+      }
+    },
+    {
+      "id": "curated-s2jp-wobble-glass",
+      "productId": "s2jp-wobble-glass",
+      "title": "醉步文豪摇摆杯",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.felissimo.co.jp/museumbu/639358.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,025 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-orbit",
+      "productId": "s2eu-orbit",
+      "title": "太阳系八颗行星橡皮",
+      "channel": "品牌官网",
+      "category": "书写工具",
+      "url": "https://www.suck.uk.com/products/planet-erasers/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "星球 · 文具"
+      }
+    },
+    {
+      "id": "curated-tech-insta-mirror",
+      "productId": "tech-insta-mirror",
+      "title": "影石「镜面藏景灯」中秋礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1586906.html#:~:text=%E5%BD%B1%E7%9F%B3Insta360",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "镜面成像 · 水乡夜灯"
+      }
+    },
+    {
+      "id": "curated-s2jp-cat-canvas",
+      "productId": "s2jp-cat-canvas",
+      "title": "躺进油画的猫抓板",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://www.felissimo.co.jp/nekobu/726798.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,098 次"
+      }
+    },
+    {
+      "id": "curated-s2design-softserve",
+      "productId": "s2design-softserve",
+      "title": "软冰淇淋绗缝斜挎包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://topologie.com/pages/topologie-x-maison-mihara-yasuhiro",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "设计亮点",
+        "value": "垂坠造型 · 软雕塑"
+      }
+    },
+    {
+      "id": "curated-s2eu-hippo",
+      "productId": "s2eu-hippo",
+      "title": "从棉布袋里探头的河马",
+      "channel": "品牌官网",
+      "category": "桌面收纳",
+      "url": "https://www.suck.uk.com/products/hippo-head-peeky-case/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "毛绒 · 探头"
+      }
+    },
+    {
+      "id": "curated-s2design-seoul",
+      "productId": "s2design-seoul",
+      "title": "把首尔装进四支蜡笔",
+      "channel": "设计媒体",
+      "category": "书写工具",
+      "url": "https://popbee.com/lifestyle/art-and-culture/point-of-view-launches-the-a-piece-of-seoul-crayon-collection-inspired-by-seouls-cityscapes-seongsu-and-korean-gimbap",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "城市取色 · 旅行手册"
+      }
+    },
+    {
+      "id": "curated-tech-feishu-seal",
+      "productId": "tech-feishu-seal",
+      "title": "飞书「山海经」火漆章书签礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1308460.html#:~:text=%E9%A3%9E%E4%B9%A6",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "火漆印章 · 神兽线刻"
+      }
+    },
+    {
+      "id": "curated-s2eu-color",
+      "productId": "s2eu-color",
+      "title": "一笔改色的双头画笔",
+      "channel": "品牌官网",
+      "category": "书写工具",
+      "url": "https://www.ooly.com/products/switch-eroo-color-changing-markers",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "变色 · 双头"
+      }
+    },
+    {
+      "id": "curated-s2jp-treasure-case",
+      "productId": "s2jp-treasure-case",
+      "title": "正仓院献物箱迷你包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/museumbu/655584.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,614 次"
+      }
+    },
+    {
+      "id": "curated-tech-douyin-window",
+      "productId": "tech-douyin-window",
+      "title": "抖音文创「窗前明月光」中秋礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1407181.html#:~:text=%E6%8A%96%E9%9F%B3%E6%96%87%E5%88%9B",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "蓝黄渐变 · 光栅冰箱贴"
+      }
+    },
+    {
+      "id": "curated-s2design-cube",
+      "productId": "s2design-cube",
+      "title": "把光折进无限走廊的方灯",
+      "channel": "设计媒体",
+      "category": "光影玩具",
+      "url": "https://mymodernmet.com/hypercube-se-led-light-display/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "镜面反射 · 动态光效"
+      }
+    },
+    {
+      "id": "curated-s2eu-elephant",
+      "productId": "s2eu-elephant",
+      "title": "木头大象订书机",
+      "channel": "品牌官网",
+      "category": "桌面办公",
+      "url": "https://www.suck.uk.com/products/wooden-elephant-stapler/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "动物 · 木作"
+      }
+    },
+    {
+      "id": "curated-s2jp-cat-warmers",
+      "productId": "s2jp-cat-warmers",
+      "title": "蹭腿小猫暖腿套",
+      "channel": "品牌官网",
+      "category": "穿搭配饰",
+      "url": "https://www.felissimo.co.jp/nekobu/655773.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,792 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-cuppa",
+      "productId": "s2eu-cuppa",
+      "title": "杯口藏着奶茶色卡",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.suck.uk.com/products/mycuppamugs/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "设计亮点",
+        "value": "色卡 · 陶瓷"
+      }
+    },
+    {
+      "id": "curated-s2jp-pet-ride",
+      "productId": "s2jp-pet-ride",
+      "title": "浅草熊猫游园车猫窝",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.felissimo.co.jp/realstock/Z43173.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "2,082 次"
+      }
+    },
+    {
+      "id": "curated-tech-vivo-gourd",
+      "productId": "tech-vivo-gourd",
+      "title": "vivo「灵蛇献瑞」葫芦抽屉礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1308460.html#:~:text=vivo",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "多层抽屉 · 红蓝套色"
+      }
+    },
+    {
+      "id": "curated-s2design-cord",
+      "productId": "s2design-cord",
+      "title": "一拧就收线的随身小方盒",
+      "channel": "设计媒体",
+      "category": "数码周边",
+      "url": "https://popbee.com/lifestyle/muji-pp-cable-case",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "设计亮点",
+        "value": "旋钮卷线 · 双向出线"
+      }
+    },
+    {
+      "id": "curated-s2eu-puff",
+      "productId": "s2eu-puff",
+      "title": "吹风就鼓起来的发泡画笔",
+      "channel": "品牌官网",
+      "category": "书写工具",
+      "url": "https://www.ooly.com/products/magic-puffy-pens",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "发泡 · 热显"
+      }
+    },
+    {
+      "id": "curated-s2jp-foam-mug",
+      "productId": "s2jp-foam-mug",
+      "title": "啤酒泡沫水瓶套",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/youmore/302501.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "3,825 次"
+      }
+    },
+    {
+      "id": "curated-tech-iflytek-sound",
+      "productId": "tech-iflytek-sound",
+      "title": "科大讯飞「月圆心安」四季声香礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1586906.html#:~:text=%E7%A7%91%E5%A4%A7%E8%AE%AF%E9%A3%9E",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "四季扩香石 · 八音空灵鼓"
+      }
+    },
+    {
+      "id": "curated-s2design-dogu",
+      "productId": "s2design-dogu",
+      "title": "东京国博刺绣土偶抱枕",
+      "channel": "设计媒体",
+      "category": "居家织物",
+      "url": "https://maidonanews.jp/article/14767703",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "设计亮点",
+        "value": "文物放大 · 异形软包"
+      }
+    },
+    {
+      "id": "curated-s2eu-perch",
+      "productId": "s2eu-perch",
+      "title": "洗完碗回枝头的小鸟海绵",
+      "channel": "品牌官网",
+      "category": "卫浴清洁",
+      "url": "https://www.genuinefred.com/products/perched-bird-sponges",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "沥水 · 吸盘"
+      }
+    },
+    {
+      "id": "curated-s2jp-sunfish-nap",
+      "productId": "s2jp-sunfish-nap",
+      "title": "水族馆翻车鱼午睡枕",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.felissimo.co.jp/youmore/728388.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,205 次"
+      }
+    },
+    {
+      "id": "curated-tech-tencent-moon",
+      "productId": "tech-tencent-moon",
+      "title": "腾讯「云启·探月」智能花灯礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1407181.html#:~:text=%E8%85%BE%E8%AE%AF",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "灯箱复用 · 互动灯谜"
+      }
+    },
+    {
+      "id": "curated-s2design-noodles",
+      "productId": "s2design-noodles",
+      "title": "配料飞出来的杯面庆祝礼花",
+      "channel": "设计媒体",
+      "category": "节庆派对",
+      "url": "https://maidonanews.jp/article/14353223",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "反差开箱 · 配料纸片"
+      }
+    },
+    {
+      "id": "curated-s2eu-butterfly",
+      "productId": "s2eu-butterfly",
+      "title": "合成一枚圆饼的双面旅行充",
+      "channel": "品牌官网",
+      "category": "数码周边",
+      "url": "https://www.twelvesouth.com/products/butterfly-se-2-in-1-qi2-charger",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "设计亮点",
+        "value": "磁吸 · 折叠"
+      }
+    },
+    {
+      "id": "curated-s2jp-palm-bunny",
+      "productId": "s2jp-palm-bunny",
+      "title": "歪头幼兔掌心包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/youmore/608813.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "8,418 次"
+      }
+    },
+    {
+      "id": "curated-tech-rednote-paper",
+      "productId": "tech-rednote-paper",
+      "title": "小红书「浮生一日」手工纸灯礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1407181.html#:~:text=%E5%B0%8F%E7%BA%A2%E4%B9%A6",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "白族手工纸 · 版画插画"
+      }
+    },
+    {
+      "id": "curated-s2design-rice",
+      "productId": "s2design-rice",
+      "title": "炒面盒里的九件文具",
+      "channel": "设计媒体",
+      "category": "礼盒包装",
+      "url": "https://mag.japaaan.com/archives/245571",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "设计亮点",
+        "value": "包装复用 · 调料袋"
+      }
+    },
+    {
+      "id": "curated-s2eu-tape",
+      "productId": "s2eu-tape",
+      "title": "打开就播留言的卡带贺卡",
+      "channel": "品牌官网",
+      "category": "纸品阅读",
+      "url": "https://www.suck.uk.com/products/send-a-sound-message-mix-tape/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "录音 · 卡带"
+      }
+    },
+    {
+      "id": "curated-s2jp-paper-stage",
+      "productId": "s2jp-paper-stage",
+      "title": "平岡可拆装纸立牌",
+      "channel": "品牌新闻稿",
+      "category": "手作拼装",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000172024.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "模切 · 纸卡"
+      }
+    },
+    {
+      "id": "curated-tech-ant-gallop",
+      "productId": "tech-ant-gallop",
+      "title": "蚂蚁集团「飒沓流星」手提灯笼礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1462215.html#:~:text=%E8%9A%82%E8%9A%81%E9%9B%86%E5%9B%A2",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "盒身变灯笼 · 葫芦瓷盘"
+      }
+    },
+    {
+      "id": "curated-s2design-otter",
+      "productId": "s2design-otter",
+      "title": "抱着肚皮的海獭机关盒",
+      "channel": "品牌官网",
+      "category": "桌面收纳",
+      "url": "https://karakuri.gr.jp/en/products/z-17/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "藏格 · 木作"
+      }
+    },
+    {
+      "id": "curated-s2jp-strawberry-tent",
+      "productId": "s2jp-strawberry-tent",
+      "title": "一人份草莓弹开帐篷",
+      "channel": "品牌新闻稿",
+      "category": "通勤旅行",
+      "url": "https://prtimes.jp/main/html/rd/p/000000106.000119592.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "设计亮点",
+        "value": "野餐 · 弹开"
+      }
+    },
+    {
+      "id": "curated-tech-huya-towers",
+      "productId": "tech-huya-towers",
+      "title": "虎牙十周年「筑梦新程」总部微缩礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1586906.html#:~:text=%E8%99%8E%E7%89%99",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "周年纪念 · 透明建筑"
+      }
+    },
+    {
+      "id": "curated-s2design-kotatsu",
+      "productId": "s2design-kotatsu",
+      "title": "暖桌下藏了一只猫的木盒",
+      "channel": "品牌官网",
+      "category": "桌面收纳",
+      "url": "https://karakuri.gr.jp/en/products/co-17-2/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "微缩场景 · 暖桌"
+      }
+    },
+    {
+      "id": "curated-s2eu-cork",
+      "productId": "s2eu-cork",
+      "title": "拧一下就换色的瓶塞灯",
+      "channel": "品牌官网",
+      "category": "光影玩具",
+      "url": "https://www.suck.uk.com/products/bottle-light-multicolour/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "旧物改造 · 瓶塞"
+      }
+    },
+    {
+      "id": "curated-tech-alibaba-garden",
+      "productId": "tech-alibaba-garden",
+      "title": "阿里巴巴「花弄影」中秋糕点礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1586906.html#:~:text=%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E9%9B%86%E5%9B%A2",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "三联构图 · 异形开窗"
+      }
+    },
+    {
+      "id": "curated-s2design-wasabi",
+      "productId": "s2design-wasabi",
+      "title": "把芥末挤到书上的荧光笔",
+      "channel": "设计媒体",
+      "category": "书写工具",
+      "url": "https://spoon-tamago.com/japanese-food-reimagined-as-stationery/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "软管拟物 · 颜色联想"
+      }
+    },
+    {
+      "id": "curated-s2eu-unzipped",
+      "productId": "s2eu-unzipped",
+      "title": "把保鲜袋吹成玻璃碗",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.genuinefred.com/products/unzipped",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "设计亮点",
+        "value": "材质错觉 · 玻璃"
+      }
+    },
+    {
+      "id": "curated-s2jp-match-incense",
+      "productId": "s2jp-match-incense",
+      "title": "昭和火柴盒里的短线香",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://www.felissimo.co.jp/museumbu/444049.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "5,487 次"
+      }
+    },
+    {
+      "id": "curated-tech-mi-lantern",
+      "productId": "tech-mi-lantern",
+      "title": "小米「新起点」旋转折叠灯笼礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1308460.html#:~:text=MI%20%E5%B0%8F%E7%B1%B3",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "旋转折叠 · 木质台历"
+      }
+    },
+    {
+      "id": "curated-s2design-leaf",
+      "productId": "s2design-leaf",
+      "title": "可以寄一片树叶的标本明信片",
+      "channel": "设计媒体",
+      "category": "纸品阅读",
+      "url": "https://spoon-tamago.com/japanese-stationery-lets-you-send-a-specimen-from-your-travels/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "透明夹层 · 旅行采集"
+      }
+    },
+    {
+      "id": "curated-s2eu-forest",
+      "productId": "s2eu-forest",
+      "title": "藏在枝头的松鼠和故事树",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://studioroof.com/products/the-story-tree/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "节日挂饰 · 双件"
+      }
+    },
+    {
+      "id": "curated-s2jp-flower-painting",
+      "productId": "s2jp-flower-painting",
+      "title": "给梵高花瓶插一枝真花",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://www.felissimo.co.jp/museumbu/432433.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "官网收藏",
+        "value": "281 次"
+      }
+    },
+    {
+      "id": "curated-tech-baidu-mahjong",
+      "productId": "tech-baidu-mahjong",
+      "title": "百度「小度熊」新春麻将手提礼盒",
+      "channel": "数英原创",
+      "category": "礼盒包装",
+      "url": "https://www.digitaling.com/articles/1462215.html#:~:text=Baidu%20%E7%99%BE%E5%BA%A6",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "gifts",
+      "signal": {
+        "label": "礼盒工艺",
+        "value": "绒面手提包 · 红白牌背"
+      }
+    },
+    {
+      "id": "curated-s2design-clip",
+      "productId": "s2design-clip",
+      "title": "夹住一摞纸的奈良大佛",
+      "channel": "设计媒体",
+      "category": "桌面办公",
+      "url": "https://mag.japaaan.com/archives/92478",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "轮廓借形 · 金属夹"
+      }
+    },
+    {
+      "id": "curated-s2eu-cup",
+      "productId": "s2eu-cup",
+      "title": "推起杯底就能换容量的量杯",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://dreamfarm.com/upcup/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "设计亮点",
+        "value": "滑动 · 刻度"
+      }
+    },
+    {
+      "id": "curated-s2jp-edo-travel",
+      "productId": "s2jp-edo-travel",
+      "title": "广重画里的路人扑克牌",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://www.felissimo.co.jp/museumbu/368271.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "官网收藏",
+        "value": "3,493 次"
+      }
+    },
+    {
+      "id": "curated-s2design-cat",
+      "productId": "s2design-cat",
+      "title": "拉开拉链就翻肚皮的猫包",
+      "channel": "设计媒体",
+      "category": "包袋挂件",
+      "url": "https://soranews24.com/2015/10/30/carry-a-cute-kitten-in-your-handbag-with-the-adorably-soft-kitten-pouch/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "设计亮点",
+        "value": "内外翻转 · 躺姿"
+      }
+    },
+    {
+      "id": "curated-s2eu-rocket",
+      "productId": "s2eu-rocket",
+      "title": "背上就能起飞的喷气背包",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.suck.uk.com/products/jetpack-backpack/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "设计亮点",
+        "value": "儿童 · 出行"
+      }
+    },
+    {
+      "id": "curated-s2jp-pocket-gallery",
+      "productId": "s2jp-pocket-gallery",
+      "title": "可以换展的明信片画框包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/museumbu/318558.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,615 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-origami",
+      "productId": "s2eu-origami",
+      "title": "写完能折纸的便签本",
+      "channel": "品牌官网",
+      "category": "纸品阅读",
+      "url": "https://www.suck.uk.com/products/origamistickynotes/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "折纸 · 办公"
+      }
+    },
+    {
+      "id": "curated-s2jp-comb-barrette",
+      "productId": "s2jp-comb-barrette",
+      "title": "北斋花梳镂空发夹",
+      "channel": "品牌官网",
+      "category": "穿搭配饰",
+      "url": "https://www.felissimo.co.jp/museumbu/714962.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "官网收藏",
+        "value": "5,882 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-shrink",
+      "productId": "s2eu-shrink",
+      "title": "从大画片缩成迷你包挂",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://www.ooly.com/products/shrink-its-diy-shrink-art-kit-cute-crew",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "热缩 · 自绘"
+      }
+    },
+    {
+      "id": "curated-s2jp-cedar-seasons",
+      "productId": "s2jp-cedar-seasons",
+      "title": "会换季的酒藏杉玉挂饰",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/museumbu/771349.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,532 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-speaker",
+      "productId": "s2eu-speaker",
+      "title": "能无线放歌的口袋磁带",
+      "channel": "品牌官网",
+      "category": "数码周边",
+      "url": "https://www.suck.uk.com/products/wireless-cassette-speaker/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "设计亮点",
+        "value": "复古 · 音箱"
+      }
+    },
+    {
+      "id": "curated-s2jp-mask-pouch",
+      "productId": "s2jp-mask-pouch",
+      "title": "翻面见后台的能面化妆包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/museumbu/373550.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "681 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-dinner",
+      "productId": "s2eu-dinner",
+      "title": "吃到最后才揭晓的太空餐盘",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.genuinefred.com/products/dinner-winner-kids-tray-space",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "设计亮点",
+        "value": "游戏 · 分格"
+      }
+    },
+    {
+      "id": "curated-s2jp-sleepy-umbrella",
+      "productId": "s2jp-sleepy-umbrella",
+      "title": "趴在伞柄上睡着的猫",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/nekobu/459894.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "5,297 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-sun",
+      "productId": "s2eu-sun",
+      "title": "白天存太阳的密封罐",
+      "channel": "品牌官网",
+      "category": "光影玩具",
+      "url": "https://www.suck.uk.com/products/sunjar/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "太阳能 · 玻璃"
+      }
+    },
+    {
+      "id": "curated-s2jp-polar-clip",
+      "productId": "s2jp-polar-clip",
+      "title": "南极猫转向便签夹",
+      "channel": "品牌官网",
+      "category": "桌面办公",
+      "url": "https://www.felissimo.co.jp/nekobu/216675.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "905 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-supoon",
+      "productId": "s2eu-supoon",
+      "title": "搁在桌上会翘头的料理勺",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://dreamfarm.com/supoon/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "设计亮点",
+        "value": "支点 · 防沾"
+      }
+    },
+    {
+      "id": "curated-s2jp-milk-can",
+      "productId": "s2jp-milk-can",
+      "title": "加满牛奶才像罐头的玻璃杯",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.felissimo.co.jp/nekobu/626339.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "官网收藏",
+        "value": "2,292 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-dachs",
+      "productId": "s2eu-dachs",
+      "title": "两张方卡拼出长身腊肠犬",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://studioroof.com/products/dachshund/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "纸雕 · 动物"
+      }
+    },
+    {
+      "id": "curated-s2jp-paper-parrot",
+      "productId": "s2jp-paper-parrot",
+      "title": "鹦鹉快撕完的手帕",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.felissimo.co.jp/youmore/422469.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "990 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-mitt",
+      "productId": "s2eu-mitt",
+      "title": "两只手撑起一条腊肠犬的隔热手套",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://ototodesign.com/products/hot-dog-mitts",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "烘焙 · 连体"
+      }
+    },
+    {
+      "id": "curated-s2jp-whale-bag",
+      "productId": "s2jp-whale-bag",
+      "title": "背上会喷水的座头鲸取袋包",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/youmore/324414.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "949 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-ticket",
+      "productId": "s2eu-ticket",
+      "title": "能亲手撕下的约会票本",
+      "channel": "品牌官网",
+      "category": "纸品阅读",
+      "url": "https://www.suck.uk.com/products/blank-ticket-book/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "票根 · 邀请"
+      }
+    },
+    {
+      "id": "curated-s2jp-cocoa-pillow",
+      "productId": "s2jp-cocoa-pillow",
+      "title": "翻面拆开巧克力枕套",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.felissimo.co.jp/youmore/433359.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "4,087 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-beetle",
+      "productId": "s2eu-beetle",
+      "title": "带铠甲光泽的纸锹甲",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://studioroof.com/products/azure-stag-beetle/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "仿生 · 金属光泽"
+      }
+    },
+    {
+      "id": "curated-s2jp-cookie-toys",
+      "productId": "s2jp-cookie-toys",
+      "title": "一盒试出猫咪偏好的饼干玩具",
+      "channel": "品牌官网",
+      "category": "礼盒包装",
+      "url": "https://www.felissimo.co.jp/nekobu/791440.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "官网收藏",
+        "value": "129 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-flisk",
+      "productId": "s2eu-flisk",
+      "title": "拧一下就变平的打蛋器",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://dreamfarm.com/flisk/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "设计亮点",
+        "value": "旋转 · 收纳"
+      }
+    },
+    {
+      "id": "curated-s2jp-dumpling-purse",
+      "productId": "s2jp-dumpling-purse",
+      "title": "带着蒸笼褶的小笼包零钱包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/youmore/427288.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "287 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-flower",
+      "productId": "s2eu-flower",
+      "title": "从信封里站起来的小花瓶",
+      "channel": "品牌官网",
+      "category": "纸品阅读",
+      "url": "https://studioroof.com/products/pop-out-card-klimt-flowers/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "邮寄 · 贺卡"
+      }
+    },
+    {
+      "id": "curated-s2jp-glove-loop",
+      "productId": "s2jp-glove-loop",
+      "title": "帮忙留住手套的包内小猫",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/nekobu/493330.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "2,212 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-moon",
+      "productId": "s2eu-moon",
+      "title": "走过冰箱就会自转的地球磁贴",
+      "channel": "品牌官网",
+      "category": "磁吸小物",
+      "url": "https://www.suck.uk.com/products/planet-lenticular-fridge-magnets/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "设计亮点",
+        "value": "光栅 · 月相"
+      }
+    },
+    {
+      "id": "curated-s2jp-starfish-cake",
+      "productId": "s2jp-starfish-cake",
+      "title": "揭开和纸的馒头海星",
+      "channel": "品牌官网",
+      "category": "礼盒包装",
+      "url": "https://www.felissimo.co.jp/youmore/748268.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "官网收藏",
+        "value": "169 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-incense",
+      "productId": "s2eu-incense",
+      "title": "把线香灰接进热狗面包",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://www.genuinefred.com/products/frank-incense",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "香座 · 食物拟态"
+      }
+    },
+    {
+      "id": "curated-s2jp-excavation",
+      "productId": "s2jp-excavation",
+      "title": "折出发掘现场的土偶方巾",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.felissimo.co.jp/youmore/432233.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "官网收藏",
+        "value": "575 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-pinball",
+      "productId": "s2eu-pinball",
+      "title": "给猫爪玩的迷你弹珠机",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://www.suck.uk.com/products/cat-toy-pinball-machine/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "设计亮点",
+        "value": "宠物 · 纸板"
+      }
+    },
+    {
+      "id": "curated-s2jp-knit-pads",
+      "productId": "s2jp-knit-pads",
+      "title": "手背长出猫肉垫的针织暖手套",
+      "channel": "品牌官网",
+      "category": "穿搭配饰",
+      "url": "https://www.felissimo.co.jp/nekobu/445688.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "283 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-valet",
+      "productId": "s2eu-valet",
+      "title": "把无线充藏进皮革随身盘",
+      "channel": "品牌官网",
+      "category": "数码周边",
+      "url": "https://www.twelvesouth.com/products/valet",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "设计亮点",
+        "value": "皮革 · 玄关"
+      }
+    },
+    {
+      "id": "curated-s2jp-whisker-charm",
+      "productId": "s2jp-whisker-charm",
+      "title": "收一根猫胡须的流苏小管",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/nekobu/400317.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "3,366 次"
+      }
+    },
+    {
+      "id": "curated-s2eu-laundry",
+      "productId": "s2eu-laundry",
+      "title": "越装越饱满的拳击沙袋洗衣袋",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.suck.uk.com/products/punch-bag-laundry-bag/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "设计亮点",
+        "value": "脏衣收纳 · 运动"
+      }
+    },
     {
       "id": "curated-jp-flock",
       "productId": "jp-flock",

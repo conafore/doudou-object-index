@@ -399,5 +399,405 @@ const photoSizes = {
   "jp-gelato": [
     1100,
     1320
+  ],
+  "tech-nio-g318": [
+    1080,
+    1440
+  ],
+  "tech-insta-mirror": [
+    900,
+    1200
+  ],
+  "tech-trip-lacquer": [
+    1000,
+    862
+  ],
+  "tech-dji-chest": [
+    1000,
+    674
+  ],
+  "tech-feishu-seal": [
+    1000,
+    666
+  ],
+  "tech-douyin-window": [
+    800,
+    800
+  ],
+  "tech-shokz-titanium": [
+    1400,
+    1015
+  ],
+  "tech-vivo-gourd": [
+    1080,
+    1280
+  ],
+  "tech-iflytek-sound": [
+    1000,
+    811
+  ],
+  "tech-tencent-moon": [
+    1067,
+    1600
+  ],
+  "tech-rednote-paper": [
+    1400,
+    788
+  ],
+  "tech-ant-gallop": [
+    1000,
+    1498
+  ],
+  "tech-huya-towers": [
+    1000,
+    749
+  ],
+  "tech-alibaba-garden": [
+    1400,
+    934
+  ],
+  "tech-mi-lantern": [
+    1080,
+    983
+  ],
+  "tech-baidu-mahjong": [
+    923,
+    757
+  ],
+  "s2design-grin": [
+    652,
+    674
+  ],
+  "s2design-mirumi": [
+    1200,
+    1200
+  ],
+  "s2design-softserve": [
+    1280,
+    1600
+  ],
+  "s2design-seoul": [
+    1260,
+    840
+  ],
+  "s2design-phone": [
+    735,
+    876
+  ],
+  "s2design-cube": [
+    800,
+    800
+  ],
+  "s2design-ocean": [
+    1200,
+    1200
+  ],
+  "s2design-cord": [
+    800,
+    1200
+  ],
+  "s2design-dogu": [
+    1054,
+    1058
+  ],
+  "s2design-noodles": [
+    640,
+    640
+  ],
+  "s2design-rice": [
+    800,
+    800
+  ],
+  "s2design-otter": [
+    1200,
+    1200
+  ],
+  "s2design-kotatsu": [
+    1200,
+    1200
+  ],
+  "s2design-wasabi": [
+    900,
+    900
+  ],
+  "s2design-leaf": [
+    1196,
+    622
+  ],
+  "s2design-clip": [
+    1200,
+    1200
+  ],
+  "s2design-cat": [
+    1400,
+    1400
+  ],
+  "s2eu-tree": [
+    1200,
+    1200
+  ],
+  "s2eu-orbit": [
+    1600,
+    1600
+  ],
+  "s2eu-hippo": [
+    1600,
+    1600
+  ],
+  "s2eu-dj": [
+    1600,
+    1600
+  ],
+  "s2eu-color": [
+    1200,
+    1200
+  ],
+  "s2eu-elephant": [
+    1600,
+    1600
+  ],
+  "s2eu-cuppa": [
+    1600,
+    1600
+  ],
+  "s2eu-puff": [
+    1080,
+    1080
+  ],
+  "s2eu-perch": [
+    1000,
+    1000
+  ],
+  "s2eu-butterfly": [
+    1600,
+    1374
+  ],
+  "s2eu-tape": [
+    1600,
+    1600
+  ],
+  "s2eu-roof": [
+    1600,
+    1600
+  ],
+  "s2eu-cork": [
+    1200,
+    800
+  ],
+  "s2eu-unzipped": [
+    1200,
+    1200
+  ],
+  "s2eu-forest": [
+    1200,
+    1580
+  ],
+  "s2eu-cup": [
+    1194,
+    1194
+  ],
+  "s2eu-rocket": [
+    1600,
+    1600
+  ],
+  "s2eu-origami": [
+    1600,
+    1600
+  ],
+  "s2eu-shrink": [
+    1600,
+    1600
+  ],
+  "s2eu-speaker": [
+    1600,
+    1600
+  ],
+  "s2eu-dinner": [
+    1200,
+    1200
+  ],
+  "s2eu-sun": [
+    1600,
+    1600
+  ],
+  "s2eu-supoon": [
+    1194,
+    1194
+  ],
+  "s2eu-dachs": [
+    1215,
+    1600
+  ],
+  "s2eu-mitt": [
+    1200,
+    1200
+  ],
+  "s2eu-ticket": [
+    1600,
+    1600
+  ],
+  "s2eu-beetle": [
+    1200,
+    1200
+  ],
+  "s2eu-flisk": [
+    1194,
+    1194
+  ],
+  "s2eu-flower": [
+    1200,
+    1200
+  ],
+  "s2eu-moon": [
+    1600,
+    1600
+  ],
+  "s2eu-incense": [
+    1600,
+    1600
+  ],
+  "s2eu-pinball": [
+    1600,
+    1600
+  ],
+  "s2eu-valet": [
+    1200,
+    1200
+  ],
+  "s2eu-laundry": [
+    1600,
+    1600
+  ],
+  "s2jp-wobble-glass": [
+    1400,
+    1400
+  ],
+  "s2jp-cat-canvas": [
+    1200,
+    1200
+  ],
+  "s2jp-quilt-panda": [
+    1400,
+    1400
+  ],
+  "s2jp-festival-fish": [
+    1400,
+    1400
+  ],
+  "s2jp-treasure-case": [
+    1400,
+    1400
+  ],
+  "s2jp-cat-warmers": [
+    1400,
+    1400
+  ],
+  "s2jp-pet-ride": [
+    1400,
+    1400
+  ],
+  "s2jp-foam-mug": [
+    1400,
+    1400
+  ],
+  "s2jp-sunfish-nap": [
+    1400,
+    1400
+  ],
+  "s2jp-palm-bunny": [
+    1400,
+    1400
+  ],
+  "s2jp-paper-stage": [
+    1013,
+    1350
+  ],
+  "s2jp-strawberry-tent": [
+    1145,
+    607
+  ],
+  "s2jp-sauce-shore": [
+    1100,
+    1320
+  ],
+  "s2jp-match-incense": [
+    1400,
+    1400
+  ],
+  "s2jp-flower-painting": [
+    1100,
+    1320
+  ],
+  "s2jp-edo-travel": [
+    1400,
+    1400
+  ],
+  "s2jp-pocket-gallery": [
+    1100,
+    1320
+  ],
+  "s2jp-comb-barrette": [
+    1400,
+    1400
+  ],
+  "s2jp-cedar-seasons": [
+    1100,
+    1320
+  ],
+  "s2jp-mask-pouch": [
+    1400,
+    1400
+  ],
+  "s2jp-sleepy-umbrella": [
+    1400,
+    1400
+  ],
+  "s2jp-polar-clip": [
+    1400,
+    1400
+  ],
+  "s2jp-milk-can": [
+    1400,
+    1400
+  ],
+  "s2jp-paper-parrot": [
+    1100,
+    1320
+  ],
+  "s2jp-whale-bag": [
+    1200,
+    1200
+  ],
+  "s2jp-cocoa-pillow": [
+    1100,
+    1320
+  ],
+  "s2jp-cookie-toys": [
+    1100,
+    1320
+  ],
+  "s2jp-dumpling-purse": [
+    1100,
+    1320
+  ],
+  "s2jp-glove-loop": [
+    1400,
+    1400
+  ],
+  "s2jp-starfish-cake": [
+    1100,
+    1320
+  ],
+  "s2jp-excavation": [
+    1100,
+    1320
+  ],
+  "s2jp-knit-pads": [
+    1100,
+    1320
+  ],
+  "s2jp-whisker-charm": [
+    1100,
+    1320
   ]
 };

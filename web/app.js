@@ -64,6 +64,12 @@ function editionIndex() {
   return '<a class="topic-link" href="#topic/'+topic.id+'">'+(cover?'<img src="'+cover.image+'" width="56" height="56" alt="">':'')+
    '<span>'+topic.name+'<small>'+topic.picks.size+' 款</small></span></a>';
  }).join('')+'<a class="topic-link topic-award-link" href="#design360"><img src="'+awardWorks[0].image+'" width="56" height="56" alt=""><span>Design 360°<small>文创设计特辑</small></span></a>';
+ const socialPicks = [...topicMap.get('social').picks.values()];
+ $('#social-links').innerHTML = ['全部','Instagram','X','YouTube','Vimeo','Behance'].map(name => {
+  const scope=name==='全部'?'':name.toLowerCase();
+  const n=socialPicks.filter(p=>!scope || p.scope===scope).length;
+  return n ? '<a href="#topic/social'+(scope?'/'+scope:'')+'">'+name+'<small>'+n+'</small></a>' : '';
+ }).join('');
  const growth = [...topicMap.get('growth').picks.values()];
  $('#growth-links').innerHTML = [['','全部'],['series','累计披露'],['category','品类同比']].map(([scope,label]) => {
   const n = growth.filter(p=>!scope || p.scope===scope).length;
@@ -100,6 +106,12 @@ function syncEditionIndex() {
  else growthLink.removeAttribute('aria-current');
  growthLink.title = viewingGrowth ? '返回全库' : '查看趋势增长';
  growthLink.setAttribute('aria-label', viewingGrowth ? '退出趋势增长，查看全库' : '查看趋势增长');
+ const socialLinks=$('#social-links');
+ socialLinks.hidden=collection.topicKey!=='topic/social';
+ for (const link of socialLinks.children) {
+  if(link.hash.slice(1)===collection.key) link.setAttribute('aria-current','true');
+  else link.removeAttribute('aria-current');
+ }
  $('#growth-links').hidden=!viewingGrowth;
  for (const link of $('#growth-links').children) {
   if(link.hash.slice(1)===collection.key) link.setAttribute('aria-current','true');
@@ -129,10 +141,12 @@ function applyCollectionRoute(animate = false) {
  const topicKey = topic ? 'topic/'+topic.id : null;
  const holiday = topic?.id==='festive' && [...topic.picks.values()].some(p=>p.holiday===subcategory) ? holidayMap.get(subcategory) : null;
  const growthScope = topic?.id==='growth' && ['series','category'].includes(subcategory) && [...topic.picks.values()].some(pick=>pick.scope===subcategory) ? subcategory : '';
- const targetKey = growthScope ? topicKey+'/'+growthScope : week ? 'week/'+week.start : holiday ? topicKey+'/'+holiday.id : topicKey || 'catalog';
+ const socialScope = topic?.id==='social' && subcategory && [...topic.picks.values()].some(pick=>pick.scope===subcategory) ? subcategory : '';
+ const scope = socialScope || growthScope;
+ const targetKey = scope ? topicKey+'/'+scope : week ? 'week/'+week.start : holiday ? topicKey+'/'+holiday.id : topicKey || 'catalog';
  if (targetKey===collection.key && targetKey!=='catalog') return;
  const target = week || topic;
- const picks = topic && [...topic.picks.values()].filter(pick=>(!holiday || pick.holiday===holiday.id) && (!growthScope || pick.scope===growthScope));
+ const picks = topic && [...topic.picks.values()].filter(pick=>(!holiday || pick.holiday===holiday.id) && (!scope || pick.scope===scope));
  const pickIds = picks ? new Set(picks.map(pick=>pick.id)) : null;
  const next = target ? {
   key:targetKey, topicKey, items:catalogOrder.filter(product=>{
@@ -161,7 +175,7 @@ function applyCollectionRoute(animate = false) {
  const draw = () => {
   if (serial!==navigationSerial) return;
   render();
-  if (targetKey.startsWith('topic/growth') && animate && $('#collection-context').getBoundingClientRect().top<56)
+  if ((topic?.id==='growth' || topic?.id==='social') && animate && $('#collection-context').getBoundingClientRect().top<56)
     $('#collection-context').scrollIntoView({behavior:motion?'smooth':'instant',block:'start'});
   if (animate && motion && !list.hidden) {
    collectionTransition = list.animate([{opacity:.1},{opacity:1}], {duration:160,easing:'ease-out'});
@@ -325,6 +339,13 @@ function growthDetail(g) {
   '<div class="growth-values"><b>'+escapeText(g.value)+'</b><span>'+escapeText(g.period)+'</span></div>'+
   '<p>'+escapeText(g.explain)+'</p><div class="growth-references">'+sources+'</div></section>';
 }
+function socialDetail(s) {
+ if(!s) return '';
+ const link=(url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+escapeText(label)+' ↗</a>';
+ const action=['YouTube','Vimeo'].includes(s.network)?'观看视频':s.network==='Behance'?'查看项目':'查看帖子';
+ return '<section class="social-source"><h3>'+escapeText(s.network)+'</h3><p>'+escapeText(s.note)+'</p><div>'+
+  link(s.url,action)+(s.proof?link(s.proof,'核对引用页'):'')+'</div></section>';
+}
 function fillProduct(id){
  const p=byId.get(id),on=isSaved(id);const ref=p.originalImage || referenceImages[id];
  const issue = catalogueWeeks.find(week => week.picks.some(pick => pick.id===id && pick.note));
@@ -334,7 +355,7 @@ function fillProduct(id){
  const proof=p.proofUrl?'<a class="source-link" href="'+escapeText(p.proofUrl)+'" target="_blank" rel="noopener noreferrer">核对品牌公告</a>':'';
  const thinking=p.reviewedAt ? '<dt>选品理由</dt><dd>'+escapeText(p.selectionReason)+'</dd><dt>兜兜打样提案</dt><dd>'+escapeText(p.adaptation)+'</dd>' : '<dt>选品理由</dt><dd>'+escapeText(p.idea)+'</dd>';
  const photos='<span class="photo-caption">'+label+'</span>'+(ref?'<a class="original-download" href="'+ref+'" download="'+name+'－来源原图.webp">下载来源原图</a>':'');
- $('#dialog-content').innerHTML=head([p.channel,p.kind,p.status].filter(Boolean).join(' · '),true)+'<div class="detail-grid"><div class="detail-media"><img src="'+p.image+'" alt="'+name+'，'+label+'">'+photos+'</div><div class="detail-copy"><h2 id="dialog-title">'+name+'</h2><div class="p-tags">'+p.tags.map(tag=>'<span>'+escapeText(tag)+'</span>').join('')+'</div>'+growthDetail(p.growth)+'<div class="evidence"><span class="e-label">'+escapeText(p.metric)+'</span><strong>'+escapeText(p.value)+'</strong><p>'+escapeText(p.evidence)+'</p><small>来源采样 · '+observationDate(p)+'</small>'+proof+'</div><dl>'+editorialNote+thinking+'<dt>第一版怎么试</dt><dd>'+escapeText(p.sample)+'</dd></dl>'+
+ $('#dialog-content').innerHTML=head([p.channel,p.kind,p.status].filter(Boolean).join(' · '),true)+'<div class="detail-grid"><div class="detail-media"><img src="'+p.image+'" alt="'+name+'，'+label+'">'+photos+'</div><div class="detail-copy"><h2 id="dialog-title">'+name+'</h2><div class="p-tags">'+p.tags.map(tag=>'<span>'+escapeText(tag)+'</span>').join('')+'</div>'+growthDetail(p.growth)+'<div class="evidence"><span class="e-label">'+escapeText(p.metric)+'</span><strong>'+escapeText(p.value)+'</strong><p>'+escapeText(p.evidence)+'</p><small>来源采样 · '+observationDate(p)+'</small>'+proof+'</div>'+socialDetail(p.social)+'<dl>'+editorialNote+thinking+'<dt>第一版怎么试</dt><dd>'+escapeText(p.sample)+'</dd></dl>'+
  (p.sourceLocator?'<details class="source-guide"><summary>平台复核路径</summary><p>'+escapeText(p.sourceLocator)+'</p>'+(p.corroborationUrl?'<a class="source-link" href="'+escapeText(p.corroborationUrl)+'" target="_blank" rel="noopener noreferrer">查看作者作品页</a>':'')+'</details>':'')+
  (on?'<label class="note-label">我的打样笔记<textarea id="sample-note" placeholder="记录材质、尺寸或下次要试的做法" maxlength="2000">'+escapeText(saved[id])+'</textarea></label>':'')+
  '<div class="detail-actions"><button class="dark-btn" data-save="'+id+'" aria-pressed="'+on+'">'+icon(on?'check':'bookmark')+(on?'已加入选品夹':'加入选品夹')+'</button><a class="studio-detail-link" href="#studio/'+id+'">去工坊试样</a><a class="source-link" href="'+escapeText(p.url)+'" target="_blank" rel="noopener noreferrer" title="'+escapeText(p.source)+'">查看原始来源</a></div></div></div>';

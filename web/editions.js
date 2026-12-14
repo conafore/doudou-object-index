@@ -39,6 +39,9 @@ const holidayGroups = [
   {id:'lunar-new-year', name:'新春', description:'打开年礼，看看结构里藏了什么'}
 ];
 const catalogueTopics = [
+  {id:'new100', name:'本次上新', cover:'s2design-grin', description:'16 套大厂礼盒和 84 款趣味文创。点开看设计细节、兜兜改编思路和第一版怎么试。'},
+  {id:'gifts', name:'大厂礼盒', cover:'tech-nio-g318', description:'从蔚来的山形内托、携程的螺钿画框到大疆的金属箱。看材料怎么选、开盒顺序怎么排、拆完还能留下什么。'},
+  {id:'social', name:'海外社媒', cover:'s2jp-festival-fish', description:'从品牌、创作者和用户的帖子里找灵感。详情页列出单品、系列或创作过程的出处，历史互动数据保留原统计日期。'},
   {id:'growth', name:'趋势增长', cover:'cn-crown', description:'按单品或系列查看累计销量与出货量，按品类查看日本电商销售额同比。点开商品可核对时间和原始报告。'},
   {id:'prototype',name:'优先打样',cover:'select-puffer',description:'抽一张纸、拉一下钥匙、合上一本书。先用现成零件试这三个动作。'},
   {id:'museum',name:'文博巧思',cover:'cn-zaojing',description:'从凤冠和藻井到博物馆周边，看看设计师怎么把馆藏细节变成日常用品。'},
@@ -61,13 +64,15 @@ for (const p of products) {
   monday.setUTCDate(monday.getUTCDate()+6);
   if (!weeksByStart.has(start)) weeksByStart.set(start,{
     start, end:monday.toISOString().slice(0,10), edited:added, coverPicks:[], picks:[],
-    description:start==='2026-12-14' ? '绵羊随束口绳挤到一起，钥匙一挂孔雀就开屏。点开商品看兜兜怎么改、首样怎么试。' : '按首次收录日期查看本期保留的选品'
+    description:start==='2026-12-14' ? '杯底留下水印笑脸，月饼内托变成山景展台。点开商品看兜兜怎么改、首样怎么试。' : '按首次收录日期查看本期保留的选品'
   });
   const week=weeksByStart.get(start);
   if (added>week.edited) week.edited=added;
   week.coverPicks.push(p.id);
   week.picks.push({id:p.id, topic:p.topic});
   if (p.topic!=='museum' && ['shm-totem-bookmark','mplus-69045b4329cf2f','vam-butterfly-wings-enamel-pin-badge-171','vam-schiaparelli-tote','vam-morris-bird-charm'].includes(p.id)) week.picks.push({id:p.id,topic:'museum'});
+  if (p.batch==='studio-100') week.picks.push({id:p.id,topic:'new100'});
+  if (p.social) week.picks.push({id:p.id,topic:'social',scope:p.social.network.toLowerCase()});
   if (p.growth) week.picks.push({id:p.id,topic:'growth',scope:p.growth.scope});
   if (p.tags.includes('优先打样')) week.picks.push({id:p.id,topic:'prototype'});
   if (p.holiday) week.picks.push({id:p.id,topic:'festive',holiday:p.holiday});
