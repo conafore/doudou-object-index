@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-170808",
+    "name": "V&A · Neon florals A5 notebook - set of three",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 170808",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/neon-florals-a5-notebook---set-of-three-170808.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-170808.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-14",
+    "cataloguedAt": "2026-12-14"
+  },
+  {
+    "id": "vam-auto-171803",
+    "name": "V&A · Peacock neon A6 notebook",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171803",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/peacock-neon-a6-notebook-171803.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171803.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-14",
+    "cataloguedAt": "2026-12-14"
+  },
+  {
     "id": "s2design-grin",
     "name": "提起杯子留个水笑脸",
     "category": "餐厨茶饮",

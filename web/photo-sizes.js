@@ -799,5 +799,13 @@ const photoSizes = {
   "s2jp-whisker-charm": [
     1100,
     1320
+  ],
+  "vam-auto-170808": [
+    1200,
+    1200
+  ],
+  "vam-auto-171803": [
+    1200,
+    1200
   ]
 };

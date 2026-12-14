@@ -199,5 +199,7 @@ const photoTones = {
  "s2jp-starfish-cake": "scene",
  "s2jp-excavation": "scene",
  "s2jp-knit-pads": "scene",
- "s2jp-whisker-charm": "scene"
+ "s2jp-whisker-charm": "scene",
+ "vam-auto-170808": "packshot",
+ "vam-auto-171803": "packshot"
 };
