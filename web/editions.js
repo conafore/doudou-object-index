@@ -39,7 +39,11 @@ const holidayGroups = [
   {id:'lunar-new-year', name:'新春', description:'打开年礼，看看结构里藏了什么'}
 ];
 const catalogueTopics = [
+  {id:'growth', name:'趋势增长', cover:'cn-crown', description:'按单品或系列查看累计销量与出货量，按品类查看日本电商销售额同比。点开商品可核对时间和原始报告。'},
   {id:'prototype',name:'优先打样',cover:'select-puffer',description:'抽一张纸、拉一下钥匙、合上一本书。先用现成零件试这三个动作。'},
+  {id:'museum',name:'文博巧思',cover:'cn-zaojing',description:'从凤冠和藻井到博物馆周边，看看设计师怎么把馆藏细节变成日常用品。'},
+  {id:'travel',name:'收纳与出行',cover:'jp-baum',description:'行李分隔、颈枕收纳、车票抽拉，让出行少一点手忙脚乱。'},
+  {id:'maker',name:'手作与光影',cover:'paper-tune',description:'给纸带打孔、让阳光在房间里转动，亲手试一次才知道怎么玩。'},
   {id:'daily-play',name:'居家妙用',cover:'select-rabbit',description:'擦手、洗碗、回家挂钥匙，日常用品也有角色动作。'},
   {id:'paper-play',name:'纸品与桌面',cover:'select-sprout',description:'夹书、翻月和撕便签，让用过的痕迹成为设计的一部分。'},
   {id:'transform',name:'拆合与变形',cover:'select-ammonite',description:'折叠、拆开、翻转、重新拼合，一件小物有两种样子。'},
@@ -57,12 +61,14 @@ for (const p of products) {
   monday.setUTCDate(monday.getUTCDate()+6);
   if (!weeksByStart.has(start)) weeksByStart.set(start,{
     start, end:monday.toISOString().slice(0,10), edited:added, coverPicks:[], picks:[],
-    description:start==='2026-12-14' ? '抽纸像喷水、钥匙包会拉长、合上书长出一棵芽。点开单品查看兜兜改法和打样步骤。' : '按首次收录日期查看本期保留的选品'
+    description:start==='2026-12-14' ? '绵羊随束口绳挤到一起，钥匙一挂孔雀就开屏。点开商品看兜兜怎么改、首样怎么试。' : '按首次收录日期查看本期保留的选品'
   });
   const week=weeksByStart.get(start);
   if (added>week.edited) week.edited=added;
   week.coverPicks.push(p.id);
   week.picks.push({id:p.id, topic:p.topic});
+  if (p.topic!=='museum' && ['shm-totem-bookmark','mplus-69045b4329cf2f','vam-butterfly-wings-enamel-pin-badge-171','vam-schiaparelli-tote','vam-morris-bird-charm'].includes(p.id)) week.picks.push({id:p.id,topic:'museum'});
+  if (p.growth) week.picks.push({id:p.id,topic:'growth',scope:p.growth.scope});
   if (p.tags.includes('优先打样')) week.picks.push({id:p.id,topic:'prototype'});
   if (p.holiday) week.picks.push({id:p.id,topic:'festive',holiday:p.holiday});
 }

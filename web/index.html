@@ -105,6 +105,7 @@
     </section>
     <div id="collection-context" class="collection-context" hidden>
       <div><h2 id="collection-title"></h2><p id="collection-description"></p>
+        <nav id="growth-links" class="holiday-links" aria-label="增长依据" hidden></nav>
         <nav id="holiday-links" class="holiday-links" aria-label="节日筛选" hidden></nav>
       </div>
       <a class="collection-back" href="#catalog">查看全库</a>
@@ -116,13 +117,11 @@
             </button>
             <div id="result-count" aria-live="polite"></div>
           </div>
+          <nav class="collection-shortcuts" aria-label="精选专区">
+            <a href="#topic/growth" id="growth-link"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="m2 17 7-7 4 4 9-9m-7 0h7v7"/></svg>趋势增长</a>
+            <a href="#design360" class="award-shortcut" aria-label="Design 360° 文创设计特辑">Design 360°</a>
+          </nav>
           <div class="catalog-tools">
-        <div class="view-switch" role="group" aria-label="选品浏览方式">
-      <button type="button" data-view="grid" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="9" rx="1"/><rect x="4" y="16" width="6" height="4" rx="1"/><rect x="14" y="4" width="6" height="5" rx="1"/><rect x="14" y="12" width="6" height="8" rx="1"/></svg>瀑布流</button>
-      <button type="button" data-view="ring" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="5.4" transform="rotate(-22 12 12)"/><path d="m9 16 2 3 4-2-1.5-3z" fill="currentColor" stroke="none"/></svg>环览</button>
-      <button type="button" data-view="stack" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="5" width="10" height="14" rx="1.4" transform="rotate(8 13 12)"/><path d="M6 7H4.5L5 19l6 1"/></svg>叠放</button>
-
-    </div>
         <label class="search-box"><svg class="ic" aria-hidden="true"><use href="#i-search"></use></svg><input id="search" type="search" placeholder="搜索品名、材质或工艺" aria-label="搜索品名、材质或工艺"></label>
         <div class="filter-wrap">
           <button id="filter-button" class="filter-button" aria-controls="filter-panel" aria-haspopup="dialog" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-sliders-horizontal"></use></svg>筛选<span class="filter-on" hidden></span></button>
@@ -136,29 +135,6 @@
         <div class="categories" id="categories" role="group" aria-label="按品类筛选"></div>
       </aside>
       <div class="catalog-results" id="catalog-results">
-    <div id="showcase" class="showcase" hidden>
-      <div class="selection-info">
-        <p id="exhibit-type" class="exhibit-type"></p>
-        <h2 id="exhibit-name"></h2>
-        <div class="exhibit-metric"><span id="exhibit-metric"></span><strong id="exhibit-value"></strong></div>
-        <div class="exhibit-actions">
-          <button type="button" id="exhibit-details" class="dark-btn">选品详情</button>
-          <button type="button" id="exhibit-save" class="exhibit-save" aria-label="加入选品夹"><svg class="ic" aria-hidden="true"><use href="#i-bookmark"></use></svg></button>
-        </div>
-      </div>
-      <div id="gallery-stage" class="gallery-stage" tabindex="0" role="region" aria-roledescription="轮播" aria-label="商品卡片，使用左右方向键切换，回车查看详情"></div>
-      <div class="gallery-controls">
-        <button type="button" data-step="-1" aria-label="上一款"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
-        <span id="gallery-count" aria-live="polite"></span>
-        <button type="button" id="gallery-play" class="ring-play" data-paused="false" aria-label="暂停环览" hidden><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path class="pause-line" d="M6 4v10m6-10v10"/><path class="play-line" d="m6 4 8 5-8 5z"/></svg></button>
-        <button type="button" data-step="1" aria-label="下一款"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
-      </div>
-      <span class="gallery-hint">左右拖动翻看</span>
-    </div>
-    <section id="sample-index" class="sample-index" aria-label="快速定位样品" hidden>
-      <div class="index-heading"><h2>样品索引</h2><span id="index-count"></span></div>
-      <div class="index-track" id="index-track"></div>
-    </section>
     <div id="cards" class="grid"></div>
       </div>
     </div>

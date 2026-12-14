@@ -43,7 +43,8 @@ const posterPicks = [...Array.from(coverIds, id=>byId.get(id)).filter(Boolean),
 const setPosterItems = createCataloguePoster();
 const topicMap = new Map(catalogueTopics.map(topic => [topic.id, {...topic, picks: new Map()}]));
 const holidayMap = new Map(holidayGroups.map(holiday => [holiday.id, holiday]));
-const oldHolidayRoutes = new Map([
+const oldCollectionRoutes = new Map([
+ ['trends','topic/growth'], ['trends-title','topic/growth'],
  ['topic/christmas','topic/festive/christmas'],
  ['topic/spring-festival','topic/festive/lunar-new-year']
 ]);
@@ -63,6 +64,11 @@ function editionIndex() {
   return '<a class="topic-link" href="#topic/'+topic.id+'">'+(cover?'<img src="'+cover.image+'" width="56" height="56" alt="">':'')+
    '<span>'+topic.name+'<small>'+topic.picks.size+' 款</small></span></a>';
  }).join('')+'<a class="topic-link topic-award-link" href="#design360"><img src="'+awardWorks[0].image+'" width="56" height="56" alt=""><span>Design 360°<small>文创设计特辑</small></span></a>';
+ const growth = [...topicMap.get('growth').picks.values()];
+ $('#growth-links').innerHTML = [['','全部'],['series','累计披露'],['category','品类同比']].map(([scope,label]) => {
+  const n = growth.filter(p=>!scope || p.scope===scope).length;
+  return n ? '<a href="#topic/growth'+(scope?'/'+scope:'')+'">'+label+'<small>'+n+'</small></a>' : '';
+ }).join('');
  const time = $('#edition-updated');
  time.dateTime = latestEdition.edited;
  time.textContent = latestEdition.edited.replaceAll('-', '.');
@@ -87,6 +93,18 @@ function syncEditionIndex() {
  }
  const context = $('#collection-context');
  context.hidden = collection.key==='catalog';
+ const viewingGrowth = collection.topicKey==='topic/growth';
+ const growthLink=$('#growth-link');
+ growthLink.href = viewingGrowth ? '#catalog' : '#topic/growth';
+ if (viewingGrowth) growthLink.setAttribute('aria-current','true');
+ else growthLink.removeAttribute('aria-current');
+ growthLink.title = viewingGrowth ? '返回全库' : '查看趋势增长';
+ growthLink.setAttribute('aria-label', viewingGrowth ? '退出趋势增长，查看全库' : '查看趋势增长');
+ $('#growth-links').hidden=!viewingGrowth;
+ for (const link of $('#growth-links').children) {
+  if(link.hash.slice(1)===collection.key) link.setAttribute('aria-current','true');
+  else link.removeAttribute('aria-current');
+ }
  const holidayLinks = $('#holiday-links');
  holidayLinks.hidden = collection.topicKey!=='topic/festive';
  for (const anchor of holidayLinks.querySelectorAll('a')) {
@@ -102,7 +120,7 @@ let collectionTransition;
 let navigationSerial = 0;
 function applyCollectionRoute(animate = false) {
  const requestedKey = location.hash.slice(1) || 'catalog';
- const key = oldHolidayRoutes.get(requestedKey) || requestedKey;
+ const key = oldCollectionRoutes.get(requestedKey) || requestedKey;
  if (key!==requestedKey) history.replaceState(history.state,'','#'+key);
  if (key.startsWith('studio') || ['gallery','cover-title','trends','trends-title','design360','design360-title'].includes(key)) return;
  const [kind, identifier, subcategory] = key.split('/');
@@ -110,10 +128,11 @@ function applyCollectionRoute(animate = false) {
  const topic = kind==='topic' && topicMap.get(identifier);
  const topicKey = topic ? 'topic/'+topic.id : null;
  const holiday = topic?.id==='festive' && [...topic.picks.values()].some(p=>p.holiday===subcategory) ? holidayMap.get(subcategory) : null;
- const targetKey = week ? 'week/'+week.start : holiday ? topicKey+'/'+holiday.id : topicKey || 'catalog';
+ const growthScope = topic?.id==='growth' && ['series','category'].includes(subcategory) && [...topic.picks.values()].some(pick=>pick.scope===subcategory) ? subcategory : '';
+ const targetKey = growthScope ? topicKey+'/'+growthScope : week ? 'week/'+week.start : holiday ? topicKey+'/'+holiday.id : topicKey || 'catalog';
  if (targetKey===collection.key && targetKey!=='catalog') return;
  const target = week || topic;
- const picks = topic && [...topic.picks.values()].filter(pick=>!holiday || pick.holiday===holiday.id);
+ const picks = topic && [...topic.picks.values()].filter(pick=>(!holiday || pick.holiday===holiday.id) && (!growthScope || pick.scope===growthScope));
  const pickIds = picks ? new Set(picks.map(pick=>pick.id)) : null;
  const next = target ? {
   key:targetKey, topicKey, items:catalogOrder.filter(product=>{
@@ -123,7 +142,16 @@ function applyCollectionRoute(animate = false) {
   title:week ? weekRange(week)+' 周选' : holiday?.name || topic.name,
   description:holiday?.description || target.description
  } : {key:'catalog', items:catalogOrder};
- const list = $('#cards').hidden ? $('#showcase') : $('#cards');
+ if(topic?.id==='growth') {
+  next.items.sort((a,b) => {
+   const x=a.growth,y=b.growth;
+   if(x.scope!==y.scope) return x.scope==='series' ? -1 : 1;
+   return y.period.localeCompare(x.period, 'zh', {numeric:true}) || (x.scope==='category' ? parseFloat(y.value)-parseFloat(x.value) : 0);
+  });
+  if(growthScope==='series') next.description='按披露时间列出单款或系列的累计销量与出货量。各次披露为已跨过的数量门槛。';
+  if(growthScope==='category') next.description='Nint 对日本主要电商平台细分品类销售额的同比估算。每款是该品类的设计参考，单款销量未披露。';
+ }
+ const list = $('#cards');
  const serial = ++navigationSerial;
  collectionTransition?.cancel();
  if (targetKey!==collection.key) setPosterItems(target ? next.items : posterPicks);
@@ -133,7 +161,8 @@ function applyCollectionRoute(animate = false) {
  const draw = () => {
   if (serial!==navigationSerial) return;
   render();
-  if (!target) gallery.setMode('grid');
+  if (targetKey.startsWith('topic/growth') && animate && $('#collection-context').getBoundingClientRect().top<56)
+    $('#collection-context').scrollIntoView({behavior:motion?'smooth':'instant',block:'start'});
   if (animate && motion && !list.hidden) {
    collectionTransition = list.animate([{opacity:.1},{opacity:1}], {duration:160,easing:'ease-out'});
   }
@@ -174,7 +203,7 @@ function updateSavedControls(){
 }
 const normalize = value => value.toLowerCase().replace(/\s+/g,'');
 const searchTerms = new Map(products.map(product=>[
- product.id, normalize([product.name,product.keywords||'',product.idea,product.merchant||'',product.category,product.channel,product.kind,...product.tags,
+ product.id, normalize([product.name,product.growth?.label||'',product.growth?.scope==='series'?'累计披露':product.growth?'品类同比':'',product.keywords||'',product.idea,product.merchant||'',product.category,product.channel,product.kind,...product.tags,
   ...[...topicMap.values()].filter(topic=>topic.picks.has(product.id)).map(topic=>topic.name),
   holidayMap.get(topicMap.get('festive').picks.get(product.id)?.holiday)?.name || ''].join(' '))
 ]));
@@ -233,11 +262,11 @@ function card(product) {
  const tone = typeof photoTones !== 'undefined' && photoTones[id] === 'scene' ? ' is-scene' : ' is-packshot';
  return `<article class="card${wide?' card-wide':''}" data-id="${id}">
    <button class="card-main" data-product="${id}" aria-label="查看${name}的选品详情">
-     <span class="picture${tone}" style="--photo-frame:${frameRatio.toFixed(3)};view-transition-name:sample-${id}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}" loading="lazy" decoding="async"></span>
+     <span class="picture${tone}" style="--photo-frame:${frameRatio.toFixed(3)}"><img class="packshot" width="${width}" height="${height}" src="${image}" alt="${name}" loading="lazy" decoding="async"></span>
      <span class="card-text">
        <span class="card-name">${name}</span>
-       <span class="card-type">${category}<span aria-hidden="true">·</span>${channel}</span>
-       <span class="metric">${metric} <strong>${value}</strong></span>
+       <span class="card-type">${category}<span aria-hidden="true">·</span>${product.growth && collection.topicKey==='topic/growth' ? escapeText(product.growth.period.replace(/ 年 /, '.').split(' 月')[0]) : channel}</span>
+       ${product.growth ? '<span class="metric growth-metric">'+escapeText(product.growth.caption)+' <strong>'+escapeText(product.growth.value)+'</strong></span>' : '<span class="metric">'+metric+' <strong>'+value+'</strong></span>'}
      </span>
    </button>
    <button class="save-icon" data-save="${id}" type="button">${icon('bookmark')}</button>
@@ -259,7 +288,7 @@ function render(){
  $('#result-count').textContent=(collection.key==='catalog' && list.length===products.length ? '全库 ' : '')+list.length+' 款'+(period?' · '+weekRange(period):'')+
   (!allCategories ? ' · '+state.category : '');
  $('#cards').innerHTML=list.length?list.map(card).join(''):'<div class="empty"><div><strong>没有匹配的选品</strong><p>换个关键词，或清空筛选再试试</p><button data-action="reset">清空筛选</button></div></div>';
- gallery.setItems(list);
+ refreshGallery();
  $('.filter-on').hidden=state.channel==='全部'&&state.kind==='全部'&&state.period==='全部';
  updateSavedControls();
 }
@@ -289,6 +318,13 @@ function head(title,productHeader=false){
  const label=productHeader ? '<span>'+escapeText(title)+'</span>' : '<h2 id="dialog-title">'+escapeText(title)+'</h2>';
  return '<div class="dialog-head">'+label+'<button class="close-icon" data-action="close" type="button" aria-label="关闭">'+icon('x')+'</button></div>';
 }
+function growthDetail(g) {
+ if(!g) return '';
+ const sources=g.sources.map(([name,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+escapeText(url)+'">'+escapeText(name)+' ↗</a>').join('');
+ return '<section class="growth-proof"><h3>'+escapeText(g.label)+'</h3>'+
+  '<div class="growth-values"><b>'+escapeText(g.value)+'</b><span>'+escapeText(g.period)+'</span></div>'+
+  '<p>'+escapeText(g.explain)+'</p><div class="growth-references">'+sources+'</div></section>';
+}
 function fillProduct(id){
  const p=byId.get(id),on=isSaved(id);const ref=p.originalImage || referenceImages[id];
  const issue = catalogueWeeks.find(week => week.picks.some(pick => pick.id===id && pick.note));
@@ -298,7 +334,7 @@ function fillProduct(id){
  const proof=p.proofUrl?'<a class="source-link" href="'+escapeText(p.proofUrl)+'" target="_blank" rel="noopener noreferrer">核对品牌公告</a>':'';
  const thinking=p.reviewedAt ? '<dt>选品理由</dt><dd>'+escapeText(p.selectionReason)+'</dd><dt>兜兜打样提案</dt><dd>'+escapeText(p.adaptation)+'</dd>' : '<dt>选品理由</dt><dd>'+escapeText(p.idea)+'</dd>';
  const photos='<span class="photo-caption">'+label+'</span>'+(ref?'<a class="original-download" href="'+ref+'" download="'+name+'－来源原图.webp">下载来源原图</a>':'');
- $('#dialog-content').innerHTML=head([p.channel,p.kind,p.status].filter(Boolean).join(' · '),true)+'<div class="detail-grid"><div class="detail-media"><img src="'+p.image+'" alt="'+name+'，'+label+'">'+photos+'</div><div class="detail-copy"><h2 id="dialog-title">'+name+'</h2><div class="p-tags">'+p.tags.map(tag=>'<span>'+escapeText(tag)+'</span>').join('')+'</div><div class="evidence"><span class="e-label">'+escapeText(p.metric)+'</span><strong>'+escapeText(p.value)+'</strong><p>'+escapeText(p.evidence)+'</p><small>来源采样 · '+observationDate(p)+'</small>'+proof+'</div><dl>'+editorialNote+thinking+'<dt>第一版怎么试</dt><dd>'+escapeText(p.sample)+'</dd></dl>'+
+ $('#dialog-content').innerHTML=head([p.channel,p.kind,p.status].filter(Boolean).join(' · '),true)+'<div class="detail-grid"><div class="detail-media"><img src="'+p.image+'" alt="'+name+'，'+label+'">'+photos+'</div><div class="detail-copy"><h2 id="dialog-title">'+name+'</h2><div class="p-tags">'+p.tags.map(tag=>'<span>'+escapeText(tag)+'</span>').join('')+'</div>'+growthDetail(p.growth)+'<div class="evidence"><span class="e-label">'+escapeText(p.metric)+'</span><strong>'+escapeText(p.value)+'</strong><p>'+escapeText(p.evidence)+'</p><small>来源采样 · '+observationDate(p)+'</small>'+proof+'</div><dl>'+editorialNote+thinking+'<dt>第一版怎么试</dt><dd>'+escapeText(p.sample)+'</dd></dl>'+
  (p.sourceLocator?'<details class="source-guide"><summary>平台复核路径</summary><p>'+escapeText(p.sourceLocator)+'</p>'+(p.corroborationUrl?'<a class="source-link" href="'+escapeText(p.corroborationUrl)+'" target="_blank" rel="noopener noreferrer">查看作者作品页</a>':'')+'</details>':'')+
  (on?'<label class="note-label">我的打样笔记<textarea id="sample-note" placeholder="记录材质、尺寸或下次要试的做法" maxlength="2000">'+escapeText(saved[id])+'</textarea></label>':'')+
  '<div class="detail-actions"><button class="dark-btn" data-save="'+id+'" aria-pressed="'+on+'">'+icon(on?'check':'bookmark')+(on?'已加入选品夹':'加入选品夹')+'</button><a class="studio-detail-link" href="#studio/'+id+'">去工坊试样</a><a class="source-link" href="'+escapeText(p.url)+'" target="_blank" rel="noopener noreferrer" title="'+escapeText(p.source)+'">查看原始来源</a></div></div></div>';
@@ -308,7 +344,7 @@ function fillFolder(){
  const ids=Object.keys(saved);$('#dialog-content').innerHTML=head('我的选品夹')+'<div class="panel-pad">'+(ids.length?'<p class="folder-intro">已选 '+ids.length+' 款 · 选品和打样笔记保存在当前浏览器</p>'+ids.map(id=>{const p=byId.get(id);return '<div class="saved-row"><button class="saved-open" data-product="'+id+'"><img src="'+p.image+'" alt=""><span><span class="saved-name">'+p.name+'</span><span class="saved-meta">'+p.category+' · '+(saved[id]?'已有打样笔记':p.tags[0])+'</span></span></button><a class="studio-folder-link" href="#studio/'+id+'" aria-label="用'+p.name+'试样">试样</a><button class="close-icon" data-save="'+id+'" aria-label="移出选品夹 · '+p.name+'">'+icon('x')+'</button></div>'}).join('')+'<div class="folder-footer"><button class="dark-btn" data-action="export">'+icon('download')+'导出选品清单</button></div>':'<div class="empty folder-empty"><div>'+icon('bookmark')+'<p><strong>选品夹还是空的</strong></p><p>点商品图右上角的书签，把想打样的品留在这里</p><button data-action="browse">去选品</button></div></div>')+'</div>';
 }
 function fillSources(){
- $('#dialog-content').innerHTML=head('采集与溯源说明')+'<div class="panel-pad"><section class="source-block"><h3>实物与信号</h3><p>点开商品可查看原帖或品牌详情。有售罄、出货或社媒公告的款式会单列出处。历史商品沿用原采样日，新一轮复审保留原始口径。</p></section><section class="source-block"><h3>怎样读热度</h3><p>整帖点赞、平台收藏、认证评价、品牌畅销标识和系列出货量各有统计范围，不能当作单品实际销量。标明已售的商品卡也可能包含多个款式。</p></section><section class="source-block"><h3>从案例到打样</h3><p>参考图展示原作。「兜兜打样提案」和「第一版怎么试」是设计建议，仍需制作样品验证。</p></section></div>';
+ $('#dialog-content').innerHTML=head('采集与溯源说明')+'<div class="panel-pad"><section class="source-block"><h3>实物与信号</h3><p>点开商品可查看原帖或品牌详情。趋势增长标注了系列累计里程碑或品类同比估算，分开列出披露时间与统计范围。历史商品沿用原采样日，新一轮复审保留原始口径。</p></section><section class="source-block"><h3>怎样读热度</h3><p>整帖点赞、平台收藏、认证评价、品牌畅销标识和系列出货量各有统计范围，不能当作单品实际销量。标明已售的商品卡也可能包含多个款式。</p></section><section class="source-block"><h3>从案例到打样</h3><p>参考图展示原作。「兜兜打样提案」和「第一版怎么试」是设计建议，仍需制作样品验证。</p></section></div>';
 }
 function fillStandards(){
  $('#dialog-content').innerHTML=head('选品准入标准')+'<div class="panel-pad"><section class="source-block"><h3>01 · 先看使用动作</h3><p>抽纸像喷水、合上书长出叶子。造型要能解释用法，或让一个熟悉的动作变得出人意料。普通贴图、同款换色和相似结构从严取舍。</p></section><section class="source-block"><h3>02 · 能做出自己的版本</h3><p>每件优品都要能说出兜兜怎样参与使用，第一版用什么做、先测哪一步。只借鉴结构和交互，图形与故事重新设计。</p></section><section class="source-block"><h3>03 · 看得清，查得到</h3><p>核对同一原帖或商品页的实物、原图与出处。优先清晰白底图，展示动作时保留干净的原场景。纯动画概念、模糊截图或来源不匹配的款式暂缓入选。</p></section><section class="source-block"><h3>04 · 分清市场信号</h3><p>分别标记商品销售、品牌披露、收藏和整帖互动。有独特玩法但缺少销量依据的产品，只按结构参考判断。</p></section></div>';
@@ -396,10 +432,7 @@ document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&!$('#filter-panel').hidden&&!$('#dialog').open){closeFilter(true);return}
  if(e.key==='/'&&!$('#catalog').hidden&&!$('#selection-view').hidden&&!$('#dialog').open&&!e.ctrlKey&&!e.metaKey&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus()}
 });
-const gallery = createSampleGallery({
- open: (id,trigger) => showModal(id,trigger),
- sync: updateSavedControls,
-});
+const refreshGallery = createSampleGallery($('#cards'));
 window.addEventListener('storage',e=>{if(e.key!==dbKey)return;saved=readSaved();updateSavedControls();if(state.modal==='folder')fillFolder();else if(byId.has(state.modal)&&document.activeElement.id!=='sample-note')fillProduct(state.modal)});
 $('#catalog-total').textContent = products.length;
 mountCover(products);
@@ -407,7 +440,7 @@ setPosterItems(posterPicks);
 editionIndex();
 mountEditionCarousel();
 syncEditionIndex();
-if (/^#(?:topic|week)\//.test(location.hash)) applyCollectionRoute();
+if (/^#(?:(?:topic|week)\/|trends(?:-title)?$)/.test(location.hash)) applyCollectionRoute();
 if (!$('#cards').children.length) render();
 window.addEventListener('hashchange',()=>applyCollectionRoute(true));
 

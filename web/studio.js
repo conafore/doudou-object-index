@@ -265,7 +265,7 @@
   }
   function route() {
     if (location.hash === '#trends' || location.hash === '#trends-title') {
-      history.replaceState(history.state, '', '#catalog');
+      history.replaceState(history.state, '', '#topic/growth');
     }
     const match = location.hash.match(/^#studio(?:\/([\w-]+))?$/);
     if (match) { enterStudio(match[1]); return; }

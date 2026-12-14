@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T07:51:34.178Z",
+  "updatedAt": "2026-12-14T08:26:18.534Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -26,13 +26,92 @@
     {
       "id": "3d-print",
       "name": "先锋造物"
+    },
+    {
+      "id": "travel",
+      "name": "收纳与出行"
+    },
+    {
+      "id": "maker",
+      "name": "手作与光影"
+    },
+    {
+      "id": "museum",
+      "name": "文博巧思"
     }
   ],
-  "totalCuratedPool": 33,
+  "totalCuratedPool": 100,
   "newlyAddedToday": [
+    "jp-flock",
+    "fun-peacock",
+    "paper-kyoto",
+    "cn-crown",
     "select-puffer",
     "select-ufo-cat",
     "select-sprout",
+    "jp-travel-fold",
+    "fun-baitong-spice-jar-spoon-0-25-l",
+    "paper-bloom",
+    "jp-baum",
+    "paper-tune",
+    "jp-part-sea",
+    "fun-log-squirrel-plant-pot",
+    "paper-dunks",
+    "cn-zaojing",
+    "fun-charlotte-cat-scissors",
+    "paper-legs",
+    "jp-five-years",
+    "jp-shear",
+    "fun-egguins",
+    "paper-pixel",
+    "jp-wok",
+    "paper-tree",
+    "jp-tofu-socks",
+    "fun-magneticats",
+    "jp-keepsake",
+    "fun-malai-uba-aromatic-key-chain",
+    "paper-sticker",
+    "jp-prawn",
+    "fun-ramen-doodles",
+    "jp-clay",
+    "fun-dustache",
+    "paper-calendar",
+    "jp-glass-bell",
+    "fun-baitong-box-0-3l-0-6l",
+    "paper-puppy",
+    "fun-mini-sparrow-key-ring",
+    "paper-beetle",
+    "jp-bath-net",
+    "fun-bloom",
+    "paper-hourglass",
+    "jp-cling",
+    "fun-trip-wires",
+    "paper-snack",
+    "jp-penguin",
+    "fun-dock",
+    "paper-rainbow",
+    "jp-trophy",
+    "fun-filing-saucer",
+    "paper-catpaw",
+    "jp-dive-pass",
+    "fun-the-daily-mood",
+    "paper-waiter",
+    "jp-kelp",
+    "fun-windmill",
+    "paper-receipt",
+    "jp-swing",
+    "fun-acorn-toothpick-holder",
+    "paper-spiral",
+    "jp-cap-crab",
+    "fun-save-turtle-soap-tray",
+    "paper-orbit",
+    "jp-split",
+    "fun-banana-stand",
+    "paper-torch",
+    "jp-horn",
+    "fun-cactus-doorstop",
+    "paper-woodpecker",
+    "jp-gelato",
     "select-rabbit",
     "select-twinkle",
     "select-dumpster",
@@ -48,6 +127,66 @@
     "select-puni-stand"
   ],
   "leads": [
+    {
+      "id": "curated-jp-flock",
+      "productId": "jp-flock",
+      "title": "一拉集合绵羊束口袋",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/youmore/318296.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "267 次"
+      }
+    },
+    {
+      "id": "curated-fun-peacock",
+      "productId": "fun-peacock",
+      "title": "挂钥匙就开屏的孔雀",
+      "channel": "品牌官网",
+      "category": "玄关用品",
+      "url": "https://qualydesign.com/thailand/shop/key-holder/peacock/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "负重开屏"
+      }
+    },
+    {
+      "id": "curated-paper-kyoto",
+      "productId": "paper-kyoto",
+      "title": "撕页成景的京都纸雕便笺",
+      "channel": "设计商店",
+      "category": "纸品阅读",
+      "url": "https://www.ito-ya.co.jp/item/45897393300851.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "建筑纸雕"
+      }
+    },
+    {
+      "id": "curated-cn-crown",
+      "productId": "cn-crown",
+      "title": "国博九龙九凤冠冰箱贴",
+      "channel": "博物馆官网",
+      "category": "磁吸小物",
+      "url": "https://www.chnmuseum.cn/zx/gbxw/202602/t20260228_278220.shtml",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "材料对照",
+        "value": "木质与金属"
+      }
+    },
     {
       "id": "curated-select-puffer",
       "productId": "select-puffer",
@@ -91,6 +230,951 @@
       "signal": {
         "label": "官网标识",
         "value": "畅销款"
+      }
+    },
+    {
+      "id": "curated-jp-travel-fold",
+      "productId": "jp-travel-fold",
+      "title": "手风琴旅行压缩包",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/kraso/765769.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "5,293 次"
+      }
+    },
+    {
+      "id": "curated-fun-baitong-spice-jar-spoon-0-25-l",
+      "productId": "fun-baitong-spice-jar-spoon-0-25-l",
+      "title": "松鼠提盖连勺调味罐",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://qualydesign.com/thailand/shop/container/baitong-spice-jar-spoon-0-25-l/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "实物结构",
+        "value": "提盖带勺"
+      }
+    },
+    {
+      "id": "curated-paper-bloom",
+      "productId": "paper-bloom",
+      "title": "把铅笔屑变花瓣的卷笔刀",
+      "channel": "品牌官网",
+      "category": "书写工具",
+      "url": "https://kikkerland.com/products/flower-pot-pencil-sharpener",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "笔屑成花"
+      }
+    },
+    {
+      "id": "curated-jp-baum",
+      "productId": "jp-baum",
+      "title": "少一块年轮蛋糕颈枕",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/youmore/319617.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,281 次"
+      }
+    },
+    {
+      "id": "curated-paper-tune",
+      "productId": "paper-tune",
+      "title": "打孔小纸条手摇音乐盒",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://kikkerland.com/products/make-your-own-music-box-kit",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "实物结构",
+        "value": "打孔编曲"
+      }
+    },
+    {
+      "id": "curated-jp-part-sea",
+      "productId": "jp-part-sea",
+      "title": "拉开就分海的收纳包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/youmore/330739.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "121 次"
+      }
+    },
+    {
+      "id": "curated-fun-log-squirrel-plant-pot",
+      "productId": "fun-log-squirrel-plant-pot",
+      "title": "树洞松鼠水位花盆",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://qualydesign.com/thailand/shop/all-products/log-squirrel-plant-pot/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "水位联动"
+      }
+    },
+    {
+      "id": "curated-paper-dunks",
+      "productId": "paper-dunks",
+      "title": "废便签投篮笔座",
+      "channel": "品牌官网",
+      "category": "桌面办公",
+      "url": "https://kikkerland.com/products/desktop-dunks",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "投篮收纳"
+      }
+    },
+    {
+      "id": "curated-cn-zaojing",
+      "productId": "cn-zaojing",
+      "title": "天宫藻井五层夜光冰箱贴",
+      "channel": "实物报道",
+      "category": "磁吸小物",
+      "url": "https://m.bjnews.com.cn/detail/1761205551129118.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "museum",
+      "signal": {
+        "label": "实物结构",
+        "value": "五层解构"
+      }
+    },
+    {
+      "id": "curated-fun-charlotte-cat-scissors",
+      "productId": "fun-charlotte-cat-scissors",
+      "title": "剪刀变猫耳收纳座",
+      "channel": "品牌官网",
+      "category": "桌面办公",
+      "url": "https://qualydesign.com/thailand/shop/everyday-essentials/charlotte-cat-scissors/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "嵌入成形"
+      }
+    },
+    {
+      "id": "curated-paper-legs",
+      "productId": "paper-legs",
+      "title": "穿鞋坐稳的两脚笔袋",
+      "channel": "设计商店",
+      "category": "桌面收纳",
+      "url": "https://yosekastationery.com/products/sun-star-dasoku-pen-case",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "双脚支撑"
+      }
+    },
+    {
+      "id": "curated-jp-five-years",
+      "productId": "jp-five-years",
+      "title": "Hobonichi 五年同日手账",
+      "channel": "品牌官网",
+      "category": "纸品阅读",
+      "url": "https://www.1101.com/store/techo/ja/5year/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "内页结构",
+        "value": "五年同页"
+      }
+    },
+    {
+      "id": "curated-jp-shear",
+      "productId": "jp-shear",
+      "title": "一拉剪羊毛玩偶",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://www.felissimo.co.jp/youmore/395348.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "官网收藏",
+        "value": "3,650 次"
+      }
+    },
+    {
+      "id": "curated-fun-egguins",
+      "productId": "fun-egguins",
+      "title": "围成一圈的企鹅蛋架",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://peleg-design.com/products/egguins",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "实物结构",
+        "value": "嵌入提取"
+      }
+    },
+    {
+      "id": "curated-paper-pixel",
+      "productId": "paper-pixel",
+      "title": "方形笔头的像素画笔",
+      "channel": "设计商店",
+      "category": "书写工具",
+      "url": "https://yosekastationery.com/products/sun-star-dot-e-pen-square-marker",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "双头画笔"
+      }
+    },
+    {
+      "id": "curated-jp-wok",
+      "productId": "jp-wok",
+      "title": "颠锅炒饭纸艺吊饰",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://www.felissimo.co.jp/youmore/716849.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "官网收藏",
+        "value": "181 次"
+      }
+    },
+    {
+      "id": "curated-paper-tree",
+      "productId": "paper-tree",
+      "title": "树冠慢慢填满的存钱罐",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://kikkerland.com/products/money-tree-bank",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "透明树冠"
+      }
+    },
+    {
+      "id": "curated-jp-tofu-socks",
+      "productId": "jp-tofu-socks",
+      "title": "装满馅料的福袋袜",
+      "channel": "品牌官网",
+      "category": "礼盒包装",
+      "url": "https://www.felissimo.co.jp/youmore/420059.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "官网收藏",
+        "value": "396 次"
+      }
+    },
+    {
+      "id": "curated-fun-magneticats",
+      "productId": "fun-magneticats",
+      "title": "扑纸小猫双磁冰箱贴",
+      "channel": "品牌官网",
+      "category": "磁吸小物",
+      "url": "https://www.genuinefred.com/products/magneticats",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "实物结构",
+        "value": "双点磁吸"
+      }
+    },
+    {
+      "id": "curated-jp-keepsake",
+      "productId": "jp-keepsake",
+      "title": "把猫毛变成宝石的吊坠",
+      "channel": "品牌官网",
+      "category": "穿搭配饰",
+      "url": "https://www.felissimo.co.jp/nekobu/603288.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "9,630 次"
+      }
+    },
+    {
+      "id": "curated-fun-malai-uba-aromatic-key-chain",
+      "productId": "fun-malai-uba-aromatic-key-chain",
+      "title": "泰式花环香氛挂坠",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://qualydesign.com/thailand/shop/everyday-essentials/malai-uba-aromatic-key-chain/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "实物结构",
+        "value": "香片藏芯"
+      }
+    },
+    {
+      "id": "curated-paper-sticker",
+      "productId": "paper-sticker",
+      "title": "能翻页的迷你贴纸夹挂件",
+      "channel": "设计商店",
+      "category": "包袋挂件",
+      "url": "https://yosekastationery.com/products/world-craft-mini-sticker-book-charm",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "实物结构",
+        "value": "六页收纳"
+      }
+    },
+    {
+      "id": "curated-jp-prawn",
+      "productId": "jp-prawn",
+      "title": "套上就炸好的虾尾折伞",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/youmore/308505.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,952 次"
+      }
+    },
+    {
+      "id": "curated-fun-ramen-doodles",
+      "productId": "fun-ramen-doodles",
+      "title": "拉面碗削笔器和面饼橡皮",
+      "channel": "品牌官网",
+      "category": "书写工具",
+      "url": "https://www.genuinefred.com/products/ramen-doodles",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "可拆套装"
+      }
+    },
+    {
+      "id": "curated-jp-clay",
+      "productId": "jp-clay",
+      "title": "会牵手的史前陶偶",
+      "channel": "品牌官网",
+      "category": "磁吸小物",
+      "url": "https://www.felissimo.co.jp/youmore/432228.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "官网收藏",
+        "value": "567 次"
+      }
+    },
+    {
+      "id": "curated-fun-dustache",
+      "productId": "fun-dustache",
+      "title": "胡子先生桌面扫把簸箕",
+      "channel": "品牌官网",
+      "category": "卫浴清洁",
+      "url": "https://peleg-design.com/products/dustache",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "收拢变脸"
+      }
+    },
+    {
+      "id": "curated-paper-calendar",
+      "productId": "paper-calendar",
+      "title": "可拼排的万年月历章",
+      "channel": "设计商店",
+      "category": "纸品阅读",
+      "url": "https://yosekastationery.com/products/shachihata-perpetual-calendar-stamp-english",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "拼接印章 · 月历"
+      }
+    },
+    {
+      "id": "curated-jp-glass-bell",
+      "productId": "jp-glass-bell",
+      "title": "津轻玻璃风铃伞",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/youmore/382930.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "3,886 次"
+      }
+    },
+    {
+      "id": "curated-fun-baitong-box-0-3l-0-6l",
+      "productId": "fun-baitong-box-0-3l-0-6l",
+      "title": "松鼠提钮造型小物盒",
+      "channel": "品牌官网",
+      "category": "桌面收纳",
+      "url": "https://qualydesign.com/thailand/shop/container/baitong-box-0-3l-0-6l/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "造型小物盒 · 开盖"
+      }
+    },
+    {
+      "id": "curated-paper-puppy",
+      "productId": "paper-puppy",
+      "title": "咬住笔杆的小狗书夹",
+      "channel": "品牌官网",
+      "category": "纸品阅读",
+      "url": "https://kikkerland.com/products/pen-pup",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "书夹笔环"
+      }
+    },
+    {
+      "id": "curated-fun-mini-sparrow-key-ring",
+      "productId": "fun-mini-sparrow-key-ring",
+      "title": "归巢小鸟口哨钥匙圈",
+      "channel": "品牌官网",
+      "category": "玄关用品",
+      "url": "https://qualydesign.com/thailand/shop/key-holder/mini-sparrow-key-ring/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "插入归巢"
+      }
+    },
+    {
+      "id": "curated-paper-beetle",
+      "productId": "paper-beetle",
+      "title": "一笔三线甲虫角荧光笔",
+      "channel": "设计商店",
+      "category": "书写工具",
+      "url": "https://yosekastationery.com/products/kokuyo-beetle-tip-3way-highlighter-pen-yellow",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "一笔三线"
+      }
+    },
+    {
+      "id": "curated-jp-bath-net",
+      "productId": "jp-bath-net",
+      "title": "肥皂盒旅行洗衣包",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/youmore/437980.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "3,116 次"
+      }
+    },
+    {
+      "id": "curated-fun-bloom",
+      "productId": "fun-bloom",
+      "title": "一拧开花餐巾托",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://peleg-design.com/products/bloom",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "实物结构",
+        "value": "旋出花朵"
+      }
+    },
+    {
+      "id": "curated-paper-hourglass",
+      "productId": "paper-hourglass",
+      "title": "会生长尖峰的磁力沙漏",
+      "channel": "品牌官网",
+      "category": "居家陈设",
+      "url": "https://kikkerland.com/products/magnetic-hourglass",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "磁力塑形"
+      }
+    },
+    {
+      "id": "curated-jp-cling",
+      "productId": "jp-cling",
+      "title": "抱紧包带的熊猫幼崽包",
+      "channel": "品牌官网",
+      "category": "包袋挂件",
+      "url": "https://www.felissimo.co.jp/youmore/653566.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "6,138 次"
+      }
+    },
+    {
+      "id": "curated-fun-trip-wires",
+      "productId": "fun-trip-wires",
+      "title": "双头蘑菇绕线带",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.genuinefred.com/products/trip-wires",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "实物结构",
+        "value": "理线 · 扭转"
+      }
+    },
+    {
+      "id": "curated-paper-snack",
+      "productId": "paper-snack",
+      "title": "猫咪抱零食桌立便签",
+      "channel": "设计商店",
+      "category": "纸品阅读",
+      "url": "https://yosekastationery.com/products/standing-sticky-note-animal-treat",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "便签 · 折纸支架"
+      }
+    },
+    {
+      "id": "curated-jp-penguin",
+      "productId": "jp-penguin",
+      "title": "把幼崽收进怀里的企鹅毯",
+      "channel": "品牌官网",
+      "category": "居家织物",
+      "url": "https://www.felissimo.co.jp/youmore/343037.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,779 次"
+      }
+    },
+    {
+      "id": "curated-fun-dock",
+      "productId": "fun-dock",
+      "title": "Dock 错层餐具沥水架",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://us.josephjoseph.com/products/dock-cutlery-drainer-gray",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "实物结构",
+        "value": "错层沥水"
+      }
+    },
+    {
+      "id": "curated-paper-rainbow",
+      "productId": "paper-rainbow",
+      "title": "太阳能旋转彩虹窗饰",
+      "channel": "品牌官网",
+      "category": "光影玩具",
+      "url": "https://kikkerland.com/products/solar-powered-rainbowmaker",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "实物结构",
+        "value": "太阳能折光"
+      }
+    },
+    {
+      "id": "curated-jp-trophy",
+      "productId": "jp-trophy",
+      "title": "喝一口就夺冠的水瓶套",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://www.felissimo.co.jp/youmore/748349.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "官网收藏",
+        "value": "146 次"
+      }
+    },
+    {
+      "id": "curated-fun-filing-saucer",
+      "productId": "fun-filing-saucer",
+      "title": "飞碟吸奶牛回形针座",
+      "channel": "品牌官网",
+      "category": "桌面办公",
+      "url": "https://www.genuinefred.com/products/filing-saucer",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "磁力吸附"
+      }
+    },
+    {
+      "id": "curated-paper-catpaw",
+      "productId": "paper-catpaw",
+      "title": "扒住页边的磁吸猫爪书签",
+      "channel": "品牌官网",
+      "category": "纸品阅读",
+      "url": "https://kikkerland.com/products/magnetic-cat-paw-bookmarks",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "磁吸 · 书签"
+      }
+    },
+    {
+      "id": "curated-jp-dive-pass",
+      "productId": "jp-dive-pass",
+      "title": "北极熊跳水交通卡套",
+      "channel": "品牌官网",
+      "category": "通勤旅行",
+      "url": "https://www.felissimo.co.jp/youmore/381898.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "travel",
+      "signal": {
+        "label": "官网收藏",
+        "value": "1,179 次"
+      }
+    },
+    {
+      "id": "curated-fun-the-daily-mood",
+      "productId": "fun-the-daily-mood",
+      "title": "47 种心情桌面翻牌",
+      "channel": "品牌官网",
+      "category": "桌面办公",
+      "url": "https://www.genuinefred.com/products/the-daily-mood",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "工位状态 · 双面翻页"
+      }
+    },
+    {
+      "id": "curated-paper-waiter",
+      "productId": "paper-waiter",
+      "title": "摇摇晃晃的托盘平衡木",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://kikkerland.com/products/stacking-game-dont-tip-the-waiter",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "实物结构",
+        "value": "配重平衡"
+      }
+    },
+    {
+      "id": "curated-jp-kelp",
+      "productId": "jp-kelp",
+      "title": "沾水变深的海带毛巾",
+      "channel": "品牌官网",
+      "category": "卫浴清洁",
+      "url": "https://www.felissimo.co.jp/youmore/341046.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "351 次"
+      }
+    },
+    {
+      "id": "curated-fun-windmill",
+      "productId": "fun-windmill",
+      "title": "挂上就转的风车衣钩",
+      "channel": "品牌官网",
+      "category": "玄关用品",
+      "url": "https://qualydesign.com/thailand/shop/wall-organization/windmill/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "挂重旋转"
+      }
+    },
+    {
+      "id": "curated-paper-receipt",
+      "productId": "paper-receipt",
+      "title": "冰箱上的磁吸卷纸便签座",
+      "channel": "品牌官网",
+      "category": "磁吸小物",
+      "url": "https://kikkerland.com/products/inkerie-magnetic-note-roller",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "实物结构",
+        "value": "卷纸磁贴"
+      }
+    },
+    {
+      "id": "curated-jp-swing",
+      "productId": "jp-swing",
+      "title": "脚踝上的鹦鹉秋千袜",
+      "channel": "品牌官网",
+      "category": "穿搭配饰",
+      "url": "https://www.felissimo.co.jp/youmore/422474.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "artist-ip",
+      "signal": {
+        "label": "官网收藏",
+        "value": "278 次"
+      }
+    },
+    {
+      "id": "curated-fun-acorn-toothpick-holder",
+      "productId": "fun-acorn-toothpick-holder",
+      "title": "橡果吐签罐",
+      "channel": "品牌官网",
+      "category": "餐厨茶饮",
+      "url": "https://qualydesign.com/thailand/shop/everyday-essentials/acorn-toothpick-holder/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "tea-brand",
+      "signal": {
+        "label": "实物结构",
+        "value": "倒置出签"
+      }
+    },
+    {
+      "id": "curated-paper-spiral",
+      "productId": "paper-spiral",
+      "title": "随身齿轮万花尺绘图套装",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://kikkerland.com/products/spiral-doodle-kit",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "实物结构",
+        "value": "齿轮绘图"
+      }
+    },
+    {
+      "id": "curated-jp-cap-crab",
+      "productId": "jp-cap-crab",
+      "title": "一秒换壳的背壳蟹",
+      "channel": "品牌官网",
+      "category": "磁吸小物",
+      "url": "https://www.felissimo.co.jp/youmore/716717.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "官网收藏",
+        "value": "424 次"
+      }
+    },
+    {
+      "id": "curated-fun-save-turtle-soap-tray",
+      "productId": "fun-save-turtle-soap-tray",
+      "title": "海龟背壳沥水皂托",
+      "channel": "品牌官网",
+      "category": "卫浴清洁",
+      "url": "https://qualydesign.com/thailand/shop/all-products/save-turtle-soap-tray/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "倾斜导水"
+      }
+    },
+    {
+      "id": "curated-paper-orbit",
+      "productId": "paper-orbit",
+      "title": "旋转查日期的五十年纸镇",
+      "channel": "品牌官网",
+      "category": "桌面办公",
+      "url": "https://kikkerland.com/products/50-year-calendar-paperweight",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "转盘查日"
+      }
+    },
+    {
+      "id": "curated-jp-split",
+      "productId": "jp-split",
+      "title": "一分为三的涡虫拉链包",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://www.felissimo.co.jp/youmore/721069.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "官网收藏",
+        "value": "681 次"
+      }
+    },
+    {
+      "id": "curated-fun-banana-stand",
+      "productId": "fun-banana-stand",
+      "title": "香蕉皮手机支架",
+      "channel": "品牌官网",
+      "category": "桌面收纳",
+      "url": "https://www.genuinefred.com/products/banana-stand",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "手机支架 · 防滑"
+      }
+    },
+    {
+      "id": "curated-paper-torch",
+      "productId": "paper-torch",
+      "title": "转盘换画的故事投影手电",
+      "channel": "品牌官网",
+      "category": "光影玩具",
+      "url": "https://kikkerland.com/products/storybook-flashlight",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "实物结构",
+        "value": "投影 · 光影"
+      }
+    },
+    {
+      "id": "curated-jp-horn",
+      "productId": "jp-horn",
+      "title": "一卷长羊角的干发巾",
+      "channel": "品牌官网",
+      "category": "卫浴清洁",
+      "url": "https://www.felissimo.co.jp/youmore/444787.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "官网收藏",
+        "value": "148 次"
+      }
+    },
+    {
+      "id": "curated-fun-cactus-doorstop",
+      "productId": "fun-cactus-doorstop",
+      "title": "仙人掌长柄门挡",
+      "channel": "品牌官网",
+      "category": "玄关用品",
+      "url": "https://qualydesign.com/thailand/shop/everyday-essentials/cactus-doorstop/",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "daily-play",
+      "signal": {
+        "label": "实物结构",
+        "value": "长柄 · 门挡"
+      }
+    },
+    {
+      "id": "curated-paper-woodpecker",
+      "productId": "paper-woodpecker",
+      "title": "拼出树干和啄木鸟的立体拼图",
+      "channel": "品牌官网",
+      "category": "手作拼装",
+      "url": "https://kikkerland.com/products/woodpecker-3d-puzzle",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "maker",
+      "signal": {
+        "label": "实物结构",
+        "value": "立体拼图"
+      }
+    },
+    {
+      "id": "curated-jp-gelato",
+      "productId": "jp-gelato",
+      "title": "一勺冰淇淋凉感毯",
+      "channel": "品牌官网",
+      "category": "礼盒包装",
+      "url": "https://www.felissimo.co.jp/youmore/420089.html",
+      "observedAt": "2026-12-14",
+      "status": "已入库",
+      "topic": "transform",
+      "signal": {
+        "label": "官网收藏",
+        "value": "182 次"
       }
     },
     {
@@ -158,7 +1242,7 @@
       "productId": "select-fuji-eraser",
       "title": "越擦越像雪山的橡皮",
       "channel": "品牌官网",
-      "category": "纸品阅读",
+      "category": "书写工具",
       "url": "https://bungu.plus.co.jp/product/correct/eraser/air-in_fujisan/",
       "observedAt": "2026-12-14",
       "status": "已入库",
@@ -225,7 +1309,7 @@
       "topic": "transform",
       "signal": {
         "label": "全系列出货",
-        "value": "超 1,400 万个"
+        "value": "超 1,700 万个"
       }
     },
     {
