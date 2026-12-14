@@ -4,130 +4,66 @@ function observationDate(product) {
   return product.observedAt || '2026-12-01';
 }
 
-const byCatalogId = new Map(products.map(p => [p.id, p]));
-const keepExisting = ids => ids.filter(id => byCatalogId.has(id));
-
+// Keep an archived source out of this edition if a later import gives it an automatic ID.
+// A fresh editorial review can explicitly readmit it. This does not change the collector.
+const retiredImports = new Set([
+  'vam-auto-144079', 'vam-auto-149034', 'vam-auto-159183', 'vam-auto-159185',
+  'vam-auto-159187', 'vam-auto-159188', 'vam-auto-159189', 'vam-auto-162145',
+  'vam-auto-162233', 'vam-auto-164098', 'vam-auto-167530', 'vam-auto-169326',
+  'vam-auto-169340', 'vam-auto-169341', 'vam-auto-169342', 'vam-auto-170172',
+  'vam-auto-170175', 'vam-auto-170774', 'vam-auto-170808', 'vam-auto-170914',
+  'vam-auto-170953', 'vam-auto-171291', 'vam-auto-171467', 'vam-auto-171531',
+  'vam-auto-171532', 'vam-auto-171628', 'vam-auto-171683', 'vam-auto-171698',
+  'vam-auto-171700', 'vam-auto-171763', 'vam-auto-171764', 'vam-auto-171765',
+  'vam-auto-171776', 'vam-auto-171799', 'vam-auto-171803', 'vam-auto-171815',
+  'vam-auto-171832', 'vam-auto-171837', 'vam-auto-171840', 'vam-auto-171842',
+  'vam-auto-171844', 'vam-auto-171847', 'vam-auto-171848', 'vam-auto-171849',
+  'vam-auto-171850', 'vam-auto-171852', 'vam-auto-171864', 'vam-auto-171865',
+  'vam-auto-171875', 'vam-auto-171876', 'vam-auto-171877', 'vam-auto-171878',
+  'vam-auto-171900', 'vam-auto-172010', 'vam-auto-172023', 'vam-auto-172026',
+  'vam-auto-172029', 'vam-auto-172031', 'vam-auto-172074', 'vam-auto-172112',
+  'vam-auto-172123', 'vam-auto-172151', 'vam-auto-172207', 'vam-auto-172208',
+  'vam-auto-172920', 'vam-auto-172980', 'vam-auto-172981', 'vam-auto-172982',
+  'vam-auto-173598', 'vam-auto-173767', 'vam-auto-84384', 'vam-auto-98926',
+  'xhs-auto-697735780000000028023b82', 'xhs-auto-6a8d081d000000002800347c', 'xhs-auto-6ad8511b000000002c0141c6', 'xhs-auto-6aeb3153000000000602d9ee',
+  'xhs-auto-6aec8f5b0000000003022e8e', 'xhs-auto-6afd07fa000000002203a459', 'xhs-auto-6affd4060000000018038e80', 'xhs-auto-6b0020d3000000002903ec2b',
+  'xhs-auto-6b0584560000000026013001', 'xhs-auto-6b0652040000000026012235', 'xhs-auto-6b16a5990000000004025c5c'
+]);
+for (let i = products.length - 1; i >= 0; i--) {
+  const item = products[i];
+  if (retiredImports.has(item.id) && !item.reviewedAt) products.splice(i, 1);
+}
 const holidayGroups = [
-  {id: 'christmas', name: '圣诞', description: '节庆挂饰、拼装小礼与交换礼物'},
-  {id: 'new-year', name: '元旦', description: '新年台历、设计挂历与跨年桌面物'},
-  {id: 'lunar-new-year', name: '新春', description: '非遗器物、刺绣纹样与东方年礼'}
+  {id:'christmas', name:'圣诞', description:'松树拼装与逐格打开的倒数礼物'},
+  {id:'new-year', name:'元旦', description:'挂起一排月份卡，或给文件夹换一页新日历'},
+  {id:'lunar-new-year', name:'新春', description:'打开年礼，看看结构里藏了什么'}
 ];
-
-const holidayFromCatalogue = {
-  'pine-mini-puzzle': 'christmas',
-  'cooper-4292604592164': 'christmas',
-  'cooper-4292767711268': 'christmas',
-  'aircrop-sock-calendar': 'new-year',
-  'dtr-highlight-calendar': 'new-year',
-  'london-16176407347578': 'new-year',
-  'london-16197890408826': 'new-year',
-  'papercut-earring': 'lunar-new-year',
-  'papercut-pendant': 'lunar-new-year',
-  'heytea-cloisonne-bowl': 'lunar-new-year',
-  'heytea-cloisonne-magnet': 'lunar-new-year',
-  'shm-lock-bells': 'lunar-new-year',
-  'notes-nmc-qinglian-bookmark': 'lunar-new-year',
-  'notes-nmc-hall-light-magnet': 'lunar-new-year',
-  'red-shop-695f2728bd92f500013f1983': 'lunar-new-year',
-  'apec-brocade-scarf': 'lunar-new-year'
-};
-
 const catalogueTopics = [
-  {
-    id: 'artist-ip',
-    name: '艺术家与潮流 IP',
-    cover: 'popmart-skullpanda-monalisa',
-    description: '当代艺术家联名、美术馆特展限定与头部潮流 IP 衍生设计'
-  },
-  {
-    id: 'tea-brand',
-    name: '茶饮与品牌周边',
-    cover: 'heytea-kusama-bobo-cup',
-    description: '喜茶联名企划、新茶饮器物、跨界随行杯与高辨识度品牌周边'
-  },
-  {
-    id: 'festive',
-    name: '节庆与礼赠',
-    cover: 'cooper-4292604592164',
-    description: '圣诞挂饰、跨年日历与东方非遗年礼选品'
-  },
-  {
-    id: '3d-print',
-    name: '先锋造物',
-    cover: 'print-planter',
-    description: '结构解构花器、冰裂纹器物与模块化桌面设计'
-  }
+  {id:'prototype',name:'优先打样',cover:'select-puffer',description:'抽一张纸、拉一下钥匙、合上一本书。先用现成零件试这三个动作。'},
+  {id:'daily-play',name:'居家妙用',cover:'select-rabbit',description:'擦手、洗碗、回家挂钥匙，日常用品也有角色动作。'},
+  {id:'paper-play',name:'纸品与桌面',cover:'select-sprout',description:'夹书、翻月和撕便签，让用过的痕迹成为设计的一部分。'},
+  {id:'transform',name:'拆合与变形',cover:'select-ammonite',description:'折叠、拆开、翻转、重新拼合，一件小物有两种样子。'},
+  {id:'artist-ip',name:'角色与周边',cover:'select-ufo-cat',description:'把角色放在拉链头、提手和开口，让使用动作补全故事。'},
+  {id:'tea-brand',name:'餐饮灵感',cover:'select-manatea',description:'杯沿、勺柄和糖纸，都是可以利用的结构。'},
+  {id:'festive',name:'节庆与礼赠',cover:'aircrop-sock-calendar',description:'用拼装、翻页和逐日拆礼，留下参与节庆的乐趣。'},
+  {id:'3d-print',name:'先锋造物',cover:'print-track',description:'从储水内盆到滚珠轨道，观察小批量试制能验证什么。'}
 ];
-
-const editorialNotes = {
-  'heytea-kusama-bobo-cup': '将现制茶饮包材直接升级为波点雕塑感器物，兼顾高传播度与桌面留存率。',
-  'heytea-emoji-ceramic-cup': '哑光素白瓷面配极简粗线表情，适合参考茶咖品牌日常长销周边的克制表达。',
-  'heytea-fendi-joy-cup': '高识别度明黄杯身配黑色压纹护套，示范高频饮品耗材的时尚化破圈。',
-  'popmart-skullpanda-monalisa': '古典肖像色调与潮玩角色材质结合，适合美术馆与潮流 IP 双向联名参考。',
-  'popmart-molly-lamborghini': '透明电镀宇航面罩搭配超跑金属漆面，体现高客单联名潮玩的工艺水准。',
-  'vam-bowie-ziggy-tote': '满幅人物肖像配正红撞色织带，无需多余文案即可形成极强背携辨识度。',
-  'heytea-cloisonne-bowl': '带盖茶碗将非遗掐丝珐琅纹样落到现代茶席器物上，礼盒感完整。',
-  'aircrop-sock-calendar': '袜子造型日历搭配迷你衣架悬挂，让翻页动作变成桌面互动体验。',
-  'print-planter': '内盆、底座与撞色横框分件打印组装，方便小批量快速测试多组配色。',
-  'dtr-highlight-calendar': '实木底座与插画月份卡分离，年份结束后仍可作为桌面画框留存。',
-  'pine-mini-puzzle': '松树外轮廓本身即节日符号，兼顾拆礼仪式感与桌面拼装趣味。',
-  'shm-lock-bells': '长命锁与微缩铃铛从书脊垂落，把传统吉庆寓意轻巧融入阅读场景。'
-};
-
-const artistIpPicks = products
-  .filter(p => p.topic === 'artist-ip')
-  .map(p => ({id: p.id, topic: 'artist-ip', note: editorialNotes[p.id]}));
-
-const teaBrandPicks = products
-  .filter(p => p.topic === 'tea-brand')
-  .map(p => ({id: p.id, topic: 'tea-brand', note: editorialNotes[p.id]}));
-
-const festivePicks = products.flatMap(p => {
-  const holiday = p.holiday || holidayFromCatalogue[p.id];
-  return holiday ? [{id: p.id, topic: 'festive', holiday, note: editorialNotes[p.id]}] : [];
-});
-
-const printPicks = products
-  .filter(p => p.topic === '3d-print' || p.id.startsWith('print-'))
-  .map(p => ({id: p.id, topic: '3d-print', note: editorialNotes[p.id]}));
-
-const catalogueWeeks = [
-  {
-    start: '2026-11-30',
-    end: '2026-12-06',
-    edited: '2026-12-04',
-    coverPicks: keepExisting([
-      'popmart-hirono-between-places-cup',
-      'popmart-nyota-shake-shack-weekly-charms',
-      'popmart-monsters-snowy-night-countdown',
-      'heytea-kusama-bobo-cup',
-      'popmart-skullpanda-monalisa',
-      'vam-bowie-ziggy-tote',
-      'heytea-emoji-ceramic-cup',
-      'whitney-9958461210914',
-      'popmart-molly-lamborghini',
-      'heytea-cloisonne-bowl',
-      'heytea-fendi-joy-cup',
-      'london-16044657934714',
-      'vam-schiaparelli-tote',
-      'vam-morris-bird-charm',
-      'popmart-labubu-art-fridge',
-      'whitney-10007090888994',
-      'cooper-4292604592164',
-      'vam-paolozzi-keyring',
-      'vam-cherry-charm',
-      'vam-morris-merton-mug',
-      'london-16176404693370',
-      'print-planter'
-    ]),
-    description: '本周新增潮玩 IP 的器物、织物、餐饮联名与节庆礼赠周边。',
-    picks: [...artistIpPicks, ...teaBrandPicks, ...festivePicks, ...printPicks]
-  },
-  {
-    start: '2026-11-23',
-    end: '2026-11-29',
-    edited: '2026-11-25',
-    description: '首批通过准入核验的博物馆衍生品与独立设计白底单品档案',
-    picks: products.filter(p => (p.cataloguedAt || '2026-11-25') === '2026-11-25').map(p => ({id: p.id}))
-  }
-];
+const weeksByStart = new Map();
+for (const p of products) {
+  const added = p.cataloguedAt || observationDate(p);
+  const monday = new Date(added+'T00:00:00Z');
+  monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay()+6)%7);
+  const start = monday.toISOString().slice(0,10);
+  monday.setUTCDate(monday.getUTCDate()+6);
+  if (!weeksByStart.has(start)) weeksByStart.set(start,{
+    start, end:monday.toISOString().slice(0,10), edited:added, coverPicks:[], picks:[],
+    description:start==='2026-12-14' ? '抽纸像喷水、钥匙包会拉长、合上书长出一棵芽。点开单品查看兜兜改法和打样步骤。' : '按首次收录日期查看本期保留的选品'
+  });
+  const week=weeksByStart.get(start);
+  if (added>week.edited) week.edited=added;
+  week.coverPicks.push(p.id);
+  week.picks.push({id:p.id, topic:p.topic});
+  if (p.tags.includes('优先打样')) week.picks.push({id:p.id,topic:'prototype'});
+  if (p.holiday) week.picks.push({id:p.id,topic:'festive',holiday:p.holiday});
+}
+const catalogueWeeks = [...weeksByStart.values()].sort((a,b)=>b.start.localeCompare(a.start));
