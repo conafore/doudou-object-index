@@ -202,5 +202,7 @@ const photoTones = {
  "s2jp-whisker-charm": "scene",
  "vam-auto-170808": "packshot",
  "vam-auto-171803": "packshot",
- "xhs-auto-6b177f44000000001b028167": "scene"
+ "xhs-auto-6b177f44000000001b028167": "scene",
+ "vam-auto-171815": "packshot",
+ "vam-auto-171683": "packshot"
 };
