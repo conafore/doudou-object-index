@@ -3,6 +3,31 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b177f44000000001b028167",
+    "name": "福宝宝 2027 羊年插画台历",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "桌面生活"
+    ],
+    "metric": "原帖点赞",
+    "value": "17",
+    "publishedAt": null,
+    "evidence": "作者试印两种纸后选用 300g 蛋壳纸。12 × 17 厘米月历卡插在实木底座上，可逐月抽换。",
+    "idea": "一月卡片竖插在浅色木纹底座上，橙红色插画里有小羊、烟花和「2027」字样。卡片四边和底座完整可见，同套月历平铺在旁。",
+    "url": "https://www.xiaohongshu.com/explore/6b177f44000000001b028167",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「福宝宝 2027 羊年插画台历」，作者「福宝宝 FUBB」。",
+    "image": "assets/catalogue/xhs-auto-6b177f44000000001b028167.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-15",
+    "cataloguedAt": "2026-12-15",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-170808",
     "name": "V&A · Neon florals A5 notebook - set of three",
     "category": "纸品文具",

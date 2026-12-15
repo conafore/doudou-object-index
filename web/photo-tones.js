@@ -201,5 +201,6 @@ const photoTones = {
  "s2jp-knit-pads": "scene",
  "s2jp-whisker-charm": "scene",
  "vam-auto-170808": "packshot",
- "vam-auto-171803": "packshot"
+ "vam-auto-171803": "packshot",
+ "xhs-auto-6b177f44000000001b028167": "scene"
 };
