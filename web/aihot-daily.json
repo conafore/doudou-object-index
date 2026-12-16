@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:00:35.071Z",
+  "updatedAt": "2026-12-16T12:05:35.461Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 205,
+  "totalCuratedPool": 207,
   "newlyAddedToday": [
+    "vam-auto-169326",
+    "vam-auto-164098",
     "vam-auto-171815",
     "vam-auto-171683"
   ],
@@ -3117,6 +3119,36 @@
       "channel": "设计馆商店",
       "category": "桌面生活",
       "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/lucky-charms-enamel-tray-171683.html",
+      "observedAt": "2026-12-16",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-169326",
+      "productId": "vam-auto-169326",
+      "title": "V&A · Floral Arts & Crafts notecards (pack of 8)",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/floral-arts-crafts-notecards-pack-of-8-169326.html",
+      "observedAt": "2026-12-16",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-164098",
+      "productId": "vam-auto-164098",
+      "title": "V&A · V&A Seaweed tote bag",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/bags-totes/va-seaweed-tote-bag-164098.html",
       "observedAt": "2026-12-16",
       "status": "已入库",
       "topic": "museum-craft",

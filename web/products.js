@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-169326",
+    "name": "V&A · Floral Arts & Crafts notecards (pack of 8)",
+    "category": "文创纪念",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "文创纪念"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 169326",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/floral-arts-crafts-notecards-pack-of-8-169326.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-169326.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-16",
+    "cataloguedAt": "2026-12-16"
+  },
+  {
+    "id": "vam-auto-164098",
+    "name": "V&A · V&A Seaweed tote bag",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 164098",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/bags-totes/va-seaweed-tote-bag-164098.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-164098.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-16",
+    "cataloguedAt": "2026-12-16"
+  },
+  {
     "id": "vam-auto-171815",
     "name": "V&A · Micromosaic tigress A5 postcard",
     "category": "纸品文具",
