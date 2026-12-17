@@ -3,6 +3,31 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b23297e0000000004037800",
+    "name": "Nord Ocean 3D 打印分格镂空笔筒",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖点赞",
+    "value": "1",
+    "publishedAt": null,
+    "evidence": "工作室为画笔和铅笔做了分格笔筒，侧面开孔方便查看，多个笔筒可并排组合。原帖展示的是自用样品，作者计划后续批量制作。",
+    "idea": "米杏色方形笔筒立在浅木桌上，顶部有四排方格，两侧开着竖向长孔，正面上沿压有工作室字样。",
+    "url": "https://www.xiaohongshu.com/explore/6b23297e0000000004037800",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「Nord Ocean 3D 打印分格镂空笔筒」，作者「Nord Ocean Studio」。",
+    "image": "assets/catalogue/xhs-auto-6b23297e0000000004037800.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-17",
+    "cataloguedAt": "2026-12-17",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-169326",
     "name": "V&A · Floral Arts & Crafts notecards (pack of 8)",
     "category": "文创纪念",
