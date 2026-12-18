@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-172980",
+    "name": "V&A · Iznik ship A6 notebook",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 172980",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/iznik-ship-a6-notebook-172980.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-172980.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-18",
+    "cataloguedAt": "2026-12-18"
+  },
+  {
+    "id": "vam-auto-172123",
+    "name": "V&A · Butterflies 2027 mini calendar",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 172123",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/butterflies-2027-mini-calendar-172123.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-172123.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-18",
+    "cataloguedAt": "2026-12-18"
+  },
+  {
     "id": "xhs-auto-6b1b777a0000000012038b80",
     "name": "3D 打印海浪线香盘与多面球香插",
     "category": "3D 打印",

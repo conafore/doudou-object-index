@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:20:27.814Z",
+  "updatedAt": "2026-12-18T06:16:20.288Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 211,
+  "totalCuratedPool": 213,
   "newlyAddedToday": [
+    "vam-auto-172980",
+    "vam-auto-172123",
     "xhs-auto-6b1b777a0000000012038b80",
     "xhs-auto-6b2483c3000000000902c989"
   ],
@@ -3213,6 +3215,36 @@
       "signal": {
         "label": "来源",
         "value": "小红书"
+      }
+    },
+    {
+      "id": "curated-vam-auto-172980",
+      "productId": "vam-auto-172980",
+      "title": "V&A · Iznik ship A6 notebook",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/iznik-ship-a6-notebook-172980.html",
+      "observedAt": "2026-12-18",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-172123",
+      "productId": "vam-auto-172123",
+      "title": "V&A · Butterflies 2027 mini calendar",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/home-accessories/butterflies-2027-mini-calendar-172123.html",
+      "observedAt": "2026-12-18",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]
