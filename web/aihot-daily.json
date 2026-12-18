@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:54:14.596Z",
+  "updatedAt": "2026-12-18T03:20:27.814Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,10 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 209,
+  "totalCuratedPool": 211,
   "newlyAddedToday": [
-    "vam-auto-162145",
-    "xhs-auto-6b23297e0000000004037800"
+    "xhs-auto-6b1b777a0000000012038b80",
+    "xhs-auto-6b2483c3000000000902c989"
   ],
   "leads": [
     {
@@ -3183,6 +3183,36 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b1b777a0000000012038b80",
+      "productId": "xhs-auto-6b1b777a0000000012038b80",
+      "title": "3D 打印海浪线香盘与多面球香插",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b1b777a0000000012038b80",
+      "observedAt": "2026-12-18",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "80"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b2483c3000000000902c989",
+      "productId": "xhs-auto-6b2483c3000000000902c989",
+      "title": "映玥手捏浅紫雏菊白瓷杯碟",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://www.xiaohongshu.com/explore/6b2483c3000000000902c989",
+      "observedAt": "2026-12-18",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "小红书"
       }
     }
   ]

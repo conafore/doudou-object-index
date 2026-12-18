@@ -3,6 +3,56 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b1b777a0000000012038b80",
+    "name": "3D 打印海浪线香盘与多面球香插",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖点赞",
+    "value": "80",
+    "publishedAt": null,
+    "evidence": "原帖标注设计来源为 zomozo。蓝色 PLA 托盘起伏如海浪，暗红色多面球留有插香孔。",
+    "idea": "蓝色方盘由九格起伏的曲面组成，右侧凹面上放着一颗红色多面球，一支细线香从球上斜伸出来。",
+    "url": "https://www.xiaohongshu.com/explore/6b1b777a0000000012038b80",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「3D 打印海浪线香盘与多面球香插」，作者「田心小姐（入坑3d打印版）」。",
+    "image": "assets/catalogue/xhs-auto-6b1b777a0000000012038b80.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-18",
+    "cataloguedAt": "2026-12-18",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b2483c3000000000902c989",
+    "name": "映玥手捏浅紫雏菊白瓷杯碟",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "桌面生活"
+    ],
+    "metric": "来源",
+    "value": "小红书",
+    "publishedAt": null,
+    "evidence": "作者在白瓷杯身手捏了一圈浅紫色雏菊，配碟上也有几朵立体小花。花朵和叶片都能看到釉面反光。",
+    "idea": "白瓷杯和圆碟放在棕色桌面上。浅紫花瓣围着黄色花心，浅绿叶片沿杯身伸展，碟子右侧有一弯带花的枝叶。",
+    "url": "https://www.xiaohongshu.com/explore/6b2483c3000000000902c989",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「映玥手捏浅紫雏菊白瓷杯碟」，作者「映玥手工陶瓷」。",
+    "image": "assets/catalogue/xhs-auto-6b2483c3000000000902c989.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-18",
+    "cataloguedAt": "2026-12-18",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-162145",
     "name": "V&A · Compton leather loop keyring",
     "category": "文创纪念",
