@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-172982",
+    "name": "V&A · Embroidered silk A6 notebook",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 172982",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/embroidered-silk-a6-notebook-172982.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-172982.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-19",
+    "cataloguedAt": "2026-12-19"
+  },
+  {
+    "id": "vam-auto-172981",
+    "name": "V&A · Cushion cover A6 notebook",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 172981",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/cushion-cover-a6-notebook-172981.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-172981.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-19",
+    "cataloguedAt": "2026-12-19"
+  },
+  {
     "id": "vam-auto-172980",
     "name": "V&A · Iznik ship A6 notebook",
     "category": "纸品文具",
