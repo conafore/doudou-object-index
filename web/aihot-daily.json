@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:55:12.841Z",
+  "updatedAt": "2026-12-21T03:19:17.802Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,10 +44,11 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 217,
+  "totalCuratedPool": 220,
   "newlyAddedToday": [
-    "vam-auto-170912",
-    "vam-auto-171799"
+    "xhs-auto-6b288a07000000000401d675",
+    "xhs-auto-6b2603c7000000000f0303aa",
+    "xhs-auto-6b27d4f0000000000c00ecc9"
   ],
   "leads": [
     {
@@ -3303,6 +3304,51 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b288a07000000000401d675",
+      "productId": "xhs-auto-6b288a07000000000401d675",
+      "title": "安徽博物院「捞金猫」金碗冰箱贴",
+      "channel": "小红书",
+      "category": "磁吸小物",
+      "url": "https://www.xiaohongshu.com/explore/6b288a07000000000401d675",
+      "observedAt": "2026-12-21",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "2"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b2603c7000000000f0303aa",
+      "productId": "xhs-auto-6b2603c7000000000f0303aa",
+      "title": "福建博物院五代陶三俑黄铜书签",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6b2603c7000000000f0303aa",
+      "observedAt": "2026-12-21",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "5"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b27d4f0000000000c00ecc9",
+      "productId": "xhs-auto-6b27d4f0000000000c00ecc9",
+      "title": "周三半球 2027 磁吸台历礼盒",
+      "channel": "小红书",
+      "category": "桌面生活",
+      "url": "https://www.xiaohongshu.com/explore/6b27d4f0000000000c00ecc9",
+      "observedAt": "2026-12-21",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "40"
       }
     }
   ]

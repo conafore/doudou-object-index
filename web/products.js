@@ -3,6 +3,80 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b288a07000000000401d675",
+    "name": "安徽博物院「捞金猫」金碗冰箱贴",
+    "category": "磁吸小物",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "磁吸小物"
+    ],
+    "metric": "原帖点赞",
+    "value": "2",
+    "publishedAt": null,
+    "evidence": "安徽博物院文创把冷脸橘猫放进金碗，猫爪搭在碗沿。原帖包装写有「捞金猫」和「冰箱贴」。",
+    "idea": "银灰底上，一只橘白猫从金碗里探出身来。碗沿有一圈细小的花纹，猫耳、爪子和碗足都勾着金边。",
+    "url": "https://www.xiaohongshu.com/explore/6b288a07000000000401d675",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「嘿嘿！！get安博博蕞可爱的冰箱贴❤️」，作者「安徽博物院文创」。",
+    "image": "assets/catalogue/xhs-auto-6b288a07000000000401d675.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-21",
+    "cataloguedAt": "2026-12-21",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b2603c7000000000f0303aa",
+    "name": "福建博物院五代陶三俑黄铜书签",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "纸品文具"
+    ],
+    "metric": "原帖点赞",
+    "value": "5",
+    "publishedAt": null,
+    "evidence": "福建博物院文创商店以福州新店闽国刘华墓出土的三件仕女俑为原型，做成风帽、双髻执扇和高髻拱手三款黄铜书签。夹进书里，人物从页边探出头。",
+    "idea": "三枚黄铜书签在浅灰背景前并排立着，左边绿衣戴风帽，中间黄衣执圆扇，右边红衣拱手。发髻和衣褶都以细金线勾边。",
+    "url": "https://www.xiaohongshu.com/explore/6b2603c7000000000f0303aa",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「三位陶俑姑娘，站在书里等你翻页」，作者「福建博物院文创商店」。",
+    "image": "assets/catalogue/xhs-auto-6b2603c7000000000f0303aa.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-21",
+    "cataloguedAt": "2026-12-21",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b27d4f0000000000c00ecc9",
+    "name": "周三半球 2027 磁吸台历礼盒",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "桌面生活"
+    ],
+    "metric": "原帖点赞",
+    "value": "40",
+    "publishedAt": null,
+    "evidence": "原帖介绍了 8 枚可以自由组合的磁吸件，能把照片和便签固定在台历上。12 张 PET 月历按月更换，旧月历和票根可收进 L 形夹。",
+    "idea": "牛皮纸盒内并排放着银色一月月历和蓝色收纳夹，盒旁的纸卡上排着蓝、绿、黄、白四种颜色的方形和长方形磁吸件。",
+    "url": "https://www.xiaohongshu.com/explore/6b27d4f0000000000c00ecc9",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「蓝瓶子既视感」，作者「WEd. SPHERE 周三半球」。",
+    "image": "assets/catalogue/xhs-auto-6b27d4f0000000000c00ecc9.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-21",
+    "cataloguedAt": "2026-12-21"
+  },
+  {
     "id": "vam-auto-170912",
     "name": "V&A · Chinese wallpaper leather bookmark",
     "category": "纸品文具",
