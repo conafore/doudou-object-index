@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:19:17.802Z",
+  "updatedAt": "2026-12-21T06:55:24.978Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 220,
+  "totalCuratedPool": 222,
   "newlyAddedToday": [
+    "vam-auto-84384",
+    "vam-auto-98926",
     "xhs-auto-6b288a07000000000401d675",
     "xhs-auto-6b2603c7000000000f0303aa",
     "xhs-auto-6b27d4f0000000000c00ecc9"
@@ -3349,6 +3351,36 @@
       "signal": {
         "label": "原帖点赞",
         "value": "40"
+      }
+    },
+    {
+      "id": "curated-vam-auto-84384",
+      "productId": "vam-auto-84384",
+      "title": "V&A · William Morris Garden silk scarf",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-garden-silk-scarf-84384.html",
+      "observedAt": "2026-12-21",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-98926",
+      "productId": "vam-auto-98926",
+      "title": "V&A · C. F. A. Voysey Sweet pea silk scarf",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/scarves/c.-f.-a.-voysey-sweet-pea-silk-scarf-98926.html",
+      "observedAt": "2026-12-21",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]

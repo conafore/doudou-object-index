@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-84384",
+    "name": "V&A · William Morris Garden silk scarf",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 84384",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-garden-silk-scarf-84384.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-84384.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-21",
+    "cataloguedAt": "2026-12-21"
+  },
+  {
+    "id": "vam-auto-98926",
+    "name": "V&A · C. F. A. Voysey Sweet pea silk scarf",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 98926",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/scarves/c.-f.-a.-voysey-sweet-pea-silk-scarf-98926.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-98926.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-21",
+    "cataloguedAt": "2026-12-21"
+  },
+  {
     "id": "xhs-auto-6b288a07000000000401d675",
     "name": "安徽博物院「捞金猫」金碗冰箱贴",
     "category": "磁吸小物",
