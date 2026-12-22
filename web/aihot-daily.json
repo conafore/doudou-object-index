@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T02:45:10.167Z",
+  "updatedAt": "2026-12-22T07:19:23.351Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 224,
+  "totalCuratedPool": 226,
   "newlyAddedToday": [
+    "vam-auto-149034",
+    "vam-auto-146723",
     "xhs-auto-6b28f02a0000000026011cfd",
     "xhs-auto-6b24ecfa0000000028023ee3"
   ],
@@ -3408,6 +3410,36 @@
       "signal": {
         "label": "原帖点赞",
         "value": "42"
+      }
+    },
+    {
+      "id": "curated-vam-auto-149034",
+      "productId": "vam-auto-149034",
+      "title": "V&A · William Morris Blackthorn silk scarf",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-blackthorn-silk-scarf-149034.html",
+      "observedAt": "2026-12-22",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-146723",
+      "productId": "vam-auto-146723",
+      "title": "V&A · William Morris Honeysuckle silk scarf",
+      "channel": "设计馆商店",
+      "category": "随身配件",
+      "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-honeysuckle-silk-scarf-146723.html",
+      "observedAt": "2026-12-22",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]

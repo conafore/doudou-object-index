@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-149034",
+    "name": "V&A · William Morris Blackthorn silk scarf",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 149034",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-blackthorn-silk-scarf-149034.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-149034.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-22",
+    "cataloguedAt": "2026-12-22"
+  },
+  {
+    "id": "vam-auto-146723",
+    "name": "V&A · William Morris Honeysuckle silk scarf",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 146723",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/scarves/william-morris-honeysuckle-silk-scarf-146723.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-146723.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-22",
+    "cataloguedAt": "2026-12-22"
+  },
+  {
     "id": "xhs-auto-6b28f02a0000000026011cfd",
     "name": "39.lab 透明弧形 3D 打印花瓶",
     "category": "3D 打印",
