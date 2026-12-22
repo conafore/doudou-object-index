@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:55:24.978Z",
+  "updatedAt": "2026-12-22T02:45:10.167Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,13 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 222,
+  "totalCuratedPool": 224,
   "newlyAddedToday": [
-    "vam-auto-84384",
-    "vam-auto-98926",
-    "xhs-auto-6b288a07000000000401d675",
-    "xhs-auto-6b2603c7000000000f0303aa",
-    "xhs-auto-6b27d4f0000000000c00ecc9"
+    "xhs-auto-6b28f02a0000000026011cfd",
+    "xhs-auto-6b24ecfa0000000028023ee3"
   ],
   "leads": [
     {
@@ -3381,6 +3378,36 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b28f02a0000000026011cfd",
+      "productId": "xhs-auto-6b28f02a0000000026011cfd",
+      "title": "39.lab 透明弧形 3D 打印花瓶",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b28f02a0000000026011cfd",
+      "observedAt": "2026-12-22",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "7"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b24ecfa0000000028023ee3",
+      "productId": "xhs-auto-6b24ecfa0000000028023ee3",
+      "title": "2027 小羊折页挂历",
+      "channel": "小红书",
+      "category": "节庆新品",
+      "url": "https://www.xiaohongshu.com/explore/6b24ecfa0000000028023ee3",
+      "observedAt": "2026-12-22",
+      "status": "已入库",
+      "topic": "festive",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "42"
       }
     }
   ]

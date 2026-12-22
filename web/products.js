@@ -3,6 +3,56 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b28f02a0000000026011cfd",
+    "name": "39.lab 透明弧形 3D 打印花瓶",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖点赞",
+    "value": "7",
+    "publishedAt": "2026-12-21",
+    "evidence": "39.lab 用透明材料打印花瓶，瓶身向一侧弯曲。作者提到，转动花瓶时，细密的打印纹路会泛出银光。",
+    "idea": "透明瓶身从宽底向中间收入，再朝右上方展开。白色小花插在瓶口，镜面桌上能看到弧形瓶底的倒影。",
+    "url": "https://www.xiaohongshu.com/explore/6b28f02a0000000026011cfd",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「快看👀！我设计的花瓶✨」，作者「39.lab」。",
+    "image": "assets/catalogue/xhs-auto-6b28f02a0000000026011cfd.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-22",
+    "cataloguedAt": "2026-12-22",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b24ecfa0000000028023ee3",
+    "name": "2027 小羊折页挂历",
+    "category": "节庆新品",
+    "topic": "festive",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "节庆新品"
+    ],
+    "metric": "原帖点赞",
+    "value": "42",
+    "publishedAt": null,
+    "evidence": "作者把十二个月折进小羊的身体。黄色款向下拉开可以悬挂，蓝色款横向展开可以立在桌面上。",
+    "idea": "浅灰墙上挂着一只淡黄色纸羊，羊头上方穿着细绳。十二个月的日期沿折页竖向排开，末端是羊尾和两条后腿。",
+    "url": "https://www.xiaohongshu.com/explore/6b24ecfa0000000028023ee3",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「做了特别能拉的小羊日历。」，作者「9iu9iuandmore」。",
+    "image": "assets/catalogue/xhs-auto-6b24ecfa0000000028023ee3.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-22",
+    "cataloguedAt": "2026-12-22",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-84384",
     "name": "V&A · William Morris Garden silk scarf",
     "category": "随身配件",
