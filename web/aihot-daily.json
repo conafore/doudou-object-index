@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T04:05:26.891Z",
+  "updatedAt": "2026-12-24T07:03:43.483Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 228,
+  "totalCuratedPool": 230,
   "newlyAddedToday": [
+    "vam-auto-171804",
+    "vam-auto-171303",
     "xhs-auto-6b27468f000000001401a0b5",
     "xhs-auto-6b2781d1000000001201ccb9"
   ],
@@ -3468,6 +3470,36 @@
       "signal": {
         "label": "原帖点赞",
         "value": "63"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171804",
+      "productId": "vam-auto-171804",
+      "title": "V&A · Tulip neon A6 notebook",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/tulip-neon-a6-notebook-171804.html",
+      "observedAt": "2026-12-24",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171303",
+      "productId": "vam-auto-171303",
+      "title": "V&A · Schiaparelli: Fashion Becomes Art A6 notebook",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/schiaparelli-fashion-becomes-art/schiaparelli-fashion-becomes-art-a6-notebook-171303.html",
+      "observedAt": "2026-12-24",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]

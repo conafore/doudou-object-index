@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-171804",
+    "name": "V&A · Tulip neon A6 notebook",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171804",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/tulip-neon-a6-notebook-171804.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171804.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-24",
+    "cataloguedAt": "2026-12-24"
+  },
+  {
+    "id": "vam-auto-171303",
+    "name": "V&A · Schiaparelli: Fashion Becomes Art A6 notebook",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171303",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/schiaparelli-fashion-becomes-art/schiaparelli-fashion-becomes-art-a6-notebook-171303.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171303.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-24",
+    "cataloguedAt": "2026-12-24"
+  },
+  {
     "id": "xhs-auto-6b27468f000000001401a0b5",
     "name": "食鱼丸「交通标志」便签套装",
     "category": "纸品文具",
