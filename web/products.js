@@ -3,6 +3,56 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b27468f000000001401a0b5",
+    "name": "食鱼丸「交通标志」便签套装",
+    "category": "纸品文具",
+    "topic": "paper-play",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "纸品文具"
+    ],
+    "metric": "原帖点赞",
+    "value": "12",
+    "publishedAt": null,
+    "evidence": "作者展示了自己设计的交通主题便签。方形便签用彩色箭头标出书写区，长条款把路锥、转向标志和待办格组合在一起。",
+    "idea": "两本方形便签一上一下，粉褐和蓝灰色箭头沿纸边排列。中间的长条本有橙红色翻盖和路锥图案，右侧是由彩色方向标志组成的窄条便签。",
+    "url": "https://www.xiaohongshu.com/explore/6b27468f000000001401a0b5",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「谁要这套超特别的交通主题便签？」，作者「食鱼丸」。",
+    "image": "assets/catalogue/xhs-auto-6b27468f000000001401a0b5.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-24",
+    "cataloguedAt": "2026-12-24",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b2781d1000000001201ccb9",
+    "name": "彩色不织布贴花陶瓷小象台灯",
+    "category": "桌面生活",
+    "topic": "maker",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "桌面生活"
+    ],
+    "metric": "原帖点赞",
+    "value": "63",
+    "publishedAt": null,
+    "evidence": "作者用拉坯和手捏两种方法制作陶瓷小象底座，再把剪好的不织布贴在现成的灯罩上。点灯后，彩色几何图案透过布面显出来。",
+    "idea": "薄荷绿色陶瓷小象有粉色耳朵、两颗细象牙和向上卷的尾巴。黄白相间的灯柱托起圆筒灯罩，点亮后能看清彩色贴片和布纹。",
+    "url": "https://www.xiaohongshu.com/explore/6b2781d1000000001201ccb9",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「左滑点亮小象台灯」，作者「苹果juicejuice」。",
+    "image": "assets/catalogue/xhs-auto-6b2781d1000000001201ccb9.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-24",
+    "cataloguedAt": "2026-12-24",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-149034",
     "name": "V&A · William Morris Blackthorn silk scarf",
     "category": "随身配件",
