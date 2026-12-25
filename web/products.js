@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-173598",
+    "name": "V&A · Ottoman pattern bookmark",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 173598",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/constantinople-to-istanbul/ottoman-pattern-bookmark-173598.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-173598.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-25",
+    "cataloguedAt": "2026-12-25"
+  },
+  {
+    "id": "vam-auto-170913",
+    "name": "V&A · William De Morgan's mouse leather bookmark",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 170913",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/william-de-morgans-mouse-leather-bookmark-170913.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-170913.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-25",
+    "cataloguedAt": "2026-12-25"
+  },
+  {
     "id": "vam-auto-171804",
     "name": "V&A · Tulip neon A6 notebook",
     "category": "纸品文具",
