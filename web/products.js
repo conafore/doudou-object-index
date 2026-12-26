@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-120036",
+    "name": "V&A · William Morris Mini V&A Notebook Set of 3",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 120036",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/william-morris-mini-va-notebook-set-of-3-120036.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-120036.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-26",
+    "cataloguedAt": "2026-12-26"
+  },
+  {
+    "id": "vam-auto-162233",
+    "name": "V&A · William Morris Wallflower coaster",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "桌面生活"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 162233",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-wallflower-coaster-162233.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-162233.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-26",
+    "cataloguedAt": "2026-12-26"
+  },
+  {
     "id": "xhs-auto-6b2de63f000000001203e5ad",
     "name": "2027「放羊」经折装日历红包套装",
     "category": "纸品文具",
