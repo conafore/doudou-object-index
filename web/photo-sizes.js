@@ -927,5 +927,9 @@ const photoSizes = {
   "vam-auto-170913": [
     1200,
     1200
+  ],
+  "xhs-auto-6b2de63f000000001203e5ad": [
+    1439,
+    1080
   ]
 };

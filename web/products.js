@@ -3,6 +3,32 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b2de63f000000001203e5ad",
+    "name": "2027「放羊」经折装日历红包套装",
+    "category": "纸品文具",
+    "topic": "paper-play",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "纸品文具"
+    ],
+    "metric": "原帖点赞",
+    "value": "16",
+    "publishedAt": "2026-12-25",
+    "evidence": "田东明工作室策划，12 位设计师和插画师共同创作。经折装日历里收着 14 款羊年红包，六种特种纸搭配多色烫印和起凸工艺。",
+    "idea": "封套在木板上向两侧展开，亮绿色折页上印着红梅和紫色阶梯纹。中间几只小羊走在绿紫相间的山坡上，红色流苏从书脊下方垂下。",
+    "url": "https://www.xiaohongshu.com/explore/6b2de63f000000001203e5ad",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「上新 | 2027 FUN YOUNG“放羊”羊年红包套」，作者「欣然绘本」。",
+    "image": "assets/catalogue/xhs-auto-6b2de63f000000001203e5ad.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-26",
+    "cataloguedAt": "2026-12-26",
+    "photoLabel": "来源原图 · 场景展示",
+    "holiday": "lunar-new-year"
+  },
+  {
     "id": "vam-auto-173598",
     "name": "V&A · Ottoman pattern bookmark",
     "category": "纸品文具",

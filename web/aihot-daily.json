@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T07:25:46.893Z",
+  "updatedAt": "2026-12-26T02:42:28.711Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,10 +44,9 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 232,
+  "totalCuratedPool": 233,
   "newlyAddedToday": [
-    "vam-auto-173598",
-    "vam-auto-170913"
+    "xhs-auto-6b2de63f000000001203e5ad"
   ],
   "leads": [
     {
@@ -3528,6 +3527,21 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b2de63f000000001203e5ad",
+      "productId": "xhs-auto-6b2de63f000000001203e5ad",
+      "title": "2027「放羊」经折装日历红包套装",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6b2de63f000000001203e5ad",
+      "observedAt": "2026-12-26",
+      "status": "已入库",
+      "topic": "paper-play",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "16"
       }
     }
   ]
