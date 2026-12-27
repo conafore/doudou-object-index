@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-167510",
+    "name": "V&A · Kathleen Kersey Parrots tea towel",
+    "category": "文创纪念",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "文创纪念"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 167510",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/kathleen-kersey-parrots-tea-towel-167510.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-167510.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-27",
+    "cataloguedAt": "2026-12-27"
+  },
+  {
+    "id": "vam-auto-162234",
+    "name": "V&A · William Morris Fruit coaster",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "桌面生活"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 162234",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-fruit-coaster-162234.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-162234.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-27",
+    "cataloguedAt": "2026-12-27"
+  },
+  {
     "id": "xhs-auto-6b1e75900000000009014df0",
     "name": "Money 2027 羊年手工版画红包",
     "category": "节庆新品",
