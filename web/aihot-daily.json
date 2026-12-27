@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T06:59:34.833Z",
+  "updatedAt": "2026-12-27T02:43:57.780Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,11 +44,9 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 235,
+  "totalCuratedPool": 236,
   "newlyAddedToday": [
-    "vam-auto-120036",
-    "vam-auto-162233",
-    "xhs-auto-6b2de63f000000001203e5ad"
+    "xhs-auto-6b1e75900000000009014df0"
   ],
   "leads": [
     {
@@ -3574,6 +3572,21 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b1e75900000000009014df0",
+      "productId": "xhs-auto-6b1e75900000000009014df0",
+      "title": "Money 2027 羊年手工版画红包",
+      "channel": "小红书",
+      "category": "节庆新品",
+      "url": "https://www.xiaohongshu.com/explore/6b1e75900000000009014df0",
+      "observedAt": "2026-12-27",
+      "status": "已入库",
+      "topic": "festive",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "59"
       }
     }
   ]

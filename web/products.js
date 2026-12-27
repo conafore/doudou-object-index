@@ -3,6 +3,31 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b1e75900000000009014df0",
+    "name": "Money 2027 羊年手工版画红包",
+    "category": "节庆新品",
+    "topic": "festive",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "节庆新品"
+    ],
+    "metric": "原帖点赞",
+    "value": "59",
+    "publishedAt": null,
+    "evidence": "作者为 2027 羊年自己设计图案、刻版并印制红包。三款紫色封袋分别采用横版和竖版构图，圆弧封口上也有银色印字。",
+    "idea": "米白底上横放一只、竖放两只紫色红包。银色图案分别画出框中的羊、跃起的小羊和探向枝叶的羊，每只都印有「2027」，圆弧封舌上印着 Money。",
+    "url": "https://www.xiaohongshu.com/explore/6b1e75900000000009014df0",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「Money 2027 羊年手工版画红包」，作者「Money」。",
+    "image": "assets/catalogue/xhs-auto-6b1e75900000000009014df0.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-27",
+    "cataloguedAt": "2026-12-27",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-120036",
     "name": "V&A · William Morris Mini V&A Notebook Set of 3",
     "category": "纸品文具",
