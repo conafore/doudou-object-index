@@ -237,5 +237,6 @@ const photoTones = {
  "vam-auto-162233": "packshot",
  "xhs-auto-6b1e75900000000009014df0": "scene",
  "vam-auto-167510": "packshot",
- "vam-auto-162234": "packshot"
+ "vam-auto-162234": "packshot",
+ "xhs-auto-6b3268c300000000140209aa": "scene"
 };

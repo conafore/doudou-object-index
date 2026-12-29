@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T06:52:29.017Z",
+  "updatedAt": "2026-12-29T02:43:37.045Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,11 +44,9 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 238,
+  "totalCuratedPool": 239,
   "newlyAddedToday": [
-    "vam-auto-167510",
-    "vam-auto-162234",
-    "xhs-auto-6b1e75900000000009014df0"
+    "xhs-auto-6b3268c300000000140209aa"
   ],
   "leads": [
     {
@@ -3619,6 +3617,21 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b3268c300000000140209aa",
+      "productId": "xhs-auto-6b3268c300000000140209aa",
+      "title": "翻页造物「到家了」3D 打印微缩书",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b3268c300000000140209aa",
+      "observedAt": "2026-12-29",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "8"
       }
     }
   ]

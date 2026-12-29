@@ -3,6 +3,31 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b3268c300000000140209aa",
+    "name": "翻页造物「到家了」3D 打印微缩书",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖点赞",
+    "value": "8",
+    "publishedAt": "2026-12-28",
+    "evidence": "这本 3D 打印的小书可以开合。左页的列车插画能换成自己的照片，右页是一间立体小屋。作者特意做了一把小凳子，小白猫却坐在窗边的书桌上。",
+    "idea": "深蓝色小书在木桌上摊开，左页两条白色卡槽夹着「到家了」列车插画。右页的月牙拱窗下，白猫坐在书桌上，旁边有红台灯和小行李箱，桌下放着红色圆凳。",
+    "url": "https://www.xiaohongshu.com/explore/6b3268c300000000140209aa",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「翻页造物「到家了」3D 打印微缩书」，作者「翻页造物」。",
+    "image": "assets/catalogue/xhs-auto-6b3268c300000000140209aa.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-29",
+    "cataloguedAt": "2026-12-29",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-167510",
     "name": "V&A · Kathleen Kersey Parrots tea towel",
     "category": "文创纪念",
