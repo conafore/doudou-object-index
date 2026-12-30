@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-171290",
+    "name": "V&A · Schiaparelli: Fashion Becomes Art magnet",
+    "category": "文创纪念",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "文创纪念"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171290",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/exhibition-ranges/schiaparelli-fashion-becomes-art/schiaparelli-fashion-becomes-art-magnet-171290.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171290.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-30",
+    "cataloguedAt": "2026-12-30"
+  },
+  {
+    "id": "vam-auto-170915",
+    "name": "V&A · Walter Crane leather bookmark",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "纸品文具"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 170915",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/stationery/walter-crane-leather-bookmark-170915.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-170915.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-30",
+    "cataloguedAt": "2026-12-30"
+  },
+  {
     "id": "xhs-auto-6b33a17e000000001201c9c7",
     "name": "黄岩博物馆青瓷香炉造型冰箱贴",
     "category": "磁吸小物",

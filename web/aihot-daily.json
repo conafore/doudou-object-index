@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:42:25.840Z",
+  "updatedAt": "2026-12-30T07:38:35.548Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 241,
+  "totalCuratedPool": 243,
   "newlyAddedToday": [
+    "vam-auto-171290",
+    "vam-auto-170915",
     "xhs-auto-6b33a17e000000001201c9c7",
     "xhs-auto-6b33a13f0000000006027492"
   ],
@@ -3663,6 +3665,36 @@
       "signal": {
         "label": "原帖点赞",
         "value": "1"
+      }
+    },
+    {
+      "id": "curated-vam-auto-171290",
+      "productId": "vam-auto-171290",
+      "title": "V&A · Schiaparelli: Fashion Becomes Art magnet",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/exhibition-ranges/schiaparelli-fashion-becomes-art/schiaparelli-fashion-becomes-art-magnet-171290.html",
+      "observedAt": "2026-12-30",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-170915",
+      "productId": "vam-auto-170915",
+      "title": "V&A · Walter Crane leather bookmark",
+      "channel": "设计馆商店",
+      "category": "纸品文具",
+      "url": "https://www.vam.ac.uk/shop/homeware/stationery/walter-crane-leather-bookmark-170915.html",
+      "observedAt": "2026-12-30",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]
