@@ -3,6 +3,56 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b33a17e000000001201c9c7",
+    "name": "黄岩博物馆青瓷香炉造型冰箱贴",
+    "category": "磁吸小物",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "磁吸小物"
+    ],
+    "metric": "原帖点赞",
+    "value": "6",
+    "publishedAt": "2026-12-29",
+    "evidence": "原帖介绍了黄岩博物馆的青瓷香炉，特别提到半球形炉盖上的卷叶纹。单品照和同帖礼盒右侧的冰箱贴都保留了镂空卷纹、莲瓣纹和棕色圈足。",
+    "idea": "深色布面上，青灰色香炉造型的冰箱贴完整立在画面中央。圆顶的卷叶间留有小孔，腹部有一圈仰起的莲瓣，底端露出棕色圈足。",
+    "url": "https://www.xiaohongshu.com/explore/6b33a17e000000001201c9c7",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「黄岩博物馆青瓷香炉造型冰箱贴」，作者「城市猎人」。",
+    "image": "assets/catalogue/xhs-auto-6b33a17e000000001201c9c7.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-30",
+    "cataloguedAt": "2026-12-30",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b33a13f0000000006027492",
+    "name": "2027 蝴蝶吊坠窄版台历",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "桌面生活"
+    ],
+    "metric": "原帖点赞",
+    "value": "1",
+    "publishedAt": "2026-12-29",
+    "evidence": "这款台历用狭长的三角底座减少桌面占用。原帖介绍，封面的蝴蝶形开窗前垂着一枚能随风摆动的小吊坠，内页配有油画风插画和公历、农历。",
+    "idea": "浅色木桌左边是印有风景画的长盒，右边的台历用白色圆环穿起窄页。花形扣下垂着细链和一只古铜色镂空蝴蝶，浅粉色三角支架完整可见。",
+    "url": "https://www.xiaohongshu.com/explore/6b33a13f0000000006027492",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「2027 蝴蝶吊坠窄版台历」，作者「咪的天」。",
+    "image": "assets/catalogue/xhs-auto-6b33a13f0000000006027492.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-30",
+    "cataloguedAt": "2026-12-30",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "xhs-auto-6b3268c300000000140209aa",
     "name": "翻页造物「到家了」3D 打印微缩书",
     "category": "3D 打印",
