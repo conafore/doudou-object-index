@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-172928",
+    "name": "V&A · Strawberry thief enamel pin badge",
+    "category": "文创纪念",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "文创纪念"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 172928",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/strawberry-thief-enamel-pin-badge-172928.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-172928.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-31",
+    "cataloguedAt": "2026-12-31"
+  },
+  {
+    "id": "vam-auto-162235",
+    "name": "V&A · William Morris Pimpernel coaster",
+    "category": "桌面生活",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "桌面生活"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 162235",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-pimpernel-coaster-162235.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-162235.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-31",
+    "cataloguedAt": "2026-12-31"
+  },
+  {
     "id": "xhs-auto-6b35bb82000000000f02abc8",
     "name": "故宫朝冠耳炉冰箱贴",
     "category": "磁吸小物",

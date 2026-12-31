@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:44:50.201Z",
+  "updatedAt": "2026-12-31T07:43:00.680Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 245,
+  "totalCuratedPool": 247,
   "newlyAddedToday": [
+    "vam-auto-172928",
+    "vam-auto-162235",
     "xhs-auto-6b35bb82000000000f02abc8",
     "xhs-auto-6b34d9c9000000002501efca"
   ],
@@ -3723,6 +3725,36 @@
       "signal": {
         "label": "原帖点赞",
         "value": "18"
+      }
+    },
+    {
+      "id": "curated-vam-auto-172928",
+      "productId": "vam-auto-172928",
+      "title": "V&A · Strawberry thief enamel pin badge",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/fashion/pins-badges-buttons/strawberry-thief-enamel-pin-badge-172928.html",
+      "observedAt": "2026-12-31",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-162235",
+      "productId": "vam-auto-162235",
+      "title": "V&A · William Morris Pimpernel coaster",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-pimpernel-coaster-162235.html",
+      "observedAt": "2026-12-31",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]
