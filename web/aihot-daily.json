@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:38:35.548Z",
+  "updatedAt": "2026-12-31T02:44:50.201Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,12 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 243,
+  "totalCuratedPool": 245,
   "newlyAddedToday": [
-    "vam-auto-171290",
-    "vam-auto-170915",
-    "xhs-auto-6b33a17e000000001201c9c7",
-    "xhs-auto-6b33a13f0000000006027492"
+    "xhs-auto-6b35bb82000000000f02abc8",
+    "xhs-auto-6b34d9c9000000002501efca"
   ],
   "leads": [
     {
@@ -3695,6 +3693,36 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b35bb82000000000f02abc8",
+      "productId": "xhs-auto-6b35bb82000000000f02abc8",
+      "title": "故宫朝冠耳炉冰箱贴",
+      "channel": "小红书",
+      "category": "磁吸小物",
+      "url": "https://www.xiaohongshu.com/explore/6b35bb82000000000f02abc8",
+      "observedAt": "2026-12-31",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "9"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b34d9c9000000002501efca",
+      "productId": "xhs-auto-6b34d9c9000000002501efca",
+      "title": "3D 打印编织纹灯罩球座台灯",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b34d9c9000000002501efca",
+      "observedAt": "2026-12-31",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "18"
       }
     }
   ]

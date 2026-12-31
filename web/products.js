@@ -3,6 +3,56 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b35bb82000000000f02abc8",
+    "name": "故宫朝冠耳炉冰箱贴",
+    "category": "磁吸小物",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "磁吸小物"
+    ],
+    "metric": "原帖点赞",
+    "value": "9",
+    "publishedAt": "2026-12-31",
+    "evidence": "原帖展示了故宫朝冠耳炉冰箱贴的两种状态。合上时，金色圆盖扣在绿色炉身上。提起炉盖，盖下会露出写着「和气吉祥」的横牌。",
+    "idea": "冰箱贴立在透明支架上，浅色山水花枝背景前，绿色炉身两边的金色长耳向上弯起。圆盖上布满彩色圆点，顶端是一颗粉色圆珠，三足和镂空底座完整可见。",
+    "url": "https://www.xiaohongshu.com/explore/6b35bb82000000000f02abc8",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「故宫朝冠耳炉冰箱贴」，作者「会走路的喵」。",
+    "image": "assets/catalogue/xhs-auto-6b35bb82000000000f02abc8.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-31",
+    "cataloguedAt": "2026-12-31",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b34d9c9000000002501efca",
+    "name": "3D 打印编织纹灯罩球座台灯",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖点赞",
+    "value": "18",
+    "publishedAt": "2026-12-30",
+    "evidence": "作者用 3D 打印制作了一盏台灯，将不规则的白色编织纹灯罩配在深咖色球形底座上。原帖分别展示了日光下的纹理和通电后的透光效果。",
+    "idea": "台灯立在木桌上，背景是素色柜面。白色灯罩两侧起伏，斜向的细网纹绕着罩身延伸。深色球形灯座也有细纹，灯罩顶边和灯座底部均完整可见。",
+    "url": "https://www.xiaohongshu.com/explore/6b34d9c9000000002501efca",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「3D 打印编织纹灯罩球座台灯」，作者「拿相机的宝盖头」。",
+    "image": "assets/catalogue/xhs-auto-6b34d9c9000000002501efca.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2026-12-31",
+    "cataloguedAt": "2026-12-31",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-171290",
     "name": "V&A · Schiaparelli: Fashion Becomes Art magnet",
     "category": "文创纪念",
