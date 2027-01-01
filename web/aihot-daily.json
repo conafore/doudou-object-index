@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:43:00.680Z",
+  "updatedAt": "2027-01-01T02:41:13.982Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,12 +44,11 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 247,
+  "totalCuratedPool": 250,
   "newlyAddedToday": [
-    "vam-auto-172928",
-    "vam-auto-162235",
-    "xhs-auto-6b35bb82000000000f02abc8",
-    "xhs-auto-6b34d9c9000000002501efca"
+    "xhs-auto-6b35db01000000000901f0cf",
+    "xhs-auto-6b35e0c50000000009017dda",
+    "xhs-auto-6b35d019000000000b03b2be"
   ],
   "leads": [
     {
@@ -3755,6 +3754,51 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b35db01000000000901f0cf",
+      "productId": "xhs-auto-6b35db01000000000901f0cf",
+      "title": "「知书」墨剑笔与《离骚》镂空书签礼盒",
+      "channel": "小红书",
+      "category": "纸品文具",
+      "url": "https://www.xiaohongshu.com/explore/6b35db01000000000901f0cf",
+      "observedAt": "2027-01-01",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "1"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b35e0c50000000009017dda",
+      "productId": "xhs-auto-6b35e0c50000000009017dda",
+      "title": "厦门大学人类博物馆芙蓉石雕鹦鹉造型冰箱贴",
+      "channel": "小红书",
+      "category": "磁吸小物",
+      "url": "https://www.xiaohongshu.com/explore/6b35e0c50000000009017dda",
+      "observedAt": "2027-01-01",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "7"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b35d019000000000b03b2be",
+      "productId": "xhs-auto-6b35d019000000000b03b2be",
+      "title": "西周墙盘造型冰箱贴（丙烯改色）",
+      "channel": "小红书",
+      "category": "磁吸小物",
+      "url": "https://www.xiaohongshu.com/explore/6b35d019000000000b03b2be",
+      "observedAt": "2027-01-01",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "16"
       }
     }
   ]

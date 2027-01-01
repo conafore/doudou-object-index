@@ -3,6 +3,81 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b35db01000000000901f0cf",
+    "name": "「知书」墨剑笔与《离骚》镂空书签礼盒",
+    "category": "纸品文具",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "纸品文具"
+    ],
+    "metric": "原帖点赞",
+    "value": "1",
+    "publishedAt": "2026-12-31",
+    "evidence": "原帖介绍，墨剑笔用紫光檀配黄铜，笔尾做成剑柄，旋开笔盖呼应拔剑出鞘。盒里还配了一枚以《离骚》文字为图案的黑色镂空书签。",
+    "idea": "浅米色背景前，左侧是印有「知書」的外盒，右侧打开的内托里竖排着深色笔和黑色书签。金色剑柄形笔尾、金色笔端和书签的镂空字形都清晰可见。",
+    "url": "https://www.xiaohongshu.com/explore/6b35db01000000000901f0cf",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「一支笔，如何做出剑的设计感？」，作者「浙江省创意设计协会」。",
+    "image": "assets/catalogue/xhs-auto-6b35db01000000000901f0cf.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-01",
+    "cataloguedAt": "2027-01-01",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b35e0c50000000009017dda",
+    "name": "厦门大学人类博物馆芙蓉石雕鹦鹉造型冰箱贴",
+    "category": "磁吸小物",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "磁吸小物"
+    ],
+    "metric": "原帖点赞",
+    "value": "7",
+    "publishedAt": null,
+    "evidence": "原帖用馆藏的民国芙蓉石雕鹦鹉介绍这枚冰箱贴。实物沿用了鹦鹉立在山石上的造型，翻到背面能看到一枚黑色圆形磁扣。",
+    "idea": "粉红色半透明鹦鹉立在深色绒面上，头朝左，羽冠向后翘起。翅膀上的弧形羽纹、右下方的尾羽和脚下的山石完整可见。",
+    "url": "https://www.xiaohongshu.com/explore/6b35e0c50000000009017dda",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「厦门大学人类博物馆文创冰箱贴」，作者「城市猎人」。",
+    "image": "assets/catalogue/xhs-auto-6b35e0c50000000009017dda.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-01",
+    "cataloguedAt": "2027-01-01",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b35d019000000000b03b2be",
+    "name": "西周墙盘造型冰箱贴（丙烯改色）",
+    "category": "磁吸小物",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "磁吸小物"
+    ],
+    "metric": "原帖点赞",
+    "value": "16",
+    "publishedAt": "2026-12-31",
+    "evidence": "作者用丙烯给西周墙盘造型的冰箱贴重新上色。原帖对比了改色前后的盘面，改色后，细小的铭文在深色盘底上更醒目。",
+    "idea": "浅灰色背景前，两指从背后托起一枚深色圆盘冰箱贴。盘沿两侧各有一只镂空方耳，盘底两组细密的浅色铭文清晰可辨。",
+    "url": "https://www.xiaohongshu.com/explore/6b35d019000000000b03b2be",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「青铜史书｜西周·墙盘」，作者「JY」。",
+    "image": "assets/catalogue/xhs-auto-6b35d019000000000b03b2be.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-01",
+    "cataloguedAt": "2027-01-01",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-172928",
     "name": "V&A · Strawberry thief enamel pin badge",
     "category": "文创纪念",
