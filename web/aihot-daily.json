@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:41:13.982Z",
+  "updatedAt": "2027-01-01T07:53:18.517Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,8 +44,10 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 250,
+  "totalCuratedPool": 252,
   "newlyAddedToday": [
+    "vam-auto-170541",
+    "vam-auto-162232",
     "xhs-auto-6b35db01000000000901f0cf",
     "xhs-auto-6b35e0c50000000009017dda",
     "xhs-auto-6b35d019000000000b03b2be"
@@ -3799,6 +3801,36 @@
       "signal": {
         "label": "原帖点赞",
         "value": "16"
+      }
+    },
+    {
+      "id": "curated-vam-auto-170541",
+      "productId": "vam-auto-170541",
+      "title": "V&A · V&A Seaweed tea towel",
+      "channel": "设计馆商店",
+      "category": "文创纪念",
+      "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/va-seaweed-tea-towel-170541.html",
+      "observedAt": "2027-01-01",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-vam-auto-162232",
+      "productId": "vam-auto-162232",
+      "title": "V&A · William Morris Poppy coaster",
+      "channel": "设计馆商店",
+      "category": "桌面生活",
+      "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/william-morris-poppy-coaster-162232.html",
+      "observedAt": "2027-01-01",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "来源",
+        "value": "V&A 官方商店"
       }
     }
   ]
