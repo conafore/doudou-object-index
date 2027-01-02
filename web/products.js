@@ -3,6 +3,81 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "xhs-auto-6b378d450000000014019e9d",
+    "name": "翻页造物「猫咪面包店」3D 打印手拨日历",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "原帖点赞",
+    "value": "11",
+    "publishedAt": "2027-01-01",
+    "evidence": "作者用 3D 打印做了一间猫咪面包店。柜台前的两片吐司各有一个数字窗，转动两个独立的轮子就能调日期。",
+    "idea": "橙白条纹雨篷下，戴厨师帽的白猫站在法棍和牛角包之间。柜台上两个吐司形窗口分别露出数字 3 和 9，中间有一支麦穗。",
+    "url": "https://www.xiaohongshu.com/explore/6b378d450000000014019e9d",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「第06页｜猫咪面包店里藏着手拨日历」，作者「翻页造物」。",
+    "image": "assets/catalogue/xhs-auto-6b378d450000000014019e9d.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-02",
+    "cataloguedAt": "2027-01-02",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b37c680000000000b007f49",
+    "name": "3D 打印「抱财羊」钥匙扣",
+    "category": "3D 打印",
+    "topic": "3d-print",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "3D 打印"
+    ],
+    "metric": "来源",
+    "value": "小红书",
+    "publishedAt": "2027-01-01",
+    "evidence": "作者先打印红色底板，再换丝绸金耗材印出羊角、笑眼和元宝。为了露出两只羊角之间的金线，作者还缩小了头顶的挂环。",
+    "idea": "浅色桌面上，一只红色小羊弯着眼睛，双蹄抱住金色元宝。两只卷角之间的小圆环连着银色短链，链条和搭扣完整可见。",
+    "url": "https://www.xiaohongshu.com/explore/6b37c680000000000b007f49",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「羊年愿望，全画在这只小羊身上了」，作者「云猎人浅的造物间」。",
+    "image": "assets/catalogue/xhs-auto-6b37c680000000000b007f49.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-02",
+    "cataloguedAt": "2027-01-02",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
+    "id": "xhs-auto-6b32146a000000001203d3d3",
+    "name": "北魏牵手女俑「神气姐妹花」树脂冰箱贴",
+    "category": "磁吸小物",
+    "topic": "museum-craft",
+    "channel": "小红书",
+    "kind": "来源笔记",
+    "tags": [
+      "磁吸小物"
+    ],
+    "metric": "原帖评论",
+    "value": "1",
+    "publishedAt": null,
+    "evidence": "原帖介绍，这枚冰箱贴取材于洛阳博物馆的北魏彩绘牵手女俑。树脂表面做出仿红陶质感，双髻、交领和牵在一起的手都有浮雕细节。",
+    "idea": "灰色冰箱门上，两位梳双髻、穿宽袖衣裙的女俑并肩牵手，脸颊带着浅红色。裙摆下压着一张画有两个橘子的便签。",
+    "url": "https://www.xiaohongshu.com/explore/6b32146a000000001203d3d3",
+    "source": "小红书 · 原始商品来源",
+    "sourceLocator": "在小红书搜索「没赶上洛阳博闭馆别遗憾，这对姐妹花好耐」，作者「洛言洛语」。",
+    "image": "assets/catalogue/xhs-auto-6b32146a000000001203d3d3.webp",
+    "caption": "来源原图 · 场景展示",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-02",
+    "cataloguedAt": "2027-01-02",
+    "photoLabel": "来源原图 · 场景展示"
+  },
+  {
     "id": "vam-auto-170541",
     "name": "V&A · V&A Seaweed tea towel",
     "category": "文创纪念",

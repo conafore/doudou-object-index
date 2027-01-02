@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:53:18.517Z",
+  "updatedAt": "2027-01-02T02:45:17.455Z",
   "standardVersion": 2,
   "tracks": [
     {
@@ -44,13 +44,11 @@
       "name": "大厂礼盒"
     }
   ],
-  "totalCuratedPool": 252,
+  "totalCuratedPool": 255,
   "newlyAddedToday": [
-    "vam-auto-170541",
-    "vam-auto-162232",
-    "xhs-auto-6b35db01000000000901f0cf",
-    "xhs-auto-6b35e0c50000000009017dda",
-    "xhs-auto-6b35d019000000000b03b2be"
+    "xhs-auto-6b378d450000000014019e9d",
+    "xhs-auto-6b37c680000000000b007f49",
+    "xhs-auto-6b32146a000000001203d3d3"
   ],
   "leads": [
     {
@@ -3831,6 +3829,51 @@
       "signal": {
         "label": "来源",
         "value": "V&A 官方商店"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b378d450000000014019e9d",
+      "productId": "xhs-auto-6b378d450000000014019e9d",
+      "title": "翻页造物「猫咪面包店」3D 打印手拨日历",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b378d450000000014019e9d",
+      "observedAt": "2027-01-02",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "原帖点赞",
+        "value": "11"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b37c680000000000b007f49",
+      "productId": "xhs-auto-6b37c680000000000b007f49",
+      "title": "3D 打印「抱财羊」钥匙扣",
+      "channel": "小红书",
+      "category": "3D 打印",
+      "url": "https://www.xiaohongshu.com/explore/6b37c680000000000b007f49",
+      "observedAt": "2027-01-02",
+      "status": "已入库",
+      "topic": "3d-print",
+      "signal": {
+        "label": "来源",
+        "value": "小红书"
+      }
+    },
+    {
+      "id": "curated-xhs-auto-6b32146a000000001203d3d3",
+      "productId": "xhs-auto-6b32146a000000001203d3d3",
+      "title": "北魏牵手女俑「神气姐妹花」树脂冰箱贴",
+      "channel": "小红书",
+      "category": "磁吸小物",
+      "url": "https://www.xiaohongshu.com/explore/6b32146a000000001203d3d3",
+      "observedAt": "2027-01-02",
+      "status": "已入库",
+      "topic": "museum-craft",
+      "signal": {
+        "label": "原帖评论",
+        "value": "1"
       }
     }
   ]
