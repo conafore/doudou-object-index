@@ -3,6 +3,52 @@ const marketUrl = "https://fxg.jinritemai.com/ffa/bu/NewBusinessCenter/search";
 const referenceImages = {};
 const products = [
   {
+    "id": "vam-auto-167509",
+    "name": "V&A · May Morris Honeysuckle tea towel",
+    "category": "文创纪念",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "文创纪念"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 167509",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/homeware/kitchen-dining/may-morris-honeysuckle-tea-towel-167509.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-167509.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-02",
+    "cataloguedAt": "2027-01-02"
+  },
+  {
+    "id": "vam-auto-171467",
+    "name": "V&A · Dearle Hyacinth foldable tote bag",
+    "category": "随身配件",
+    "topic": "museum-craft",
+    "tags": [
+      "馆藏文创",
+      "随身配件"
+    ],
+    "channel": "设计馆商店",
+    "kind": "馆藏实物",
+    "metric": "来源",
+    "value": "V&A 官方商店",
+    "evidence": "V&A 官方商品页与图集 · 商品编号 171467",
+    "idea": "馆藏衍生样品，可参考图形与工艺的结合方式。",
+    "url": "https://www.vam.ac.uk/shop/fashion/bags-totes/dearle-hyacinth-foldable-tote-bag-171467.html",
+    "source": "V&A 官方商品页",
+    "image": "assets/catalogue/vam-auto-171467.webp",
+    "caption": "标准白底商品图",
+    "sample": "以原始商品页的尺寸、材质和结构为准。",
+    "observedAt": "2027-01-02",
+    "cataloguedAt": "2027-01-02"
+  },
+  {
     "id": "xhs-auto-6b378d450000000014019e9d",
     "name": "翻页造物「猫咪面包店」3D 打印手拨日历",
     "category": "3D 打印",
